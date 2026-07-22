@@ -1,244 +1,443 @@
+#!/usr/bin/env python3
+"""Safely move existing Russian translations onto current Ostranauts data."""
+
+from __future__ import annotations
+
+import argparse
+import copy
 import json
-import os
-import sys
 import re
-
-source_dir = r"D:\oru\OstranautsRu\Ostranauts_Data\StreamingAssets\data"
-
-target_dir = r"C:\Program Files (x86)\Steam\steamapps\common\Ostranauts\Ostranauts_Data\StreamingAssets\data"
-
-fields_to_translate = ["strNameShort", "strNameFriendly", "strDesc", "strTitle"]
-
-SPECIAL_FILE = "conditions_simple.json"
-
-stats = {
-    "processed": 0,
-    "special": 0,
-    "skipped_no_target": 0,
-    "skipped_read_error": 0,
-    "skipped_write_error": 0,
-    "skipped_bad_structure": 0,
-    "warnings": 0,
-    "total_objects_updated": 0,
-    "errors": 0,
-}
+import shutil
+import sys
+import tempfile
+from collections import Counter, defaultdict
+from pathlib import Path
+from typing import Any
 
 
-def warn(msg):
-    stats["warnings"] += 1
-    # print(f"WARN: {msg}")
+CYRILLIC_RE = re.compile(r"[А-Яа-яЁё]")
+COMMENT_LINE_RE = re.compile(r"^\s*//.*$", re.MULTILINE)
+BRACKET_TOKEN_RE = re.compile(r"\[[^\[\]\r\n]+\]")
+MARKUP_RE = re.compile(r"<[^<>]+>")
+KEY_MARKER_RE = re.compile(r"␞[^␞]+␞")
+SKIPPED_FILES = {"tokens/verbs.json"}
+SPECIAL_STRINGS = "strings/strings.json"
+SPECIAL_CONDITIONS = "conditions_simple/conditions_simple.json"
 
 
-def error(msg):
-    print(f"❌ ERROR: {msg}", file=sys.stderr)
+def contains_russian(value: Any) -> bool:
+    return isinstance(value, str) and bool(CYRILLIC_RE.search(value))
 
 
-def load_json_stripping_comments(filepath):
-    """Читает JSON-файл, удаляя строки, начинающиеся с // (комментарии)."""
-    with open(filepath, "r", encoding="utf-8-sig") as f:
-        text = f.read()
-    cleaned = re.sub(r"^\s*//.*$", "", text, flags=re.MULTILINE)
-    return json.loads(cleaned)
-
-
-def process_conditions_simple(rel_path, source_path, target_path):
-    """
-    Обрабатывает conditions_simple.json:
-    """
-    print(f"\n=== Специальная обработка: {rel_path} ===")
-
-    try:
-        source_json = load_json_stripping_comments(source_path)
-    except Exception as e:
-        error(f"Ошибка чтения/парсинга source {rel_path}: {e}")
-        return False
-
-    if not isinstance(source_json, list) or len(source_json) == 0:
-        error(f"Source {rel_path}: ожидался непустой список.")
-        return False
-    source_obj = source_json[0]
-    if not isinstance(source_obj, dict) or "aValues" not in source_obj:
-        error(f"Source {rel_path}: первый элемент не содержит 'aValues'.")
-        return False
-
-    src_values = source_obj["aValues"]
-    translations = {}
-    i = 0
-    while i + 6 < len(src_values):
-        name = str(src_values[i]).strip()
-        friendly = str(src_values[i + 1]).strip()
-        desc = str(src_values[i + 2]).strip()
-        translations[name] = (friendly, desc)
-        i += 7
-
-    print(f"Загружено переводов из source: {len(translations)}")
-
-    try:
-        target_json = load_json_stripping_comments(target_path)
-    except Exception as e:
-        error(f"Ошибка чтения/парсинга target {rel_path}: {e}")
-        return False
-
-    if not isinstance(target_json, list) or len(target_json) == 0:
-        error(f"Target {rel_path}: ожидался непустой список.")
-        return False
-    target_obj = target_json[0]
-    if not isinstance(target_obj, dict) or "aValues" not in target_obj:
-        error(f"Target {rel_path}: первый элемент не содержит 'aValues'.")
-        return False
-
-    tgt_values = target_obj["aValues"]
-
-    updated = []
-    i = 0
-    missing = 0
-    while i < len(tgt_values):
-        if i + 6 < len(tgt_values):
-            name = str(tgt_values[i]).strip()
-            if name in translations:
-                friendly_new, desc_new = translations[name]
-
-                updated.append(tgt_values[i])
-                updated.append(friendly_new)
-                updated.append(desc_new)
-
-                updated.extend(tgt_values[i + 3 : i + 7])
-            else:
-                missing += 1
-                updated.extend(tgt_values[i : i + 7])
-            i += 7
-        else:
-            updated.extend(tgt_values[i:])
-            break
-
-    if missing:
-        warn(f"{rel_path}: для {missing} записей перевод не найден.")
-
-    target_obj["aValues"] = updated
-    output_data = [target_obj]
-    try:
-        os.makedirs(os.path.dirname(source_path), exist_ok=True)
-        with open(source_path, "w", encoding="utf-8") as f:
-            json.dump(output_data, f, ensure_ascii=False, indent=2)
-        print(f"✔ Файл {rel_path} успешно обновлён ({len(updated)} элементов).")
+def contains_translation(value: Any) -> bool:
+    if contains_russian(value):
         return True
-    except Exception as e:
-        error(f"Ошибка записи {source_path}: {e}")
-        return False
+    if isinstance(value, dict):
+        return any(contains_translation(child) for child in value.values())
+    if isinstance(value, list):
+        return any(contains_translation(child) for child in value)
+    return False
 
 
-for root, dirs, files in os.walk(source_dir):
-    if "schemas" in root:
-        print(f"Пропущена папка: {root}")
-        continue
+def load_json(path: Path) -> Any:
+    text = path.read_text(encoding="utf-8-sig")
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return json.loads(COMMENT_LINE_RE.sub("", text))
 
-    for filename in files:
-        if "verbs.json" in filename:
-            print(f"Пропущен файл: {filename}")
-            continue
-        if not filename.lower().endswith(".json"):
-            continue
 
-        source_path = os.path.join(root, filename)
-        rel_path = os.path.relpath(source_path, source_dir)
-        target_path = os.path.join(target_dir, rel_path)
+def write_json_atomic(path: Path, data: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary: Path | None = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            newline="\n",
+            dir=path.parent,
+            prefix=f".{path.name}.",
+            suffix=".tmp",
+            delete=False,
+        ) as handle:
+            json.dump(data, handle, ensure_ascii=False, indent=2)
+            handle.write("\n")
+            temporary = Path(handle.name)
+        temporary.replace(path)
+    finally:
+        if temporary is not None and temporary.exists():
+            temporary.unlink()
 
-        if not os.path.exists(target_path):
-            error(f"Пропущен {rel_path}: нет соответствующего файла в {target_dir}")
-            stats["skipped_no_target"] += 1
-            continue
 
-        if filename == SPECIAL_FILE:
-            success = process_conditions_simple(rel_path, source_path, target_path)
-            if success:
-                stats["special"] += 1
-            else:
-                stats["errors"] += 1
-            continue
+def json_files(root: Path) -> dict[str, Path]:
+    return {
+        path.relative_to(root).as_posix(): path
+        for path in root.rglob("*.json")
+        if path.is_file()
+    }
 
+
+def validate_special(relative: str, data: Any) -> None:
+    if relative not in {SPECIAL_STRINGS, SPECIAL_CONDITIONS}:
+        return
+    if not isinstance(data, list) or len(data) != 1 or not isinstance(data[0], dict):
+        raise ValueError(f"{relative}: expected one object in the top-level list")
+    values = data[0].get("aValues")
+    width = 2 if relative == SPECIAL_STRINGS else 7
+    if not isinstance(values, list) or len(values) % width:
+        raise ValueError(f"{relative}: aValues length must be divisible by {width}")
+    keys = values[::width]
+    if not all(isinstance(key, str) and key for key in keys):
+        raise ValueError(f"{relative}: every record must have a non-empty string key")
+
+
+def duplicate_special_keys(relative: str, data: Any) -> dict[str, int]:
+    if relative not in {SPECIAL_STRINGS, SPECIAL_CONDITIONS}:
+        return {}
+    width = 2 if relative == SPECIAL_STRINGS else 7
+    counts = Counter(data[0]["aValues"][::width])
+    return {key: count for key, count in counts.items() if count > 1}
+
+
+def validate_tree(root: Path) -> dict[str, Any]:
+    result: dict[str, Any] = {}
+    errors: list[str] = []
+    for relative, path in sorted(json_files(root).items()):
         try:
-            with open(source_path, "r", encoding="utf-8-sig") as f:
-                source_data = json.load(f)
-        except Exception as e:
-            error(f"Ошибка чтения {rel_path}: {e}")
-            stats["skipped_read_error"] += 1
-            continue
+            data = load_json(path)
+            validate_special(relative, data)
+            result[relative] = data
+        except Exception as exc:
+            errors.append(f"{relative}: {exc}")
+    if errors:
+        raise ValueError("Invalid JSON data:\n- " + "\n- ".join(errors))
+    return result
 
-        if not isinstance(source_data, list):
-            error(f"Некорректная структура {rel_path}: ожидался список. Skip.")
-            stats["skipped_bad_structure"] += 1
-            continue
 
-        old_translations = {}
-        for idx, item in enumerate(source_data):
-            if not isinstance(item, dict):
-                warn(f"{rel_path}: элемент #{idx} не словарь, skip")
+def record_index(data: Any) -> dict[str, list[dict[str, Any]]] | None:
+    if not isinstance(data, list):
+        return None
+    result: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for item in data:
+        if not isinstance(item, dict):
+            return None
+        name = item.get("strName")
+        if not isinstance(name, str) or not name:
+            return None
+        result[name].append(item)
+    return dict(result)
+
+
+def formatting_differences(base: str, translation: str) -> list[str]:
+    differences: list[str] = []
+    for label, pattern in (
+        ("bracket_tokens", BRACKET_TOKEN_RE),
+        ("markup", MARKUP_RE),
+        ("key_markers", KEY_MARKER_RE),
+    ):
+        if Counter(pattern.findall(base)) != Counter(pattern.findall(translation)):
+            differences.append(label)
+    return differences
+
+
+def record_formatting_issues(
+    base: str, translation: str, context: str, report: dict[str, Any]
+) -> None:
+    for kind in formatting_differences(base, translation):
+        report["formatting_issue_counts"][kind] += 1
+        examples_for_kind = sum(
+            example["kind"] == kind
+            for example in report["formatting_issue_examples"]
+        )
+        if examples_for_kind < 20:
+            report["formatting_issue_examples"].append(
+                {
+                    "kind": kind,
+                    "context": context,
+                    "game": base[:300],
+                    "translation": translation[:300],
+                }
+            )
+
+
+def overlay_translations(
+    source: Any,
+    target: Any,
+    report: dict[str, Any],
+    context: str,
+    field_name: str = "",
+) -> Any:
+    if contains_russian(source):
+        if not isinstance(target, str):
+            report["stats"]["translations_skipped_type_change"] += 1
+            return target
+        record_formatting_issues(target, source, context, report)
+        report["stats"]["translations_preserved"] += 1
+        report["preserved_fields"][field_name or "<list value>"] += 1
+        return source
+
+    if isinstance(source, dict) and isinstance(target, dict):
+        result = copy.deepcopy(target)
+        for key, source_value in source.items():
+            child_context = f"{context}.{key}"
+            if key not in target:
+                if contains_translation(source_value):
+                    report["stats"]["translations_skipped_missing_field"] += 1
+                    report["removed_translations"].append(child_context)
                 continue
-            name = item.get("strName")
-            if not name:
+            result[key] = overlay_translations(
+                source_value, target[key], report, child_context, key
+            )
+        return result
+
+    if isinstance(source, list) and isinstance(target, list):
+        if len(source) != len(target):
+            if contains_translation(source):
+                report["stats"]["translated_lists_skipped_shape_change"] += 1
+                report["removed_translations"].append(context)
+            return target
+        return [
+            overlay_translations(src, dst, report, f"{context}[{index}]", field_name)
+            for index, (src, dst) in enumerate(zip(source, target))
+        ]
+
+    return target
+
+
+def merge_strings(source: Any, target: Any, report: dict[str, Any]) -> Any:
+    source_values = source[0]["aValues"]
+    target_values = target[0]["aValues"]
+    translations: dict[str, list[str]] = defaultdict(list)
+    for index in range(0, len(source_values), 2):
+        translations[source_values[index]].append(source_values[index + 1])
+    result = copy.deepcopy(target)
+    values = result[0]["aValues"]
+    occurrences: Counter[str] = Counter()
+    for index in range(0, len(values), 2):
+        key = values[index]
+        occurrence = occurrences[key]
+        occurrences[key] += 1
+        if key not in translations or occurrence >= len(translations[key]):
+            continue
+        translation = translations[key][occurrence]
+        if not contains_russian(translation):
+            continue
+        record_formatting_issues(values[index + 1], translation, f"{SPECIAL_STRINGS}:{key}", report)
+        values[index + 1] = translation
+        report["stats"]["translations_preserved"] += 1
+        report["preserved_fields"]["strings.aValues"] += 1
+    for key, values_for_key in translations.items():
+        for occurrence, translation in enumerate(
+            values_for_key[occurrences[key] :], start=occurrences[key] + 1
+        ):
+            if contains_russian(translation):
+                report["removed_translations"].append(
+                    f"{SPECIAL_STRINGS}:{key}#{occurrence}"
+                )
+    return result
+
+
+def merge_conditions(source: Any, target: Any, report: dict[str, Any]) -> Any:
+    source_values = source[0]["aValues"]
+    target_values = target[0]["aValues"]
+    translations: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    for index in range(0, len(source_values), 7):
+        translations[source_values[index]].append(
+            (source_values[index + 1], source_values[index + 2])
+        )
+    result = copy.deepcopy(target)
+    values = result[0]["aValues"]
+    occurrences: Counter[str] = Counter()
+    for index in range(0, len(values), 7):
+        key = values[index]
+        occurrence = occurrences[key]
+        occurrences[key] += 1
+        if key not in translations or occurrence >= len(translations[key]):
+            continue
+        for offset, field_name in ((1, "friendly"), (2, "description")):
+            translation = translations[key][occurrence][offset - 1]
+            if not contains_russian(translation):
                 continue
-            trans = {}
-            for field in fields_to_translate:
-                if field in item:
-                    val = item[field]
-                    if not isinstance(val, str):
-                        warn(
-                            f"{rel_path}: поле '{field}' для '{name}' не строка, приведено к строке"
-                        )
-                        val = str(val)
-                    trans[field] = val
-            if trans:
-                old_translations[name] = trans
+            record_formatting_issues(
+                values[index + offset],
+                translation,
+                f"{SPECIAL_CONDITIONS}:{key}.{field_name}",
+                report,
+            )
+            values[index + offset] = translation
+            report["stats"]["translations_preserved"] += 1
+            report["preserved_fields"][f"conditions_simple.{field_name}"] += 1
+    for key, pairs in translations.items():
+        for occurrence, pair in enumerate(
+            pairs[occurrences[key] :], start=occurrences[key] + 1
+        ):
+            if any(contains_russian(value) for value in pair):
+                report["removed_translations"].append(
+                    f"{SPECIAL_CONDITIONS}:{key}#{occurrence}"
+                )
+    return result
 
-        try:
-            with open(target_path, "r", encoding="utf-8-sig") as f:
-                target_data = json.load(f)
-        except Exception as e:
-            error(f"Ошибка чтения целевого файла {target_path}: {e}")
-            stats["skipped_read_error"] += 1
+
+def merge_regular(source: Any, target: Any, relative: str, report: dict[str, Any]) -> Any:
+    source_records = record_index(source)
+    target_records = record_index(target)
+    if source_records is None or target_records is None:
+        if contains_translation(source):
+            raise ValueError(
+                f"{relative}: translated data has no stable top-level strName records"
+            )
+        return target
+
+    result = copy.deepcopy(target)
+    occurrences: Counter[str] = Counter()
+    for index, target_record in enumerate(result):
+        name = target_record["strName"]
+        occurrence = occurrences[name]
+        occurrences[name] += 1
+        if name in source_records and occurrence < len(source_records[name]):
+            result[index] = overlay_translations(
+                source_records[name][occurrence],
+                target_record,
+                report,
+                f"{relative}:{name}#{occurrence + 1}",
+            )
+    for name, records in source_records.items():
+        target_count = len(target_records.get(name, []))
+        for occurrence, record in enumerate(records[target_count:], start=target_count + 1):
+            if contains_translation(record):
+                report["removed_translations"].append(
+                    f"{relative}:{name}#{occurrence}"
+                )
+    return result
+
+
+def serializable_report(report: dict[str, Any]) -> dict[str, Any]:
+    return {
+        **report,
+        "stats": dict(sorted(report["stats"].items())),
+        "preserved_fields": dict(sorted(report["preserved_fields"].items())),
+        "formatting_issue_counts": dict(
+            sorted(report["formatting_issue_counts"].items())
+        ),
+    }
+
+
+def update_data(
+    source_root: Path,
+    game_root: Path,
+    output_root: Path | None,
+    in_place: bool,
+) -> dict[str, Any]:
+    source_root = source_root.resolve()
+    game_root = game_root.resolve()
+    if not source_root.is_dir() or not game_root.is_dir():
+        raise ValueError("translation and game data directories must exist")
+    if output_root is not None:
+        output_root = output_root.resolve()
+        if output_root.exists():
+            raise ValueError(f"output directory already exists: {output_root}")
+        if output_root == source_root:
+            raise ValueError("use --in-place to update the translation directory")
+
+    source_data = validate_tree(source_root)
+    game_files = json_files(game_root)
+    report: dict[str, Any] = {
+        "mode": "in-place" if in_place else "output" if output_root else "dry-run",
+        "translation_dir": str(source_root),
+        "game_dir": str(game_root),
+        "output_dir": str(output_root) if output_root else None,
+        "stats": Counter(),
+        "preserved_fields": Counter(),
+        "changed_files": [],
+        "repo_only_files": [],
+        "duplicate_special_keys": {},
+        "game_only_json_count": len(set(game_files) - set(source_data)),
+        "removed_translations": [],
+        "formatting_issue_counts": Counter(),
+        "formatting_issue_examples": [],
+    }
+
+    for relative in (SPECIAL_STRINGS, SPECIAL_CONDITIONS):
+        if relative in source_data:
+            report["duplicate_special_keys"][f"translation:{relative}"] = (
+                duplicate_special_keys(relative, source_data[relative])
+            )
+        if relative in game_files:
+            game_special = load_json(game_files[relative])
+            validate_special(relative, game_special)
+            report["duplicate_special_keys"][f"game:{relative}"] = (
+                duplicate_special_keys(relative, game_special)
+            )
+
+    destination_root = source_root if in_place else output_root
+    pending_changes: dict[str, Any] = {}
+    for relative, old_data in sorted(source_data.items()):
+        if relative.startswith("schemas/") or relative in SKIPPED_FILES:
+            report["stats"]["files_kept_intentionally"] += 1
             continue
-
-        if not isinstance(target_data, list):
-            error(f"Некорректная структура целевого файла {rel_path}. Skip.")
-            stats["skipped_bad_structure"] += 1
+        game_path = game_files.get(relative)
+        if game_path is None:
+            report["repo_only_files"].append(relative)
             continue
-
-        updated_objects = []
-        missing = 0
-        for item in target_data:
-            if not isinstance(item, dict):
-                updated_objects.append(item)
-                continue
-            new_item = item.copy()
-            name = new_item.get("strName")
-            if name and name in old_translations:
-                trans = old_translations[name]
-                for field in fields_to_translate:
-                    if field in new_item and field in trans:
-                        new_item[field] = trans[field]
-            else:
-                if name:
-                    missing += 1
-            updated_objects.append(new_item)
-
-        if missing:
-            warn(f"{rel_path}: для {missing} объектов не найдено переводов")
-
-        try:
-            os.makedirs(os.path.dirname(source_path), exist_ok=True)
-            with open(source_path, "w", encoding="utf-8") as f:
-                json.dump(updated_objects, f, ensure_ascii=False, indent=2)
-        except Exception as e:
-            error(f"Ошибка записи {rel_path}: {e}")
-            stats["skipped_write_error"] += 1
+        game_data = load_json(game_path)
+        validate_special(relative, game_data)
+        if relative == SPECIAL_STRINGS:
+            merged = merge_strings(old_data, game_data, report)
+        elif relative == SPECIAL_CONDITIONS:
+            merged = merge_conditions(old_data, game_data, report)
+        else:
+            merged = merge_regular(old_data, game_data, relative, report)
+        json.loads(json.dumps(merged, ensure_ascii=False))
+        report["stats"]["files_compared"] += 1
+        if merged == old_data:
+            report["stats"]["files_unchanged"] += 1
             continue
+        report["changed_files"].append(relative)
+        report["stats"]["files_changed"] += 1
+        pending_changes[relative] = merged
 
-        stats["processed"] += 1
+    if destination_root is not None:
+        if output_root is not None:
+            shutil.copytree(source_root, output_root)
+        for relative, merged in pending_changes.items():
+            write_json_atomic(destination_root / Path(relative), merged)
+        validate_tree(destination_root)
+    report["stats"]["removed_translation_targets"] = len(
+        report["removed_translations"]
+    )
+    return serializable_report(report)
 
-print(f"Обработано файлов:    {stats['processed']}")
-print(f"Обработано специальных файлов:        {stats['special']}")
-print(f"Пропущено (нет целевого файла):       {stats['skipped_no_target']}")
-print(f"Пропущено (ошибка чтения):            {stats['skipped_read_error']}")
-print(f"Пропущено (ошибка записи):            {stats['skipped_write_error']}")
-print(f"Пропущено (неверная структура):       {stats['skipped_bad_structure']}")
-print(f"Всего предупреждений:                 {stats['warnings']}")
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Update game structures while preserving existing Russian translations."
+    )
+    parser.add_argument(
+        "--translation-dir", type=Path, default=Path("src/ostranautsRu/data")
+    )
+    parser.add_argument("--game-dir", type=Path, required=True)
+    destination = parser.add_mutually_exclusive_group()
+    destination.add_argument("--output-dir", type=Path)
+    destination.add_argument("--in-place", action="store_true")
+    parser.add_argument("--report", type=Path)
+    args = parser.parse_args()
+
+    try:
+        report = update_data(
+            args.translation_dir, args.game_dir, args.output_dir, args.in_place
+        )
+    except Exception as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+
+    rendered = json.dumps(report, ensure_ascii=False, indent=2)
+    if args.report:
+        args.report.write_text(rendered + "\n", encoding="utf-8")
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    print(rendered)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

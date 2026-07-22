@@ -21,7 +21,7 @@ jobs:
           python-version: '3.x'
 
       - name: Run badge update script
-        run: python PercantageTracker.py
+        run: python PercantageTracker.py --update-readme
 
       - name: Check if README.MD changed
         id: check_diff
