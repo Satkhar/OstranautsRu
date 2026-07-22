@@ -609,7 +609,7 @@
   {
     "strName": "DataTXTMeat08",
     "strTitle": "PPP_History_08.TXT",
-    "strDesc": "In the years following the BNW/HLP containment break, reports of encounters with the remnants of the Perpetual Protein specimen proliferated throughout the system. Spacers have reportedly discovered pieces of the meat in ships and derelicts first in the Martian system and then far beyond. Accounts suggest that whilethe protein appears at first to remain dormant, contact with environmental gases such as oxygen, hydrogen, nitrogen, and especially carbon, promote rapid growth. Reports from some describe the protein as developing goat-like features, including teeth, horns, hooves, and even eyes.",
+    "strDesc": "In the years following the BNW/HLP containment break, reports of encounters with the remnants of the Perpetual Protein specimen proliferated throughout the system. Spacers have reportedly discovered pieces of the meat in ships and derelicts first in the Martian system and then far beyond. Accounts suggest that while the protein appears at first to remain dormant, contact with environmental gases such as oxygen, hydrogen, nitrogen, and especially carbon, promote rapid growth. Reports from some describe the protein as developing goat-like features, including teeth, horns, hooves, and even eyes.",
     "strImage": "encounters/ENCPlanetSunrise",
     "strColor": "Neutral",
     "aInverse": [],
@@ -1569,7 +1569,7 @@
   {
     "strName": "DataWIKIRingStationStats",
     "strTitle": "Ring Station Statistics",
-    "strDesc": "<b>Government:</b> Corporate oligarchy\n<b>Head of state:</b> Speaker Qiangguo Wei\n<b>Sovereignty:</b> Independent\n<b>Location:</b> Near-Ceres space\n<b>Established:</b> 2029\n<b>Major ports:</b> Zhonghuamen terminal (Gate of China, 中华门), The Ring; Port Mojave, Calico City\n<b>Industries:</b> Mining, smelting, metallurgy, ore refinement\n<b>Currency:</b> XNY\n<b>Population estimate:</b> 600,000\n<b>Languages:</b> Mandarin, English, Tagalog, Arabic\n<b>Religions:</b> Buddhism, Christianity, Atheism, Islam",
+    "strDesc": "<b>Government:</b> Corporate oligarchy\n<b>Head of state:</b> Speaker Qiangguo Wei\n<b>Sovereignty:</b> Independent\n<b>Location:</b> Near-Ceres space\n<b>Established:</b> 2029\n<b>Major ports:</b> Zhonghuamen Terminal (Gate of China, 中华门), The Ring; Port Mojave, Calico City\n<b>Industries:</b> Mining, smelting, metallurgy, ore refinement\n<b>Currency:</b> XNY\n<b>Population estimate:</b> 600,000\n<b>Languages:</b> Mandarin, English, Tagalog, Arabic\n<b>Religions:</b> Buddhism, Christianity, Atheism, Islam",
     "strImage": "encounters/ENCPlanetSunrise",
     "strColor": "Neutral",
     "aInverse": [

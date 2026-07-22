@@ -617,7 +617,7 @@
   {
     "strName": "PLOT_Messenger_Offer",
     "strTitle": "Ask about Career Issue",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] issue.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] issue.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -2241,7 +2241,7 @@
   {
     "strName": "PLOT_Messenger02_TurnInSplit",
     "strTitle": "Report Successful Career Help",
-    "strDesc": "[us] [reports] to [them] about [us-pos] successul conversation with [3rd].",
+    "strDesc": "[us] [reports] to [them] about [us-pos] successful conversation with [3rd].",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -2676,7 +2676,7 @@
   {
     "strName": "PLOT_MessengerCorp_Offer",
     "strTitle": "Ask about Corp Issues",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] issues with the corporation.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] issues with the corporation.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -3764,7 +3764,7 @@
   {
     "strName": "PLOT_MessengerFamily_Offer",
     "strTitle": "Ask about Family Issues",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] family issues.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] family issues.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -4763,7 +4763,7 @@
   {
     "strName": "PLOT_MessengerLegal_Offer",
     "strTitle": "Ask about Legal Issues",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] issues.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] issues.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -4822,7 +4822,7 @@
   {
     "strName": "PLOT_MessengerLegal_OfferReply01",
     "strTitle": "Offer",
-    "strDesc": "[us] uses code to explain a sensitive blackmail situation that threatens retaliation if [us-subj] [goes] to the authorities. [us-subj] [asks] [them] to discreetly speak with Officer [3rd] on [us-pos] behalf.",
+    "strDesc": "[us] [uses] code to explain a sensitive blackmail situation that threatens retaliation if [us-subj] [goes] to the authorities. [us-subj] [asks] [them] to discreetly speak with Officer [3rd] on [us-pos] behalf.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4864,7 +4864,7 @@
   {
     "strName": "PLOT_MessengerLegal_OfferReply03",
     "strTitle": "Offer",
-    "strDesc": "[us] describes a complex legal liability issue [us-subj] [is] facing regarding a recent accident. [us-subj] [says] it would help [us-obj] immensely if [them] spoke with Officer [3rd] on [us-pos] behalf.",
+    "strDesc": "[us] [describes] a complex legal liability issue [us-subj] [is] facing regarding a recent accident. [us-subj] [says] it would help [us-obj] immensely if [them] spoke with Officer [3rd] on [us-pos] behalf.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5011,7 +5011,7 @@
   {
     "strName": "PLOT_MessengerLegal_OfferReply10",
     "strTitle": "Offer",
-    "strDesc": "[us] requires help negotiating an extension on an early settlement of debts. [us-subj] [asks] [them] to speak with Officer [3rd] on [us-pos] behalf.",
+    "strDesc": "[us] [requires] help negotiating an extension on an early settlement of debts. [us-subj] [asks] [them] to speak with Officer [3rd] on [us-pos] behalf.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5053,7 +5053,7 @@
   {
     "strName": "PLOT_MessengerLegal_OfferReply12",
     "strTitle": "Offer",
-    "strDesc": "[us] took part in what turned out to be an illegal scheme, and wants to make a plea deal. [us-subj] [asks] [them] to speak with Officer [3rd] about [us-pos] options before they're willing to confess.",
+    "strDesc": "[us] took part in what turned out to be an illegal scheme, and [wants] to make a plea deal. [us-subj] [asks] [them] to speak with Officer [3rd] about [us-pos] options before [us-contractIs] willing to confess.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5074,7 +5074,7 @@
   {
     "strName": "PLOT_MessengerLegal_OfferReply13",
     "strTitle": "Offer",
-    "strDesc": "[us] was recently scammed at the local bar and knows exactly who did it but local authorities are dragging their feet. [us-subj] [asks] [them] to speak with Officer [3rd] about progressing the case.",
+    "strDesc": "[us] [was] recently scammed at the local bar and [knows] exactly who did it but local authorities are dragging their feet. [us-subj] [asks] [them] to speak with Officer [3rd] about progressing the case.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5116,7 +5116,7 @@
   {
     "strName": "PLOT_MessengerLegal_OfferReply15",
     "strTitle": "Offer",
-    "strDesc": "[us] acquired the deed to a developed portion of the station and wants to start collecting rent and dividends, but [needs] the local authority backing to do so safely. [us-subj] [asks] [them] to speak with Officer [3rd] on [us-pos] behalf.",
+    "strDesc": "[us] acquired the deed to a developed portion of the station and [wants] to start collecting rent and dividends, but [needs] the local authority backing to do so safely. [us-subj] [asks] [them] to speak with Officer [3rd] on [us-pos] behalf.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5896,7 +5896,7 @@
   {
     "strName": "PLOT_MessengerRomantic_StartTriggerFollow",
     "strTitle": "Trigger follow-up for the Romantic Issues Messenger Plot Start Beat",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -5916,7 +5916,7 @@
   {
     "strName": "PLOT_MessengerRomantic_StartTriggerFollowMale",
     "strTitle": "Trigger follow-up for the Romantic Issues Messenger Plot Start Beat",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5931,7 +5931,7 @@
   {
     "strName": "PLOT_MessengerRomantic_StartTriggerFollowFemale",
     "strTitle": "Trigger follow-up for the Romantic Issues Messenger Plot Start Beat",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5946,7 +5946,7 @@
   {
     "strName": "PLOT_MessengerRomantic_StartTriggerFollowNB",
     "strTitle": "Trigger follow-up for the Romantic Issues Messenger Plot Start Beat",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5961,7 +5961,7 @@
   {
     "strName": "PLOT_MessengerRomantic_StartTriggerFollowOther",
     "strTitle": "Trigger follow-up for the Romantic Issues Messenger Plot Start Beat",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -5975,7 +5975,7 @@
   {
     "strName": "PLOT_MessengerRomantic_Offer",
     "strTitle": "Ask about Matchmaking Desire",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] issues.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] issues.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -7185,7 +7185,7 @@
   {
     "strName": "PLOT_MessengerTechnical_Offer",
     "strTitle": "Ask about Technical Issues",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] issues.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] issues.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -7968,7 +7968,7 @@
   {
     "strName": "PLOT_MessengerTechnical_TurnInMed",
     "strTitle": "Report Back",
-    "strDesc": "[us] describes for [them] what solutions [3rd] recommended, then [asks] about the pay.",
+    "strDesc": "[us] [describes] for [them] what solutions [3rd] recommended, then [asks] about the pay.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -7991,7 +7991,7 @@
   {
     "strName": "PLOT_MessengerTechnical_TurnInHigh",
     "strTitle": "Report Back",
-    "strDesc": "[us] describes for [them] in detail all aspects of the solutions [3rd] recommended, then [asks] about pay.",
+    "strDesc": "[us] [describes] for [them] in detail all aspects of the solutions [3rd] recommended, then [asks] about pay.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -8581,7 +8581,7 @@
   {
     "strName": "PLOTChoiceFanBreakoutTeam02aReply",
     "strTitle": "",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -8603,7 +8603,7 @@
   {
     "strName": "PLOTChoiceFanBreakoutTeam02bReply",
     "strTitle": "",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -8625,7 +8625,7 @@
   {
     "strName": "PLOTChoiceFanBreakoutTeam02cReply",
     "strTitle": "",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -8760,7 +8760,7 @@
   {
     "strName": "PLOTChoiceFanSmokes02aReply",
     "strTitle": "",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -8782,7 +8782,7 @@
   {
     "strName": "PLOTChoiceFanSmokes02bReply",
     "strTitle": "",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -9518,7 +9518,7 @@
   {
     "strName": "PLOT_OKLGEmbassy_ReadyTrigger",
     "strTitle": "Trigger for the OKLG Embassy Plot Ready Beat",
-    "strDesc": "[us] aspires to obtain legal status eventually. Visit an embassy (such as those on OKLG Commercial).",
+    "strDesc": "[us] [aspires] to obtain legal status eventually. Visit an embassy (such as those on OKLG Commercial).",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -9616,7 +9616,7 @@
   {
     "strName": "SOCSeekVENCVisaLocalSponsorReply",
     "strTitle": "Provide Visa sponsorship to VENC",
-    "strDesc": "[us] gladly provides [them] local sponsorship for Permanent Resident status on Encantado.",
+    "strDesc": "[us] gladly [provides] [them] local sponsorship for Permanent Resident status on Encantado.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -9675,7 +9675,7 @@
   },
   {
     "strName": "SOCSeekVENCVisaAuthoritySponsorOKLG",
-    "strTitle": "Seek authority sponsorship to VENC",
+    "strTitle": "Seek Authority sponsorship to VENC",
     "strDesc": "[us] [asks] [them] if [them-subj] would sponsor [us-pos] application for Permanent Resident status status on Encantado.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
@@ -9760,7 +9760,7 @@
   {
     "strName": "CargoKioskVENCPriceChangePermRes",
     "strTitle": "Validate improved rates for residents",
-    "strDesc": "[them] improves rates for [us] based on permanent resident benefits.",
+    "strDesc": "[them] [improves] rates for [us] based on permanent resident benefits.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -9784,7 +9784,7 @@
   {
     "strName": "CargoKioskVENCPriceChangeCit",
     "strTitle": "Validate improved rates for citizens",
-    "strDesc": "[them] improves rates for [us] based on citizenship benefits.",
+    "strDesc": "[them] [improves] rates for [us] based on citizenship benefits.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -9808,7 +9808,7 @@
   {
     "strName": "CargoKioskVNCAPriceChangePermRes",
     "strTitle": "Validate improved rates for residents",
-    "strDesc": "[them] improves rates for [us] based on permanent resident benefits.",
+    "strDesc": "[them] [improves] rates for [us] based on permanent resident benefits.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -9832,7 +9832,7 @@
   {
     "strName": "CargoKioskVNCAPriceChangeCit",
     "strTitle": "Validate improved rates for citizens",
-    "strDesc": "[them] improves rates for [us] based on citizenship benefits.",
+    "strDesc": "[them] [improves] rates for [us] based on citizenship benefits.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -9856,7 +9856,7 @@
   {
     "strName": "FoodCartPriceChange",
     "strTitle": "Raise Prices",
-    "strDesc": "[them] increases sell discount rate for [us].",
+    "strDesc": "[them] [increases] sell discount rate for [us].",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -9878,7 +9878,7 @@
   {
     "strName": "FoodCartPriceChange2",
     "strTitle": "Raise Prices: Trader",
-    "strDesc": "[them] increases sell discount rate for [us].",
+    "strDesc": "[them] [increases] sell discount rate for [us].",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -9965,7 +9965,7 @@
   {
     "strName": "PLOTChoicePanhandlingStartTriggerRequestAllow",
     "strTitle": "Give $250",
-    "strDesc": "[us] makes a credit transfer to [them].",
+    "strDesc": "[us] [makes] a credit transfer to [them].",
     "strActionGroup": "Talk",
     "strTooltip": "Give [them-obj] money. What goes around comes around. Maybe next time you'll be asking them. Spacer life is hard all around.",
     "bIgnoreFeelings": true,
@@ -9989,7 +9989,7 @@
   {
     "strName": "PLOTChoicePanhandlingStartTriggerRequestAllowSelfless",
     "strTitle": "Give $250",
-    "strDesc": "[us] cheerfully transfers credits to [them].",
+    "strDesc": "[us] cheerfully [transfers] credits to [them].",
     "strActionGroup": "Talk",
     "strTooltip": "Give [them-obj] money. Life is hard, and every person deserves dignity, let alone a bite to share, not just those with economic value.",
     "bIgnoreFeelings": true,
@@ -10013,7 +10013,7 @@
   {
     "strName": "PLOTChoicePanhandlingStartTriggerRequestAllowSelfish",
     "strTitle": "Give $250",
-    "strDesc": "[us] begrudgingly transfers credits to [them], trying not to mutter too loudly about work ethic.",
+    "strDesc": "[us] begrudgingly [transfers] credits to [them], trying not to mutter too loudly about work ethic.",
     "strActionGroup": "Talk",
     "strTooltip": "Give [them-obj] money. Some people are takers, bottom-feeders siphoning off whatever others are willing to cast their way.",
     "bIgnoreFeelings": true,
@@ -10075,7 +10075,7 @@
   {
     "strName": "PLOTFixerTrustIssuesStart",
     "strTitle": "Trigger to Start the Fixer Trust Issues Plot",
-    "strDesc": "[us] starts trust issues plot.",
+    "strDesc": "[us] [starts] trust issues plot.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -10092,7 +10092,7 @@
   {
     "strName": "PLOTFixerTrustIssuesThreshold",
     "strTitle": "Trigger to Start the Fixer Trust Issues Threshold Phase",
-    "strDesc": "[us] advances trust issues plot.",
+    "strDesc": "[us] [advances] trust issues plot.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -10108,7 +10108,7 @@
   {
     "strName": "PLOTFixerTrustIssuesLEOFriend",
     "strTitle": "Trigger to Start the Fixer Trust Issues LEO Friend Phase",
-    "strDesc": "[us] advances trust issues plot.",
+    "strDesc": "[us] [advances] trust issues plot.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -10125,7 +10125,7 @@
   {
     "strName": "PLOTFixerTrustIssuesCrimEnemy",
     "strTitle": "Trigger to Start the Fixer Trust Issues Criminal Enemy Phase",
-    "strDesc": "[us] advances trust issues plot.",
+    "strDesc": "[us] [advances] trust issues plot.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -10142,7 +10142,7 @@
   {
     "strName": "PLOTFixerTrustIssuesNoTrade",
     "strTitle": "Trigger to Start the Fixer Trust Issues No Trade Phase",
-    "strDesc": "[us] advances trust issues plot.",
+    "strDesc": "[us] [advances] trust issues plot.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -10158,7 +10158,7 @@
   {
     "strName": "PLOTFixerTrustIssuesConfirmLEO",
     "strTitle": "Confirm Kill for Fixer",
-    "strDesc": "[us] snaps a photo of [them] to prove [them-pos] demise.",
+    "strDesc": "[us] [snaps] a photo of [them] to prove [them-pos] demise.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -10246,7 +10246,7 @@
   {
     "strName": "PLOT_Lonesome_01b",
     "strTitle": "Lament Love Life",
-    "strDesc": "[us] jokes with [them] about wanting a more active love life.",
+    "strDesc": "[us] [jokes] with [them] about wanting a more active love life.",
     "strActionGroup": "Talk",
     "bSocial": true,
     "bRandomInverse": true,
@@ -10526,7 +10526,7 @@
   {
     "strName": "PLOT_Lonesome_02b",
     "strTitle": "Rant about Love Life",
-    "strDesc": "[us] [rants] to [them] about craving a more active a love life.",
+    "strDesc": "[us] [rants] to [them] about craving a more active love life.",
     "strActionGroup": "Talk",
     "bSocial": true,
     "bRandomInverse": true,
@@ -11201,7 +11201,7 @@
   {
     "strName": "PLGAI_NewOKLGFixer_SolicitPlayerDo01",
     "strTitle": "Hint about Replacing Fixer",
-    "strDesc": "[us] [tells] [them] to look up [us-pos] buddy [3rd]. They're well connected and may be able to help.",
+    "strDesc": "[us] [tells] [them] to look up [us-pos] buddy [3rd]. [3rd-contractIs] well connected and may be able to help.",
     "strActionGroup": "Talk",
     "nLogging": 1,
     "bSocial": true,
@@ -11298,7 +11298,7 @@
   {
     "strName": "Plot_NewOKLGFixer_SolicitPlayerDo01AskAbout3rdStreet",
     "strTitle": "Discreetly Ask How Contact Can Help",
-    "strDesc": "[us] employs street slang and subtle gestures to ask (without asking) [them] how [3rd] can help with the Fixer being dead.",
+    "strDesc": "[us] [employs] street slang and subtle gestures to ask (without asking) [them] how [3rd] can help with the Fixer being dead.",
     "strActionGroup": "Talk",
     "nLogging": 1,
     "bSocial": true,
@@ -11322,7 +11322,7 @@
   {
     "strName": "Plot_NewOKLGFixer_SolicitPlayerDo01AskAbout3rdReplyStreet",
     "strTitle": "Discuss K-Leg Underworld",
-    "strDesc": "[us] appreciates [them]'s candor and responds with new respect. Matching the socially encrypted manner, [us-subj] share that [3rd] has rich connections eager to keep the blood of the station's unofficial economy flowing, and that [3rd] seems eager to play a larger role within K-Leg's power dynamics.",
+    "strDesc": "[us] [appreciates] [them]'s candor and [responds] with new respect. Matching the socially encrypted manner, [us-subj] [us-shares] that [3rd] [3rd-has] rich connections eager to keep the blood of the station's unofficial economy flowing, and that [3rd] [seems] eager to play a larger role within K-Leg's power dynamics.",
     "strActionGroup": "Talk",
     "nLogging": 1,
     "bSocial": true,
@@ -11360,7 +11360,7 @@
   {
     "strName": "PLOT_NewOKLGFixer_TalkToFixerNew",
     "strTitle": "Discuss OKLG Fixer",
-    "strDesc": "[us] mentions to [them] that [3rd] sent [us-obj] here, regarding the K-Leg Fixer's demise.",
+    "strDesc": "[us] [mentions] to [them] that [3rd] sent [us-obj] here, regarding the K-Leg Fixer's demise.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -11384,7 +11384,7 @@
   {
     "strName": "PLOT_NewOKLGFixer_TalkToFixerNewReply",
     "strTitle": "Discuss the Fixer Role",
-    "strDesc": "[us] listens to [them], inquires about [3rd], then [agrees] to take up the precarious role of fence for K-Leg's underworld. [us-subj] will make [us-pos] way to Mescaform.",
+    "strDesc": "[us] [listens] to [them], [us-inquires] about [3rd], then [us-agrees] to take up the precarious role of fence for K-Leg's underworld. [us-subj] will make [us-pos] way to Mescaform.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -13024,7 +13024,7 @@
   {
     "strName": "PLOT_ScavFetch_Offer",
     "strTitle": "Ask about Research Project Needs",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] engineering research project.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] engineering research project.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -13046,7 +13046,7 @@
   {
     "strName": "PLOT_ScavFetch_OfferReply",
     "strTitle": "Offer",
-    "strDesc": "[us] describes to [them] [us-pos] need for collaboration with an independent scavver not subject to Ayotimiwa's oversight.\nThey [is] willing to pay good money for 20 scrap carbon fiber.",
+    "strDesc": "[us] describes to [them] [us-pos] need for collaboration with an independent scavver not subject to Ayotimiwa's oversight.\n[us-subj] [is] willing to pay good money for 20 scrap carbon fiber.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -13132,7 +13132,7 @@
   {
     "strName": "PLOT_ScavFetch_DeliverReply",
     "strTitle": "Thanks",
-    "strDesc": "[us] [accepts] the delivery and makes the transaction.",
+    "strDesc": "[us] [accepts] the delivery and [makes] the transaction.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -13243,7 +13243,7 @@
   {
     "strName": "PLOT_ScavFetch02_Offer",
     "strTitle": "Ask about Research Project Needs",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] engineering research project.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] engineering research project.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -13265,7 +13265,7 @@
   {
     "strName": "PLOT_ScavFetch02_OfferReply",
     "strTitle": "Offer",
-    "strDesc": "[us] [thanks] [them] for [them-pos] previous help, and [reiterates] [us-pos] need for an independent collaborator who knows ships well.\nThey [is] willing to pay $10,000 for four undamaged Kang-brand RCS Intake Regulator.",
+    "strDesc": "[us] [thanks] [them] for [them-pos] previous help, and [reiterates] [us-pos] need for an independent collaborator who knows ships well.\n[us-subj] [is] willing to pay $10,000 for four undamaged Kang-brand RCS Intake Regulator.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -13425,7 +13425,7 @@
   {
     "strName": "PLOT_ScavFetch02_DeliverReply",
     "strTitle": "Thanks",
-    "strDesc": "[us] [accepts] the delivery and makes the transaction.",
+    "strDesc": "[us] [accepts] the delivery and [makes] the transaction.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -13466,7 +13466,7 @@
   {
     "strName": "PLOT_ScavFetch02_DeliverReplyFail",
     "strTitle": "Take Your Time",
-    "strDesc": "[us] reassures [them] [them-subj] can take [them-pos] time. [us-subj] [is] content working on other projects while [us-subj] [waits].",
+    "strDesc": "[us] [reassures] [them] [them-subj] can take [them-pos] time. [us-subj] [is] content working on other projects while [us-subj] [waits].",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -13522,7 +13522,7 @@
   {
     "strName": "PLOT_ScavFetch03_Offer",
     "strTitle": "Ask about Research Project Needs",
-    "strDesc": "[us] [asks] [them] what help [them-subj] [needs] for [them-pos] research project.",
+    "strDesc": "[us] [asks] [them] what help [them-subj] [them-needs] for [them-pos] research project.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -13544,7 +13544,7 @@
   {
     "strName": "PLOT_ScavFetch03_OfferReply",
     "strTitle": "Offer",
-    "strDesc": "[us] [thanks] [them] warmly for [them-pos] previous assistance. This time, they're seeking a rare piece that is still in working order.\nThey [is] willing to pay $40,000 for an intact Miura-brand RCS Intake Regulator.",
+    "strDesc": "[us] [thanks] [them] warmly for [them-pos] previous assistance. This time, [us-contractIs] seeking a rare piece that is still in working order.\n[us-subj] [is] willing to pay $40,000 for an intact Miura-brand RCS Intake Regulator.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -13629,7 +13629,7 @@
   {
     "strName": "PLOT_ScavFetch03_DeliverReply",
     "strTitle": "Thanks",
-    "strDesc": "[us] [accepts] the delivery and makes the transaction.",
+    "strDesc": "[us] [accepts] the delivery and [makes] the transaction.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -13669,7 +13669,7 @@
   {
     "strName": "PLOT_ScavFetch03_DeliverReplyFail",
     "strTitle": "Take Your Time",
-    "strDesc": "[us] reassures [them] [them-subj] can take [them-pos] time. [us-subj] [is] still working on other projects while [us-subj] [waits].",
+    "strDesc": "[us] [reassures] [them] [them-subj] can take [them-pos] time. [us-subj] [is] still working on other projects while [us-subj] [waits].",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -13944,7 +13944,7 @@
   {
     "strName": "PLOT_VLAFetch_DeliverReply",
     "strTitle": "Thanks",
-    "strDesc": "[us] [accepts] the delivery and makes the transaction.",
+    "strDesc": "[us] [accepts] the delivery and [makes] the transaction.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14096,7 +14096,7 @@
   {
     "strName": "PLOT_VLAFetch02_OfferReply",
     "strTitle": "Offer",
-    "strDesc": "[us] [thanks] [them] for [them-pos] previous help and discretion.\nThey [is] willing to pay $10,000 for an undamaged aerodynamic slant wall (either 1x3, 1x2, or 1x1) from the LA construction zone.",
+    "strDesc": "[us] [thanks] [them] for [them-pos] previous help and discretion.\n[us-subj] [is] willing to pay $10,000 for an undamaged aerodynamic slant wall (either 1x3, 1x2, or 1x1) from the LA construction zone.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14254,7 +14254,7 @@
   {
     "strName": "PLOT_VLAFetch02_DeliverReply",
     "strTitle": "Thanks",
-    "strDesc": "[us] [accepts] the delivery and makes the transaction.",
+    "strDesc": "[us] [accepts] the delivery and [makes] the transaction.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14295,7 +14295,7 @@
   {
     "strName": "PLOT_VLAFetch02_DeliverReplyFail",
     "strTitle": "Take Your Time",
-    "strDesc": "[us] reassures [them] [them-subj] can take [them-pos] time. [us-subj] [is] content working on other projects while [us-subj] wait.",
+    "strDesc": "[us] [reassures] [them] [them-subj] can take [them-pos] time. [us-subj] [is] content working on other projects while [us-subj] wait.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14373,7 +14373,7 @@
   {
     "strName": "PLOT_VLAFetch03_OfferReply",
     "strTitle": "Offer",
-    "strDesc": "[us] [thanks] [them] warmly for [them-pos] previous assistance. This time, they're seeking a valuable piece that is still in working order.\nThey [is] willing to pay $100,000 for an intact active stabilizer.",
+    "strDesc": "[us] [thanks] [them] warmly for [them-pos] previous assistance. This time, [us-contractIs] seeking a valuable piece that is still in working order.\n[us-subj] [is] willing to pay $100,000 for an intact active stabilizer.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14459,7 +14459,7 @@
   {
     "strName": "PLOT_VLAFetch03_DeliverReply",
     "strTitle": "Thanks",
-    "strDesc": "[us] [accepts] the delivery and makes the transaction.",
+    "strDesc": "[us] [accepts] the delivery and [makes] the transaction.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14499,7 +14499,7 @@
   {
     "strName": "PLOT_VLAFetch03_DeliverReplyFail",
     "strTitle": "Take Your Time",
-    "strDesc": "[us] reassures [them] [them-subj] can take [them-pos] time. [us-subj] [is] still working on other projects while [us-subj] wait.",
+    "strDesc": "[us] [reassures] [them] [them-subj] can take [them-pos] time. [us-subj] [is] still working on other projects while [us-subj] wait.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14577,7 +14577,7 @@
   {
     "strName": "PLOT_VLAFetch04_OfferReply",
     "strTitle": "Offer",
-    "strDesc": "[us] [thanks] [them] warmly for [them-pos] previous assistance. This time, they're seeking a valuable piece that is still in working order.\nThey [is] willing to pay $75,000 for an intact heavy lift rotor.",
+    "strDesc": "[us] [thanks] [them] warmly for [them-pos] previous assistance. This time, [us-contractIs] seeking a valuable piece that is still in working order.\n[us-subj] [is] willing to pay $75,000 for an intact heavy lift rotor.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14663,7 +14663,7 @@
   {
     "strName": "PLOT_VLAFetch04_DeliverReply",
     "strTitle": "Thanks",
-    "strDesc": "[us] [accepts] the delivery and makes the transaction.",
+    "strDesc": "[us] [accepts] the delivery and [makes] the transaction.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14703,7 +14703,7 @@
   {
     "strName": "PLOT_VLAFetch04_DeliverReplyFail",
     "strTitle": "Take Your Time",
-    "strDesc": "[us] reassures [them] [them-subj] can take [them-pos] time. [us-subj] [is] still working on other projects while [us-subj] wait.",
+    "strDesc": "[us] [reassures] [them] [them-subj] can take [them-pos] time. [us-subj] [is] still working on other projects while [us-subj] wait.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14781,7 +14781,7 @@
   {
     "strName": "PLOT_VLAFetch05_OfferReply",
     "strTitle": "Offer",
-    "strDesc": "[us] [thanks] [them] for [them-pos] previous help and discretion.\nThey [is] willing to pay $15,000 for one Beydat drone OS datafile found within construction or enforcer drones operating in the LA construction zone. Be careful!",
+    "strDesc": "[us] [thanks] [them] for [them-pos] previous help and discretion.\n[us-subj] [is] willing to pay $15,000 for one Beydat drone OS datafile found within construction or enforcer drones operating in the LA construction zone. Be careful!",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14867,7 +14867,7 @@
   {
     "strName": "PLOT_VLAFetch05_DeliverReply",
     "strTitle": "Thanks",
-    "strDesc": "[us] [accepts] the delivery and makes the transaction.",
+    "strDesc": "[us] [accepts] the delivery and [makes] the transaction.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -14908,7 +14908,7 @@
   {
     "strName": "PLOT_VLAFetch05_DeliverReplyFail",
     "strTitle": "Take Your Time",
-    "strDesc": "[us] reassures [them] [them-subj] can take [them-pos] time. [us-subj] [is] content working on other projects while [us-subj] wait.",
+    "strDesc": "[us] [reassures] [them] [them-subj] can take [them-pos] time. [us-subj] [is] content working on other projects while [us-subj] wait.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,

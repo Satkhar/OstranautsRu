@@ -112,6 +112,38 @@
     "CTTestThem": null
   },
   {
+    "strName": "PLGAIHygiene",
+    "strTitle": "Us is AI hygiene fixing",
+    "strDesc": "[us] [checks] [us-pos] hygiene.",
+    "strActionGroup": "Use",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "bHumanOnly": false,
+    "CTTestUs": "TIsNotPlayer",
+    "CTTestThem": null
+  },
+  {
+    "strName": "PLGAIUnwearSuit",
+    "strTitle": "Us is AI unwearing their suit",
+    "strDesc": "[us] [checks] [us-pos] suit situation.",
+    "strActionGroup": "Use",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "bHumanOnly": false,
+    "CTTestUs": "TIsHumanAwakeNotProne",
+    "CTTestThem": null
+  },
+  {
     "strName": "PLGAICrimeOKLGLEOArrest",
     "strTitle": "OKLG LEO Begins Arresting Criminal",
     "strDesc": "\"Suspect spotted,\" [us] says, looking at [them].",
@@ -128,6 +160,7 @@
     "strPledgeAdd": "AICrimeArrestOKLGLEODo",
     "bHumanOnly": false,
     "bIgnoreFeelings": true,
+    "ShipTestUs": "AnyShip_OKLG",
     "CTTestUs": "TIsAICrimeReadyArrest",
     "CTTestThem": "TIsCrimeOKLGArrest",
     "LootCondsUs": "CONDLEOArresting"
@@ -149,6 +182,7 @@
     "strPledgeAdd": "AICrimeArrestOKLGLEODo",
     "bHumanOnly": false,
     "bIgnoreFeelings": true,
+    "ShipTestUs": "AnyShip_OKLG",
     "CTTestUs": "TIsAICrimeReadyArrestStolenShip",
     "CTTestThem": "TIsCrimeOKLGArrestStolenShip",
     "LootCondsUs": "CONDLEOArresting",
@@ -1500,6 +1534,7 @@
     "strPledgeAdd": "AICrimeArrestCCRELEODo",
     "bHumanOnly": false,
     "bIgnoreFeelings": true,
+    "ShipTestUs": "AnyShip_BCRS",
     "CTTestUs": "TIsAICrimeReadyArrest",
     "CTTestThem": "TIsCrimeCCREArrest",
     "LootCondsUs": "CONDLEOArresting"
@@ -1908,6 +1943,7 @@
     "strPledgeAdd": "AICrimeArrestVenusLEODo",
     "bHumanOnly": false,
     "bIgnoreFeelings": true,
+    "ShipTestUs": "AnyStation_Venus",
     "CTTestUs": "TIsAICrimeReadyArrest",
     "CTTestThem": "TIsCrimeVenusArrest",
     "LootCondsUs": "CONDLEOArresting"
@@ -1989,6 +2025,24 @@
     "CTTestThem": "TIsAICrimeReady",
     "LootCondsUs": null,
     "LootCondsThem": null
+  },
+  {
+    "strName": "PLGAICrimeLEOArrestCancelScan",
+    "strTitle": "Scanning for Criminal",
+    "strDesc": "\"Scanning area,\" [us] [says].",
+    "strActionGroup": "Talk",
+    "nLogging": 2,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": "BblQuestion",
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsAICrimeReadyArrestCancelScan",
+    "CTTestThem": null,
+    "LootCondsUs": "CONDLEONotArresting"
   },
   {
     "strName": "PLGAICrimeVenusLEOArrestEnd",
@@ -3521,7 +3575,7 @@
   },
   {
     "strName": "PSPAIRobberyOpportunity",
-    "strTitle": "Adds robbery pledge to us",
+    "strTitle": "Adds derelict pirate robbery pledge to us",
     "strDesc": "[us] [gains] robbery pledge.",
     "nLogging": 0,
     "strTargetPoint": null,
@@ -3536,7 +3590,7 @@
   },
   {
     "strName": "PSPAIShipRobbery",
-    "strTitle": "Adds ship pirate robbery pledge to us",
+    "strTitle": "Adds pirate ship pilot robbery pledge to us",
     "strDesc": "[us] [gains] ship robbery pledge.",
     "nLogging": 0,
     "strTargetPoint": null,
@@ -3685,6 +3739,36 @@
     "strPledgeAdd": "AIFirefight"
   },
   {
+    "strName": "PSPAIRechargeAdd",
+    "strTitle": "Adds AI recharge pledge to us",
+    "strDesc": "[us] [gains] AI recharge pledge.",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "bHumanOnly": false,
+    "bIgnoreCancel": true,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "strPledgeAdd": "AIRechargeBatteries"
+  },
+  {
+    "strName": "PSPAIHygieneAdd",
+    "strTitle": "Adds AI hygiene pledge to us",
+    "strDesc": "[us] [gains] AI hygiene pledge.",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "bHumanOnly": false,
+    "bIgnoreCancel": true,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "strPledgeAdd": "AIHygiene"
+  },
+  {
     "strName": "PSPAIStandUp",
     "strTitle": "Adds AI stand up pledge to us",
     "strDesc": "[us] [gains] AI stand pledge.",
@@ -3698,6 +3782,21 @@
     "CTTestUs": null,
     "CTTestThem": null,
     "strPledgeAdd": "AIStandUp"
+  },
+  {
+    "strName": "PSPAIUnwearSuitAdd",
+    "strTitle": "Adds AI uwnear suit pledge to us",
+    "strDesc": "[us] [gains] AI unwearsuit pledge.",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "bHumanOnly": false,
+    "bIgnoreCancel": true,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "strPledgeAdd": "AIUnwearSuit"
   },
   {
     "strName": "PSPPoliceShakedownAdd",
@@ -4106,7 +4205,7 @@
   {
     "strName": "PSPAssignFundsBasic",
     "strTitle": "Adds basic funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4121,7 +4220,7 @@
   {
     "strName": "PSPAssignFundsStrataPR",
     "strTitle": "Adds perm res funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4136,7 +4235,7 @@
   {
     "strName": "PSPAssignFundsStrataCit",
     "strTitle": "Adds citizen funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4151,7 +4250,7 @@
   {
     "strName": "PSPAssignFundsCareerLEO",
     "strTitle": "Adds LEO funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4166,7 +4265,7 @@
   {
     "strName": "PSPAssignFundsCareerMgr",
     "strTitle": "Adds Manager funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4181,7 +4280,7 @@
   {
     "strName": "PSPAssignFundsCareerInfluencer",
     "strTitle": "Adds Influencer funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4196,7 +4295,7 @@
   {
     "strName": "PSPAssignFundsCareerTechnician",
     "strTitle": "Adds Technician funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4211,7 +4310,7 @@
   {
     "strName": "PSPAssignFundsCareerBartender",
     "strTitle": "Adds Bartender funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -4226,7 +4325,7 @@
   {
     "strName": "PSPAssignFundsCareerScientist",
     "strTitle": "Adds Scientist funds to them.",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],

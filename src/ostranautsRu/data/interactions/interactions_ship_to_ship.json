@@ -165,8 +165,7 @@
     "strColor": "Neutral",
     "aInverse": [
       "SHIPDockToggleOwnDock[DOCKID]",
-      "SHIPSelectTargetPort",
-      "SHIPProceedToDocking"
+      "them|SHIPMultiDockSelect"
     ],
     "bOpener": true,
     "bIgnoreFeelings": true,
@@ -204,48 +203,19 @@
     "ShipTestUs": "HasMultiplePortsTotal"
   },
   {
-    "strName": "SHIPSelectTargetPort",
-    "strTitle": "Change Target Dock",
-    "strDesc": "Change Target Port",
-    "strActionGroup": "Ship",
-    "strColor": "Neutral",
-    "aInverse": [
-      "SHIPMultiDockSelectAllow"
-    ],
-    "bOpener": true,
-    "fTargetPointRange": 100000000,
-    "bIgnoreFeelings": true,
-    "nLogging": 1,
-    "ShipTestThem": "HasMultiplePortsAvailable"
-  },
-  {
-    "strName": "SHIPSelectTargetPortForced",
-    "strTitle": "Change Target Dock",
-    "strDesc": "Change Target Port",
-    "strActionGroup": "Ship",
-    "strColor": "Neutral",
-    "aInverse": [
-      "SHIPMultiDockingStartAllowForced"
-    ],
-    "bOpener": true,
-    "fTargetPointRange": 100000000,
-    "bIgnoreFeelings": true,
-    "nLogging": 1,
-    "ShipTestThem": "HasMultiplePortsAvailable"
-  },
-  {
     "strName": "SHIPMultiDockSelectAllow",
-    "strTitle": "Request Dock",
+    "strTitle": "Select Port",
     "strDesc": "[them-regID], please choose a docking port.",
     "strActionGroup": "Ship",
     "strColor": "Neutral",
     "aInverse": [
-      "them#SHIPMultiDockingStartAllow"
+      "them#SHIPDock"
     ],
     "bOpener": true,
     "fTargetPointRange": 100000000,
     "bIgnoreFeelings": true,
-    "nLogging": 1
+    "nLogging": 0,
+    "ShipTestUs": "CanDockAnywhere"
   },
   {
     "strName": "SHIPProceedToDocking",
@@ -269,7 +239,6 @@
     "strActionGroup": "Ship",
     "strColor": "Neutral",
     "aInverse": [
-      "SHIPDockWithShipDenyDoesNotFitForced",
       "SHIPMultiDockingStartAllowForced"
     ],
     "bOpener": true,
@@ -286,8 +255,7 @@
     "strColor": "Neutral",
     "aInverse": [
       "SHIPDockToggleOwnDockForced[DOCKID]",
-      "SHIPSelectTargetPortForced",
-      "SHIPProceedToDockingForced"
+      "them|SHIPMultiDockSelectForced"
     ],
     "bOpener": true,
     "bIgnoreFeelings": true,
@@ -296,12 +264,15 @@
     "ShipTestUs": "NotAStationNotPlayer"
   },
   {
-    "strName": "SHIPProceedToDockingForced",
-    "strTitle": "Init Docking",
-    "strDesc": "Ready to proceed",
+    "strName": "SHIPMultiDockSelectForced",
+    "strTitle": "Docking",
+    "strDesc": "[them-shipfriendly], ready to proceed",
     "strActionGroup": "Ship",
     "strColor": "Neutral",
     "aInverse": [
+      "SHIPDockWithShipDenyDoesNotFit",
+      "SHIPDockDenyPortDoesNotFit",
+      "SHIPMultiDockSelectForcedAllow",
       "SHIPForceDockNoPilot,[us-regID],[them-regID]"
     ],
     "bOpener": true,
@@ -359,13 +330,13 @@
     "CTTestUs": "TIsPlayerOrPlayerCrew"
   },
   {
-    "strName": "SHIPMultiDockSelectAllow",
-    "strTitle": "Request Dock",
-    "strDesc": "[them-regID], please choose a docking port.",
+    "strName": "SHIPMultiDockSelectForcedAllow",
+    "strTitle": "Select Port",
+    "strDesc": "<...>",
     "strActionGroup": "Ship",
     "strColor": "Neutral",
     "aInverse": [
-      "them#SHIPDock"
+      "them#SHIPForceDockNoPilot"
     ],
     "bOpener": true,
     "fTargetPointRange": 100000000,
@@ -734,7 +705,7 @@
     "strDesc": "CODE 6700: Target out of range. Retry within 5km.",
     "strActionGroup": "Ship",
     "strColor": "StatusRed",
-    "fTargetPointRange": 40,
+    "fTargetPointRange": 10000000,
     "nLogging": 1
   },
   {
@@ -794,20 +765,10 @@
       "SHIPForceDockDenyRange"
     ],
     "bOpener": false,
-    "fTargetPointRange": 40,
+    "fTargetPointRange": 10000000,
     "bIgnoreFeelings": true,
     "nLogging": 1,
     "bHumanOnly": true
-  },
-  {
-    "strName": "SHIPForceDockDenyRangeNoPilot",
-    "strTitle": "Force Dock Deny because of Range",
-    "strDesc": "CODE 6700: Target out of range. Retry within 5km.",
-    "strActionGroup": "Ship",
-    "strColor": "StatusRed",
-    "aInverse": [],
-    "fTargetPointRange": 40,
-    "nLogging": 1
   },
   {
     "strName": "SHIPForceDockAllowNoPilot",
@@ -1281,7 +1242,7 @@
   {
     "strName": "SHIPHaulerTargetNotReachable",
     "strTitle": "Hauler",
-    "strDesc": "Correction, [them-regID], pickup canceled, no ship with sufficient range is on standby.",
+    "strDesc": "Correction, [them-regID], assistance canceled, no ship with sufficient range is on standby.",
     "strActionGroup": "Ship",
     "strColor": "Neutral",
     "aInverse": [],
@@ -2139,7 +2100,7 @@
   {
     "strName": "SHIPComingAllow",
     "strTitle": "Ship will come",
-    "strDesc": "[them-regID] flies to us.",
+    "strDesc": "Roger, [them-regID] is en route.",
     "strActionGroup": "Ship",
     "strColor": "SocialStatusGreen",
     "aInverse": [],

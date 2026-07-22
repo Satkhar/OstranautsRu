@@ -22,7 +22,7 @@
   {
     "strName": "PSPAssignAttractionMale",
     "strTitle": "Adds romantic preferences to us as a man",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -44,7 +44,7 @@
   {
     "strName": "PSPAssignAttractionMaleTitan",
     "strTitle": "Adds romantic preferences to us as a man from Titan",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -61,7 +61,7 @@
   {
     "strName": "PSPAssignAttractionMaleVenus",
     "strTitle": "Adds romantic preferences to us as a man from Venus",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -78,7 +78,7 @@
   {
     "strName": "PSPAssignAttractionMaleXinhua",
     "strTitle": "Adds romantic preferences to us as a man from Xinhua",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -95,7 +95,7 @@
   {
     "strName": "PSPAssignAttractionMaleEJDR",
     "strTitle": "Adds romantic preferences to us as a man from EJDR",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -112,7 +112,7 @@
   {
     "strName": "PSPAssignAttractionMaleVessel",
     "strTitle": "Adds romantic preferences to us as a man from the Belt or an independent Vessel",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -129,7 +129,7 @@
   {
     "strName": "PSPAssignAttractionMaleOther",
     "strTitle": "Adds romantic preferences to us as a man",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -146,7 +146,7 @@
   {
     "strName": "PSPAssignAttractionFemale",
     "strTitle": "Adds romantic preferences to us as a woman",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -168,7 +168,7 @@
   {
     "strName": "PSPAssignAttractionFemaleTitan",
     "strTitle": "Adds romantic preferences to us as a woman from Titan",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -185,7 +185,7 @@
   {
     "strName": "PSPAssignAttractionFemaleVenus",
     "strTitle": "Adds romantic preferences to us as a woman from Venus",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -202,7 +202,7 @@
   {
     "strName": "PSPAssignAttractionFemaleXinhua",
     "strTitle": "Adds romantic preferences to us as a woman from Xinhua",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -219,7 +219,7 @@
   {
     "strName": "PSPAssignAttractionFemaleEJDR",
     "strTitle": "Adds romantic preferences to us as a woman from EJDR",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -236,7 +236,7 @@
   {
     "strName": "PSPAssignAttractionFemaleVessel",
     "strTitle": "Adds romantic preferences to us as a woman from the Belt or an independent Vessel",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -253,7 +253,7 @@
   {
     "strName": "PSPAssignAttractionFemaleOther",
     "strTitle": "Adds romantic preferences to us as a woman",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -270,7 +270,7 @@
   {
     "strName": "PSPAssignAttractionNB",
     "strTitle": "Adds romantic preferences to us as NB",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -292,7 +292,7 @@
   {
     "strName": "PSPAssignAttractionNBTitan",
     "strTitle": "Adds romantic preferences to us as a NB from Titan",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -309,7 +309,7 @@
   {
     "strName": "PSPAssignAttractionNBVenus",
     "strTitle": "Adds romantic preferences to us as a NB from Venus",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -326,7 +326,7 @@
   {
     "strName": "PSPAssignAttractionNBXinhua",
     "strTitle": "Adds romantic preferences to us as a NB from Xinhua",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -343,7 +343,7 @@
   {
     "strName": "PSPAssignAttractionNBEJDR",
     "strTitle": "Adds romantic preferences to us as a NB from EJDR",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -360,7 +360,7 @@
   {
     "strName": "PSPAssignAttractionNBVessel",
     "strTitle": "Adds romantic preferences to us as a NB from the Belt or an independent Vessel",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -377,7 +377,7 @@
   {
     "strName": "PSPAssignAttractionNBOther",
     "strTitle": "Adds romantic preferences to us as NB",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -394,7 +394,7 @@
   {
     "strName": "PSPAssignAttractionOther",
     "strTitle": "Adds romantic preferences to us",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -433,7 +433,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyCitizen",
     "strTitle": "Adds relationship preferences to us as a NB from Titan",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -455,7 +455,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyTitanCitizen",
     "strTitle": "Adds relationship preferences to us as a NB from Titan",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -470,7 +470,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyVenusCitizen",
     "strTitle": "Adds relationship preferences to us as a NB from Venus",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -485,7 +485,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyXinhuaCitizen",
     "strTitle": "Adds relationship preferences to us as a NB from Xinhua",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -500,7 +500,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyEJDRCitizen",
     "strTitle": "Adds relationship preferences to us as a NB from EJDR",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -515,7 +515,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyVesselCitizen",
     "strTitle": "Adds relationship preferences to us as a NB from the Belt or an independent Vessel",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -530,7 +530,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyOtherCitizen",
     "strTitle": "Adds relationship preferences to us",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -544,7 +544,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyTitan",
     "strTitle": "Adds relationship preferences to us as a NB from Titan",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -559,7 +559,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyVenus",
     "strTitle": "Adds relationship preferences to us as a NB from Venus",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -574,7 +574,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyXinhua",
     "strTitle": "Adds relationship preferences to us as a NB from Xinhua",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -589,7 +589,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyEJDR",
     "strTitle": "Adds relationship preferences to us as a NB from EJDR",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -604,7 +604,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyVessel",
     "strTitle": "Adds relationship preferences to us as a NB from the Belt or an independent Vessel",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -619,7 +619,7 @@
   {
     "strName": "PSPAssignAttractionMonoPolyOther",
     "strTitle": "Adds relationship preferences to us",
-    "strDesc": "None",
+    "strDesc": null,
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],

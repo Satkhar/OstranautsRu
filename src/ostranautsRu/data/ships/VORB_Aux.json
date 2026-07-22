@@ -1,13 +1,13 @@
 [
   {
     "strName": "VORB_Aux",
-    "strRegID": "V-EK7",
+    "strRegID": "H-XT6",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 0.3333333,
+    "fTimeEngaged": 118.3449,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-M-P4Z",
+      "strID": "CO-H-XT6",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "M-P4Z",
+      "strCondID": "H-XT6",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,11 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "O-UMD",
-        "V-EK7"
+        "V-EK7",
+        "H-XT6"
       ],
-      "strFriendlyName": "CO-M-P4Z",
-      "strRegIDLast": "V-EK7",
+      "strFriendlyName": "CO-H-XT6",
+      "strRegIDLast": "H-XT6",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -5165,7 +5166,7 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "53ab4613-565f-45d1-98e0-006c1cce4791",
+        "strID": "a031d866-1d3c-4c6b-ad76-01c1b9e52c75",
         "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
       },
       {
@@ -5173,15 +5174,15 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "160230a0-f5a8-48b8-b0bb-b3b60e7f31a9",
-        "strParentID": "53ab4613-565f-45d1-98e0-006c1cce4791"
+        "strID": "6a88e600-d107-46e2-b39c-b2473f26e8db",
+        "strParentID": "a031d866-1d3c-4c6b-ad76-01c1b9e52c75"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "7f97dac4-2e31-40a9-8048-665dc1ca0059",
+        "strID": "41eb0ea5-0b24-4c13-8af7-97f86184dc93",
         "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
       },
       {
@@ -5189,15 +5190,15 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "97e2600b-02c3-4ce1-b5c1-4c9361f81b7a",
-        "strParentID": "7f97dac4-2e31-40a9-8048-665dc1ca0059"
+        "strID": "295b55d2-6449-4d0d-9340-8f789a83d448",
+        "strParentID": "41eb0ea5-0b24-4c13-8af7-97f86184dc93"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "01f5246b-c359-48f7-9e32-ad921335cd1d",
+        "strID": "0af1418b-a085-407c-b77d-10c171f001af",
         "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
       },
       {
@@ -5205,15 +5206,15 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "7848999b-39ba-445a-b6d1-3254f9595e87",
-        "strParentID": "01f5246b-c359-48f7-9e32-ad921335cd1d"
+        "strID": "d0926403-abd7-4db1-b6ab-299627c4fca5",
+        "strParentID": "0af1418b-a085-407c-b77d-10c171f001af"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "6a6252f3-1797-4875-856b-9cc04dc1732a",
+        "strID": "6b26ef7f-6249-4c5c-8bd8-4110c58151f1",
         "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
       },
       {
@@ -5221,15 +5222,15 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "dd453253-78a2-40c2-a9cf-2e8263805402",
-        "strParentID": "6a6252f3-1797-4875-856b-9cc04dc1732a"
+        "strID": "e81247cf-faad-4ff0-96d1-06bc53a9b4db",
+        "strParentID": "6b26ef7f-6249-4c5c-8bd8-4110c58151f1"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "dd4b5f44-8374-4d33-97a7-8cf76ca4fb28",
+        "strID": "124f7616-ccd0-4ac4-9e8f-6ffa851f14fd",
         "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
       },
       {
@@ -5237,15 +5238,15 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "e280a4d6-aa10-4ecd-931b-8fb8a9b2bbe1",
-        "strParentID": "dd4b5f44-8374-4d33-97a7-8cf76ca4fb28"
+        "strID": "c5c186d1-4a09-4ea9-8407-aa355cbbe405",
+        "strParentID": "124f7616-ccd0-4ac4-9e8f-6ffa851f14fd"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "cb3a8104-b4ac-475d-b525-679507687640",
+        "strID": "49ebab87-82a3-4c6f-8b97-6a9c33036ba0",
         "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
       },
       {
@@ -5253,15 +5254,15 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "516e9fff-324e-474a-8f2c-7d5070ded8f7",
-        "strParentID": "cb3a8104-b4ac-475d-b525-679507687640"
+        "strID": "47e99593-ca49-4f4e-8cff-bf432c268d66",
+        "strParentID": "49ebab87-82a3-4c6f-8b97-6a9c33036ba0"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "45be2f75-b95f-4605-9a2a-6fb38ab4c374",
+        "strID": "0d4b2979-cddf-4830-8534-4ab543563f16",
         "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
       },
       {
@@ -5269,56 +5270,8 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "6ddc0bfb-4fc0-427f-a9e5-b9357d8cda24",
-        "strParentID": "45be2f75-b95f-4605-9a2a-6fb38ab4c374"
-      },
-      {
-        "strName": "ItmDrinkPouch01",
-        "fX": -5.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "10ae94a9-d70d-43f8-bd5f-612ab22b7ff9",
-        "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
-      },
-      {
-        "strName": "LiquidCoffee",
-        "fX": -5.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "990f1a7f-b954-4564-b278-df97d5efd15b",
-        "strParentID": "10ae94a9-d70d-43f8-bd5f-612ab22b7ff9"
-      },
-      {
-        "strName": "ItmDrinkPouch01",
-        "fX": -5.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "07f2c354-b6a6-4373-9ae0-13b05f38feae",
-        "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
-      },
-      {
-        "strName": "LiquidCoffee",
-        "fX": -5.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "a75cb753-fd5c-4e48-a7f5-e7543d4ba0e5",
-        "strParentID": "07f2c354-b6a6-4373-9ae0-13b05f38feae"
-      },
-      {
-        "strName": "ItmDrinkPouch01",
-        "fX": -5.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "625084ca-5c13-4097-a1d3-b1d3741c522b",
-        "strParentID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
-      },
-      {
-        "strName": "LiquidCoffee",
-        "fX": -5.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "ead7a56a-182e-477f-b9ff-d0a44afd88e2",
-        "strParentID": "625084ca-5c13-4097-a1d3-b1d3741c522b"
+        "strID": "6515a95c-175c-4dfb-b59a-cb61d1d61516",
+        "strParentID": "0d4b2979-cddf-4830-8534-4ab543563f16"
       },
       {
         "strName": "ItmVendingMachineCoffee",
@@ -5869,28 +5822,28 @@
         "fX": -16.0,
         "fY": 14.0,
         "fRotation": 0.0,
-        "strID": "81fe61d3-8eb7-4be2-a6c3-62ec39a66a1b"
+        "strID": "99f2e228-2898-4c44-b417-2b2c986f5694"
       },
       {
         "strName": "Compartment",
         "fX": -13.0,
         "fY": 10.0,
         "fRotation": 0.0,
-        "strID": "fd8b98f1-853c-40fe-9604-b61aaefced3e"
+        "strID": "70378f11-f1db-4866-9577-69da8589ee63"
       },
       {
         "strName": "Compartment",
         "fX": -11.0,
         "fY": 10.0,
         "fRotation": 0.0,
-        "strID": "18ea6cef-a56f-4852-8fc0-b6bd1c65ed39"
+        "strID": "4d334cea-c5f8-4a01-8423-993c7f91c545"
       },
       {
         "strName": "Compartment",
         "fX": -6.0,
         "fY": 9.0,
         "fRotation": 0.0,
-        "strID": "dd618f63-330a-48d5-9410-ffaa32065d37"
+        "strID": "82aee6fd-b63d-428a-ab1d-26f29d9ef7a6"
       }
     ],
     "aShallowPSpecs": [
@@ -5957,7 +5910,7 @@
               "strType",
               "Pspec",
               "strLoot",
-              "OKLGLEO",
+              "SpawnRandomVNCALEO",
               "strRange",
               "0",
               "strCount",
@@ -5979,12 +5932,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
-      "vPosy": -1.78815523968264e-07,
+      "vPosx": -0.0272968530477124,
+      "vPosy": -0.0398234548152306,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
-      "vVelY": -1.07289311183488e-06,
+      "vVelX": -0.000241701008795191,
+      "vVelY": -0.000352618288439051,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -5999,13 +5952,70 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4135
+        65627498970.9791,
+        65627498968.9678,
+        65627498966.9648,
+        65627498964.9633,
+        65627498962.9439,
+        65627498960.9311,
+        65627498958.9301,
+        65627498956.913,
+        65627498954.9095,
+        65627498952.9088,
+        65627498950.9078,
+        65627498948.9061,
+        65627498946.9057,
+        65627498944.8999,
+        65627498942.8992,
+        65627498940.8944,
+        65627498938.8933,
+        65627498936.884,
+        65627498934.8699,
+        65627498932.8554
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -0.0269353503113413,
+        -0.0264492224106517,
+        -0.025965090127091,
+        -0.0254813414752417,
+        -0.0249932295188889,
+        -0.0245067354166435,
+        -0.0240230996713126,
+        -0.0235355846458551,
+        -0.0230513209559196,
+        -0.022567753893987,
+        -0.0220841095283526,
+        -0.0216002983301234,
+        -0.0211168160495318,
+        -0.0206320014483009,
+        -0.0201484333510035,
+        -0.0196638836368527,
+        -0.0191802045559688,
+        -0.0186945539606771,
+        -0.0182077513566661,
+        -0.0177208412058358
       ],
       "aPathRecentY": [
-        -1.78815523968264e-07
+        -0.0392960574460568,
+        -0.0385868440705806,
+        -0.0378805421066036,
+        -0.0371747998240204,
+        -0.0364626919041001,
+        -0.0357529442761339,
+        -0.035047366713191,
+        -0.03433612965745,
+        -0.0336296359843395,
+        -0.0329241586238017,
+        -0.0322185684846737,
+        -0.0315127349529991,
+        -0.0308073812802007,
+        -0.0301000838810361,
+        -0.0293946050100017,
+        -0.028687694055351,
+        -0.0279820532700469,
+        -0.027273536236772,
+        -0.0265633385347034,
+        -0.0258529839322747
       ],
       "vAccLift": {
         "x": 0.0,
@@ -6028,7 +6038,7 @@
     },
     "aRooms": [
       {
-        "strID": "81fe61d3-8eb7-4be2-a6c3-62ec39a66a1b",
+        "strID": "99f2e228-2898-4c44-b417-2b2c986f5694",
         "bVoid": true,
         "aTiles": [
           0,
@@ -6275,7 +6285,7 @@
         "roomValue": 498.0
       },
       {
-        "strID": "fd8b98f1-853c-40fe-9604-b61aaefced3e",
+        "strID": "70378f11-f1db-4866-9577-69da8589ee63",
         "bVoid": false,
         "aTiles": [
           123,
@@ -6317,10 +6327,10 @@
           428
         ],
         "roomSpec": "Engineering",
-        "roomValue": 39276.9993311167
+        "roomValue": 49335.2979100256
       },
       {
-        "strID": "18ea6cef-a56f-4852-8fc0-b6bd1c65ed39",
+        "strID": "4d334cea-c5f8-4a01-8423-993c7f91c545",
         "bVoid": false,
         "aTiles": [
           125,
@@ -6337,7 +6347,7 @@
         "roomValue": 141135.0
       },
       {
-        "strID": "dd618f63-330a-48d5-9410-ffaa32065d37",
+        "strID": "82aee6fd-b63d-428a-ab1d-26f29d9ef7a6",
         "bVoid": false,
         "aTiles": [
           160,
@@ -6594,7 +6604,7 @@
     "designation": "Orbital Station",
     "publicName": "Venus Orbital: Auxiliary Docking Port",
     "dimensions": "9.60m x 7.36m",
-    "fShallowMass": 8849.22,
+    "fShallowMass": 8848.563,
     "fShallowRCSRemass": 0.0,
     "fShallowRCSRemassMax": 0.0,
     "fShallowFusionRemain": 0.0,
@@ -6624,6 +6634,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 23,
-    "nCols": 30
+    "nCols": 30,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

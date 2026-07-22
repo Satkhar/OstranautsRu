@@ -683,7 +683,7 @@
   {
     "strName": "ACTMeleeWeaponShaft",
     "strTitle": "Взмах: ",
-    "strDesc": "[us] [swings] [them].",
+    "strDesc": "[us] [swings] at [them].",
     "strTooltip": "Attempt to strike in melee with a long object for hefty hits.",
     "strActionGroup": "Fight",
     "strTargetPoint": "use",
@@ -2153,7 +2153,7 @@
   {
     "strName": "ACTSurrenderDemandAllowPlayer",
     "strTitle": "Согласиться Сдаться",
-    "strDesc": "[us] [surrenders] [them].",
+    "strDesc": "[us] [surrenders] to [them].",
     "strActionGroup": "Talk",
     "strTargetPoint": "use",
     "fTargetPointRange": 7,

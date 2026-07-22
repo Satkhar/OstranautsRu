@@ -35,8 +35,8 @@
   },
   {
     "strName": "Tick1HourSleepComfortably",
-    "strTitle": "Snoozing Comfortably (Non-Sleep Shift)",
-    "strDesc": "Focus on snoozing comfortably during down time\n(less effective outside sleep shift)",
+    "strTitle": "Sleeping Comfortably",
+    "strDesc": "Focus on snoozing comfortably during down time",
     "strActionGroup": "Use",
     "strColor": "Dialogue",
     "aInverse": [],
@@ -69,8 +69,8 @@
   },
   {
     "strName": "Tick1HourSleep",
-    "strTitle": "Snoozing (Non-Sleep Shift)",
-    "strDesc": "Focus on trying to sleep during down time\n(less effective outside sleep shift)",
+    "strTitle": "Sleeping",
+    "strDesc": "Focus on trying to sleep during down time",
     "strActionGroup": "Use",
     "strColor": "Dialogue",
     "aInverse": [],
@@ -101,8 +101,8 @@
   },
   {
     "strName": "Tick1HourSleepMedical",
-    "strTitle": "Medical Recovery (Non-Sleep Shift)",
-    "strDesc": "Focus on trying to heal during down time\n(less effective outside sleep shift)",
+    "strTitle": "Medical Recovery",
+    "strDesc": "Focus on trying to heal and sleep during down time",
     "strActionGroup": "Use",
     "strColor": "Dialogue",
     "aInverse": [],
@@ -119,7 +119,7 @@
   {
     "strName": "Tick1HourSleepMedicalOnSleepShift",
     "strTitle": "Medical Recovery",
-    "strDesc": "Focus on trying to heal during down time",
+    "strDesc": "Focus on trying to heal and sleep during down time",
     "strActionGroup": "Use",
     "strColor": "Dialogue",
     "aInverse": [],

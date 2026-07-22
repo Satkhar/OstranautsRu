@@ -343,8 +343,8 @@
   },
   {
     "strName": "MSAlarmCO2SwitchRedAllow",
-    "strTitle": "",
-    "strDesc": "[us] [switches] to red.",
+    "strTitle": "CO2 Alert",
+    "strDesc": "Warning: Sensor has detected a high concentration of CO2.",
     "strTargetPoint": null,
     "fTargetPointRange": 0,
     "strAnim": null,
@@ -425,8 +425,8 @@
   },
   {
     "strName": "MSAlarmContaminantsSwitchRedAllow",
-    "strTitle": "",
-    "strDesc": "[us] [switches] to red.",
+    "strTitle": "Contaminants Alert",
+    "strDesc": "Warning: Sensor has detected unsafe levels of H2SO4 and/or NH3.",
     "strTargetPoint": null,
     "fTargetPointRange": 0,
     "strAnim": null,
@@ -507,8 +507,8 @@
   },
   {
     "strName": "MSAlarmN2SwitchRedAllow",
-    "strTitle": "",
-    "strDesc": "[us] [switches] to red.",
+    "strTitle": "Low N2 pressure alert",
+    "strDesc": "Warning: Sensor has detected N2 pressure below optimal levels.",
     "strTargetPoint": null,
     "fTargetPointRange": 0,
     "strAnim": null,
@@ -589,8 +589,8 @@
   },
   {
     "strName": "MSAlarmO2SwitchRedAllow",
-    "strTitle": "",
-    "strDesc": "[us] [switches] to red.",
+    "strTitle": "Low O2 pressure alert",
+    "strDesc": "Warning: Sensor has detected O2 pressure below safe levels.",
     "strTargetPoint": null,
     "fTargetPointRange": 0,
     "strAnim": null,
@@ -3248,7 +3248,7 @@
     "nLogging": 1,
     "LootCTsUs": null,
     "LootCTsThem": null,
-    "CTTestUs": "TIsDockSys03Open",
+    "CTTestUs": "TIsDockSys03OpenNotDmg",
     "CTTestThem": null,
     "aLootItms": [],
     "objLootModeSwitch": "ItmDockSys03Closed"
@@ -3269,7 +3269,7 @@
     "nLogging": 1,
     "LootCTsUs": "CTAddAutoClose",
     "LootCTsThem": null,
-    "CTTestUs": "TIsDockSys03Open",
+    "CTTestUs": "TIsDockSys03OpenNotDmg",
     "CTTestThem": null,
     "aLootItms": [],
     "objLootModeSwitch": "ItmDockSys03Closed"
@@ -3290,7 +3290,7 @@
     "nLogging": 1,
     "LootCTsUs": null,
     "LootCTsThem": null,
-    "CTTestUs": "TIsDockSys03Closed",
+    "CTTestUs": "TIsDockSys03ClosedNotDmg",
     "CTTestThem": null,
     "aLootItms": [],
     "objLootModeSwitch": "ItmDockSys03Open"
@@ -3311,7 +3311,7 @@
     "nLogging": 1,
     "LootCTsUs": "CTRemoveAutoClose",
     "LootCTsThem": null,
-    "CTTestUs": "TIsDockSys03Closed",
+    "CTTestUs": "TIsDockSys03ClosedNotDmg",
     "CTTestThem": null,
     "aLootItms": [],
     "objLootModeSwitch": "ItmDockSys03Open"

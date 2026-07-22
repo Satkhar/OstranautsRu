@@ -957,7 +957,7 @@
   {
     "strName": "PLOT_Meat_MeatEngaged03ReplyCultist",
     "strTitle": "Embrace the Meat",
-    "strDesc": "[us] [engages] eagerly about the essence and significance of this meat. [us-subj] [asks] if it has spoken to [them] and [insists] that coincidence cannot explain its emergence here and now, right?",
+    "strDesc": "[us] [engages] eagerly about the essence and significance of this meat. [us-subj] [asks] if it has spoken to [them] and [us-insists] that coincidence cannot explain its emergence here and now, right?",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,
@@ -1416,7 +1416,7 @@
   {
     "strName": "PLOT_Meat_MeatKnown04ReplyModerate",
     "strTitle": "Shrugs",
-    "strDesc": "[us] [says] that to fully exploit this organism's potential, a comprehensive extraction and analysis are required.\nFrom a sample of muscles from four distinct limbs, study the unique cellular metablism mechanisms. Extract keratin and growth factors from at least two horns, which likely regulate and support enhanced metabolic processes in the absence of skeletal structure. From the eye, extract the photoreceptive retinal compounds, potentially acting as a light-driven catalyst for rapid growth. By synthesizing these principles and intact physical components, we may unlock safe means to harness an endless, regenerative food supply.",
+    "strDesc": "[us] [says] that to fully exploit this organism's potential, a comprehensive extraction and analysis are required.\nFrom a sample of muscles from four distinct limbs, study the unique cellular metabolism mechanisms. Extract keratin and growth factors from at least two horns, which likely regulate and support enhanced metabolic processes in the absence of skeletal structure. From the eye, extract the photoreceptive retinal compounds, potentially acting as a light-driven catalyst for rapid growth. By synthesizing these principles and intact physical components, we may unlock safe means to harness an endless, regenerative food supply.",
     "strActionGroup": "Talk",
     "aInverse": [],
     "fDuration": 0.0005,

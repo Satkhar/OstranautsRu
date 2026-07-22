@@ -1935,7 +1935,7 @@
   {
     "strName": "PLOT_Merga_MergaEngaged01",
     "strTitle": "Ask to Present Evidence",
-    "strDesc": "[us] [asks] [them] if [them-subj] can present evidence on a certain suspect in the Middlemist case.",
+    "strDesc": "[us] [asks] [them] if [us-subj] can present evidence on a certain suspect in the Middlemist case.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [
@@ -2794,7 +2794,7 @@
   {
     "strName": "PLOT_Merga_MergaEngaged02",
     "strTitle": "Consider Racing Icon as Suspect",
-    "strDesc": "It's always the spouse. With associates in the Briar Rose and money to spare, [racing_icon] certainly has the means to kill Middlemist. But why would they risk their reputation so publicly?",
+    "strDesc": "It's always the spouse. With associates in the Briar Rose and money to spare, [racing_icon-surname] certainly has the means to kill Middlemist. But why would they risk their reputation so publicly?",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -2851,7 +2851,7 @@
   {
     "strName": "PLOT_Merga_MergaEngaged05",
     "strTitle": "Nurture Hunch for Racing Icon",
-    "strDesc": "[racing_icon] almost certainly lied about their alibi, as they were likely sober on the night of Middlemist's disappearance. But where were they going in such a hurry?",
+    "strDesc": "[racing_icon] almost certainly lied about [racing_icon-pos] alibi, as [racing_icon-subj] was likely sober on the night of Middlemist's disappearance. But where was [racing_icon-subj] going in such a hurry?",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -2871,7 +2871,7 @@
   {
     "strName": "PLOT_Merga_MergaEngaged06",
     "strTitle": "Disprove Alibi",
-    "strDesc": "[us] [shows] [them] the footage [3rd] made of the racing icon sober on the night of Middlemist's disappearance and [us-asks] why [them-subj] would lie about being drunk.",
+    "strDesc": "[us] [shows] [them] the footage [3rd] made of [racing_icon-surname] sober on the night of Middlemist's disappearance and [us-asks] why [them-subj] would lie about being drunk.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [

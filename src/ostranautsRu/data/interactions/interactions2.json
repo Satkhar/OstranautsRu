@@ -67,11 +67,12 @@
     "fDuration": 0.0017,
     "strThemType": "Self",
     "bOpener": true,
+    "bHumanOnly": true,
     "strRaiseUI": null,
     "nLogging": 1,
     "LootCTsUs": "CTAchievementUs",
     "LootCTsThem": null,
-    "CTTestUs": "TIsValidSocialTargetStrict",
+    "CTTestUs": "TIsValidSocialTargetStrictNoAI",
     "CTTestThem": null,
     "aLootItms": [],
     "objLootModeSwitch": null,
@@ -482,7 +483,7 @@
   {
     "strName": "SOCWarnOff",
     "strTitle": "Предупредить",
-    "strDesc": "[us] [warns] [them].",
+    "strDesc": "[us] [warns] [them] off.",
     "strActionGroup": "Talk",
     "strTargetPoint": "talk",
     "fTargetPointRange": 2.0,
@@ -5381,7 +5382,7 @@
   {
     "strName": "SOCHire2Deny",
     "strTitle": "Decline to Talk Jobs",
-    "strDesc": "[us] [says] [us-subj] not looking for work.",
+    "strDesc": "[us] [says] [us-subj] [is] not looking for work.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -6080,7 +6081,7 @@
   {
     "strName": "SOCHireQuitSelfRespect",
     "strTitle": "Quit Job (SelfWorth)",
-    "strDesc": "[us] [says] it's just best if [us-subj] [leaves]. [us-subj] just bringing the ship down anyway.",
+    "strDesc": "[us] [says] it's just best if [us-subj] [leaves]. [us-subj] [is] just bringing the ship down anyway.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -6556,7 +6557,7 @@
   {
     "strName": "SOCHireQuitsGlad",
     "strTitle": "Quit Job",
-    "strDesc": "[us] grateful for [us-pos] time with [them].",
+    "strDesc": "[us] [is] grateful for [us-pos] time with [them].",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -7697,7 +7698,7 @@
   {
     "strName": "SOCPoliceShakedownAdmitTransponderAffirmativeJoke",
     "strTitle": "Make a Joke about Flying Dark",
-    "strDesc": "[us] [makes] light of the fact that [us-subj] flying dark, and even [makes] a little joke about the situation.",
+    "strDesc": "[us] [makes] light of the fact that [us-subj] [is] flying dark, and even [makes] a little joke about the situation.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fForcedChance": 1.0,
@@ -7787,7 +7788,7 @@
   {
     "strName": "SOCPoliceShakedownStolenShipAffirmative",
     "strTitle": "Confirm Arrest for Stolen Ship",
-    "strDesc": "[us] [says] [them] flying a ship that has been reported stolen. The officer brings [them] into AyoSec custody.",
+    "strDesc": "[us] [says] [them] [is] flying a ship that has been reported stolen. The officer brings [them] into AyoSec custody.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fForcedChance": 1.0,
@@ -7846,7 +7847,7 @@
   {
     "strName": "SOCPoliceShakedownAdmitInfractionOgisoPosterAffirmative",
     "strTitle": "Confirm They are Doing Random Ogiso Inspection",
-    "strDesc": "[us] [confirms] [us-subj] doing a routine Ogiso's inspection.",
+    "strDesc": "[us] [confirms] [us-subj] [is] doing a routine Ogiso's inspection.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -7965,7 +7966,7 @@
   {
     "strName": "SOCPoliceShakedownAdmitInfractionOgisoPosterPayFineGlad",
     "strTitle": "Pay the Fine Politely",
-    "strDesc": "[us] [pays] the fine and [says] [us-subj] happy that Ogiso has their back.",
+    "strDesc": "[us] [pays] the fine and [says] [us-subj] [is] happy that Ogiso has their back.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -8246,7 +8247,7 @@
   {
     "strName": "SOCPoliceShakedownAdmitInfractionIllegalSalvageAffirmative",
     "strTitle": "Confirm That Salvage Operation is Illegal",
-    "strDesc": "[us] [confirms] that [them] performing illegal salvage. [us] [fines] [them] in the amount of $15000.",
+    "strDesc": "[us] [confirms] that [them] [is] performing illegal salvage. [us] [fines] [them] in the amount of $15000.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -8512,7 +8513,7 @@
   {
     "strName": "SOCPoliceShakedownEmptyUnArrest",
     "strTitle": "Un Arrest",
-    "strDesc": "[us] [looks] pensive, like [us-subj] considering something.",
+    "strDesc": "[us] [looks] pensive, like [us-subj] [is] considering something.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -8694,7 +8695,7 @@
   {
     "strName": "SOCPoliceShakedownBasicBribeDenyCritFail",
     "strTitle": "Deny Bribe Crit Fail",
-    "strDesc": "[us] [scoffs] at [them-pos] offer and [us-demands] [them-subj] hand over what [them-subj] carrying.",
+    "strDesc": "[us] [scoffs] at [them-pos] offer and [us-demands] [them-subj] hand over what [them-subj] [is] carrying.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -8793,7 +8794,7 @@
   {
     "strName": "SOCPoliceShakedownBasicBribeDenyAutonomy",
     "strTitle": "Decline Bribe (Autonomy)",
-    "strDesc": "[us] [tells] [them] [us-subj] worth more than that.",
+    "strDesc": "[us] [tells] [them] [us-subj] [is] worth more than that.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -9028,7 +9029,7 @@
   {
     "strName": "SOCPoliceShakedownAutonomyFailAchievement",
     "strTitle": "Mug Them",
-    "strDesc": "[us] [says] that [them] should take AyoSec officers more seriously and [demands] that [them-subj] [hands] over what [them-subj] carrying.",
+    "strDesc": "[us] [says] that [them] should take AyoSec officers more seriously and [demands] that [them-subj] [hands] over what [them-subj] [is] carrying.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -9114,7 +9115,7 @@
   {
     "strName": "SOCAskHomeAcceptEarth",
     "strTitle": "Say You Are From Earth",
-    "strDesc": "[us] [tells] [them] that [us-subj] from Earth.",
+    "strDesc": "[us] [tells] [them] that [us-subj] [is] from Earth.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -9242,7 +9243,7 @@
   {
     "strName": "SOCAskHomeAcceptMars",
     "strTitle": "Say You are From Mars",
-    "strDesc": "[us] [tells] [them] that [us-subj] from Mars.",
+    "strDesc": "[us] [tells] [them] that [us-subj] [is] from Mars.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -9370,7 +9371,7 @@
   {
     "strName": "SOCAskHomeAcceptVenus",
     "strTitle": "Say you are from Venus",
-    "strDesc": "[us] [tells] [them] that [us-subj] from Venus.",
+    "strDesc": "[us] [tells] [them] that [us-subj] [is] from Venus.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -9423,7 +9424,7 @@
   {
     "strName": "SOCAskHomeDetailVenusAccept1",
     "strTitle": "Describe Growing Up on Venus",
-    "strDesc": "[us] [says] that life on a Venusian aerostat isn't so different than life on a big station. But Newcal is getting very crowded and [us] excited for the upcoming launch of the aerostat Los Angeles.",
+    "strDesc": "[us] [says] that life on a Venusian aerostat isn't so different than life on a big station. But Newcal is getting very crowded and [us] [is] excited for the upcoming launch of the aerostat Los Angeles.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -9526,7 +9527,7 @@
   {
     "strName": "SOCAskHomeDetailJupiter",
     "strTitle": "Ask What Region They are From",
-    "strDesc": "[us] [asks] [them] what part of the Jovian system [them-subj] from.",
+    "strDesc": "[us] [asks] [them] what part of the Jovian system [them-subj] [is] from.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -9974,7 +9975,7 @@
   {
     "strName": "SOCAskFamilyAcceptSiblings1",
     "strTitle": "Talk about having no siblings.",
-    "strDesc": "[us] [tells] [them] that [us-subj] an only child.",
+    "strDesc": "[us] [tells] [them] that [us-subj] [is] an only child.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -10024,7 +10025,7 @@
   {
     "strName": "SOCAskFamilyAcceptSiblings3",
     "strTitle": "Talk about being close with siblings.",
-    "strDesc": "[us] [tells] [them] that [us-subj] very close with one of [us-pos] siblings.",
+    "strDesc": "[us] [tells] [them] that [us-subj] [is] very close with one of [us-pos] siblings.",
     "strTargetPoint": "talk",
     "strActionGroup": "Talk",
     "fTargetPointRange": 2,
@@ -11000,6 +11001,7 @@
     "strTargetPoint": null,
     "strActionGroup": "Talk",
     "fTargetPointRange": 0,
+    "nQabOrderPriority": -3,
     "strAnim": "Talk",
     "strBubble": "BblSneakExit",
     "strColor": "Dialogue",

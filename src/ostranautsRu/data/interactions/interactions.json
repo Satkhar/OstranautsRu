@@ -298,7 +298,7 @@
     "strThemType": "Other",
     "strRaiseUI": null,
     "nLogging": 1,
-    "bOpener": true,
+    "bOpener": false,
     "bIgnoreFeelings": true,
     "LootCondsUs": "CONDSitStart",
     "LootCondsThem": "CONDSitStartThem",
@@ -454,7 +454,7 @@
     "strCancelInteraction": "ACTChairSitSecureCancel",
     "strRaiseUI": null,
     "nLogging": 1,
-    "bOpener": true,
+    "bOpener": false,
     "bIgnoreFeelings": true,
     "LootCondsUs": "CONDSitSecureStart",
     "LootCondsThem": "CONDSitStartThem",
@@ -1164,7 +1164,7 @@
     "LootAudioUs": "TXTAudioGasSpray",
     "CTTestUs": "TIsHumanAwakeNotProne",
     "CTTestThem": "TIsFireNotExtinguished",
-    "fFactionScoreChangeThem": -1
+    "fFactionScoreChangeThem": 1
   },
   {
     "strName": "ACTFireExtinguishCancel",
@@ -1265,7 +1265,7 @@
     "LootCondsThem": "CONDACTFireStampAllowThem",
     "CTTestUs": "TIsHumanAwakeNotProne",
     "CTTestThem": "TIsFireNotExtinguished",
-    "fFactionScoreChangeThem": -1
+    "fFactionScoreChangeThem": 1
   },
   {
     "strName": "ACTDispenseLiquid",
@@ -4178,7 +4178,6 @@
     "strRaiseUI": null,
     "bIgnoreFeelings": true,
     "bNoRemember": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsUs": null,
     "LootCTsThem": "CTACTPlayGameResetThem",
@@ -4206,7 +4205,6 @@
     "strRaiseUI": null,
     "bNoRemember": true,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsUs": null,
     "LootCTsThem": "CTACTPlayGameResetThem",
@@ -4260,7 +4258,6 @@
     "strRaiseUI": null,
     "bNoRemember": true,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsUs": "CTACTPlayGameStop",
     "LootCTsThem": "CTACTPlayGameStopThem",
@@ -4534,7 +4531,7 @@
   {
     "strName": "ACTPryOpenAllow",
     "strTitle": "Вскрывать",
-    "strDesc": "[us] [pries] [them].",
+    "strDesc": "[us] [pries] [them] open.",
     "strActionGroup": "Use",
     "strAnim": "Tooling",
     "strIdleAnim": null,
@@ -6053,7 +6050,6 @@
     "strRaiseUI": null,
     "bNoRemember": true,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsUs": "CONDACTStudySkillStop",
     "LootCTsUs": "CTACTStudySkillStopThem",
@@ -6082,7 +6078,6 @@
     "strRaiseUI": null,
     "bNoRemember": true,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsUs": "CONDACTStudySkillStop",
     "LootCTsUs": "CTACTStudySkillOver",
@@ -6109,7 +6104,6 @@
     "strRaiseUI": null,
     "bNoRemember": true,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsUs": "CONDACTStudySkillStop",
     "LootCTsThem": "CTACTStudySkillStopThem",
@@ -6643,7 +6637,7 @@
     "LootCondsUs": "CONDACTRestore",
     "LootCTsUs": "CTACTRepairSparkOn",
     "LootCTsThem": null,
-    "fFactionScoreChangeThem": -1
+    "fFactionScoreChangeThem": 1
   },
   {
     "strName": "ACTUndamageHullTEMPNPC",
@@ -6787,7 +6781,7 @@
     "LootCondsUs": "CONDACTRestore",
     "LootCTsUs": "CTACTRepair",
     "LootCTsThem": null,
-    "fFactionScoreChangeThem": -1
+    "fFactionScoreChangeThem": 1
   },
   {
     "strName": "ACTUndamageABLTEMP",
@@ -6840,7 +6834,7 @@
     "aLootItms": [
       "RemoveThem,CTABLWall"
     ],
-    "fFactionScoreChangeThem": -1
+    "fFactionScoreChangeThem": 1
   },
   {
     "strName": "ACTUninstallTEMP",
@@ -7476,6 +7470,38 @@
     "CTTestThem": null,
     "aLootItms": [],
     "objLootModeSwitch": null
+  },
+  {
+    "strName": "AIClearAttemptCO2",
+    "strTitle": "Clear AttemptingCO2 Survive",
+    "strDesc": "[us] [removes] cond.",
+    "strActionGroup": "Use",
+    "strTargetPoint": null,
+    "fTargetPointRange": 0,
+    "strAnim": "Idle",
+    "strIdleAnim": "Idle",
+    "strBubble": null,
+    "nLogging": 0,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "LootCondsUs": "CONDRemoveAttemptCO2Us"
+  },
+  {
+    "strName": "AIClearAttemptO2",
+    "strTitle": "Clear AttemptingO2 Survive",
+    "strDesc": "[us] [removes] cond.",
+    "strActionGroup": "Use",
+    "strTargetPoint": null,
+    "fTargetPointRange": 0,
+    "strAnim": "Idle",
+    "strIdleAnim": "Idle",
+    "strBubble": null,
+    "nLogging": 0,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "LootCondsUs": "CONDRemoveAttemptO2Us"
   },
   {
     "strName": "GUIAtmoScrubber",
@@ -11008,7 +11034,7 @@
   },
   {
     "strName": "GUINavStationSit",
-    "strTitle": "",
+    "strTitle": "Sit",
     "strDesc": "[us] [sits] за [them]'s панель управления.",
     "strActionGroup": "Use",
     "fTargetPointRange": 0,
@@ -12524,6 +12550,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
+    "LootCTsUs": "CTJOBMVPCourierTestAbandonedClient",
     "LootCTsThem": null
   },
   {
@@ -12541,7 +12568,8 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsThem": null
+    "LootCTsUs": "CTJOBMVPPowerItemAbandonedClient",
+    "LootCTsThem": "CTJOBMVPPowerItemAbandonedThem"
   },
   {
     "strName": "JOBMVPPowerItemAbandonPlayer",
@@ -12589,8 +12617,8 @@
     "nLogging": 1,
     "bHumanOnly": true,
     "CTTestUs": "TIsJOBMVPCourierAgent",
-    "CTTestThem": "TIsJOBMVPTarget",
-    "LootCTsThem": "CTJOBMVPTestDoTarget"
+    "CTTestThem": "TIsJOBMVPCourierTestTarget",
+    "LootCTsThem": "CTJOBMVPCourierDoTarget"
   },
   {
     "strName": "JOBMVPCourierTestFinishClient",
@@ -12607,7 +12635,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsUs": null
+    "LootCTsUs": "CTJOBMVPCourierTestFinishedClient"
   },
   {
     "strName": "JOBMVPPowerItemFinishClient",
@@ -12624,7 +12652,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsUs": null
+    "LootCTsUs": "CTJOBMVPPowerItemFinishedClient"
   },
   {
     "strName": "JOBMVPPowerItemFinishPlayer",
@@ -12677,9 +12705,10 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsThem": "CTJOBMVPTestSetupThem",
+    "LootCTsUs": "CTJOBMVPCourierTestSetupClient",
+    "LootCTsThem": "CTJOBMVPCourierSetupThem",
     "PSpecTest3rd": "RandomAdultGigTargetLiving",
-    "PSpecTestThem": "RandomAdultGigTargetNonPirate"
+    "PSpecTestThem": "RandomAdultGigTargetNonPirateNotCourierTarget"
   },
   {
     "strName": "JOBMVPCourierTestSetupClientLocker",
@@ -12696,9 +12725,10 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsThem": "CTJOBMVPTestSetupThem",
+    "LootCTsUs": "CTJOBMVPCourierLockerSetupClient",
+    "LootCTsThem": "CTJOBMVPCourierLockerSetupThem",
     "PSpecTest3rd": "RandomAdultGigTargetLiving",
-    "PSpecTestThem": "RandomAdultGigTargetNonPirate"
+    "PSpecTestThem": "RandomAdultGigTargetNonPirateNotCourierTarget"
   },
   {
     "strName": "JOBMVPPowerItemSetupClientLocker",
@@ -12715,9 +12745,10 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
+    "LootCTsUs": "CTJOBMVPPowerItemSetupClient",
     "LootCTsThem": "CTJOBMVPPowerItemSetupThem",
     "PSpecTest3rd": "RandomAdultGigTargetLiving",
-    "PSpecTestThem": "RandomAdultGigTargetNonPirate"
+    "PSpecTestThem": "RandomAdultGigTargetNonPirateNotPowerItemTarget"
   },
   {
     "strName": "JOBMVPCourierPowerItemSetupPlayer",
@@ -12768,7 +12799,26 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
+    "LootCTsUs": "CTJOBMVPTestAbandonedClient",
     "LootCTsThem": "CTJOBMVPTestAbandonedThem"
+  },
+  {
+    "strName": "JOBMVPTest01AbandonClient",
+    "strTitle": "Security Recon - Client Abandon",
+    "strDesc": "Handle changes to client for player abandoning gig",
+    "strActionGroup": "Use",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "LootCTsUs": "CTJOBMVPTest01AbandonedClient",
+    "LootCTsThem": "CTJOBMVPTest01AbandonedThem"
   },
   {
     "strName": "JOBHeavy1AbandonClient",
@@ -12785,6 +12835,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
+    "LootCTsUs": "CTJOBHeavy1AbandonedClient",
     "LootCTsThem": "CTJOBHeavy1AbandonedThem"
   },
   {
@@ -12802,7 +12853,8 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsThem": "CTJOBMVPTestAbandonedThem"
+    "LootCTsUs": "CTJOBMVPHoneypotAbandonedClient",
+    "LootCTsThem": "CTJOBMVPHoneypotAbandonedThem"
   },
   {
     "strName": "JOBMVPHoneypotAbandonPlayer",
@@ -12834,6 +12886,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
+    "LootCTsUs": "CTJOBDeadBody1AbandonedClient",
     "LootCTsThem": "CTJOBDeadBody1AbandonedThem"
   },
   {
@@ -12865,6 +12918,21 @@
     "strThemType": "Self",
     "bHumanOnly": false,
     "LootCTsUs": "CTJOBMVPTestAbandonedPlayer"
+  },
+  {
+    "strName": "JOBMVPTest01AbandonPlayer",
+    "strTitle": "Security Recon - Player Abandon",
+    "strActionGroup": "Use",
+    "strDesc": "",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "bHumanOnly": false,
+    "LootCTsUs": "CTJOBMVPTest01AbandonedPlayer"
   },
   {
     "strName": "JOBHeavy1AbandonPlayer",
@@ -12924,12 +12992,54 @@
     "LootCTsThem": "CTJOBMVPTestDoTarget"
   },
   {
+    "strName": "JOBMVPTest01Do",
+    "strTitle": "Snap Photo",
+    "strDesc": "[us] [attempts] to snap a photo of [them].",
+    "strTooltip": "Takes a photo of target for a gig.",
+    "strActionGroup": "Use",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [
+      "JOBMVPTest01DoAllow,[us],[them]",
+      "JOBMVPTest01DoDeny,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsJOBMVP01Agent",
+    "CTTestThem": "TIsJOBMVP01Target",
+    "LootCTsThem": null
+  },
+  {
+    "strName": "JOBMVPTest01DoAllow",
+    "strTitle": "Snapping Photo",
+    "strDesc": "[us] [snaps] a photo of [them].",
+    "strTooltip": "Takes a photo of target for a gig.",
+    "strActionGroup": "Use",
+    "nLogging": 1,
+    "strTargetPoint": "talk",
+    "fTargetPointRange": 10.0,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.00083,
+    "strThemType": "Other",
+    "bHumanOnly": true,
+    "bNoWalk": true,
+    "CTTestUs": "TIsJOBMVP01Agent",
+    "CTTestThem": "TIsJOBMVP01Target",
+    "LootCTsThem": "CTJOBMVPTest01DoTarget"
+  },
+  {
     "strName": "JOBHeavy1DoInvis",
     "strTitle": "Send Regards",
     "strDesc": "[us] [sends] a clear message to [them].",
     "bIgnoreFeelings": true,
     "strActionGroup": "Use",
-    "strTooltip": "Attempt to finish the gig by telling the target who put the hit on them. Requires target to be in significant pain, but not in shock or unconscious.",
+    "strTooltip": "Attempt to finish the gig by telling the target who put the hit on them. Requires target to be in significant pain or afraid, but not dead.",
     "nLogging": 0,
     "strTargetPoint": "talk",
     "fTargetPointRange": 2.0,
@@ -12937,13 +13047,14 @@
     "strBubble": null,
     "aInverse": [
       "JOBHeavy1TellThemWhoSentYouSuccess,[us],[them]",
+      "JOBHeavy1TellThemWhoSentYouFailDead,[us],[them]",
       "JOBHeavy1TellThemWhoSentYouFail,[us],[them]"
     ],
     "fDuration": 0.0,
     "strThemType": "Other",
     "bHumanOnly": false,
     "CTTestUs": null,
-    "CTTestThem": null,
+    "CTTestThem": "TIsHeavy1TargetInPain",
     "LootCTsThem": null
   },
   {
@@ -12962,7 +13073,8 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": "TIsHeavy1TargetInPain",
-    "LootCTsThem": "CTJOBHeavy1DoTarget"
+    "LootCTsThem": "CTJOBHeavy1DoTarget",
+    "LootCondsThem": "CTJOBHeavy1DoTarget"
   },
   {
     "strName": "JOBHeavy1TellThemWhoSentYouFail",
@@ -12980,6 +13092,24 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": "TIsHeavy1TargetNotInPain",
+    "LootCTsThem": null
+  },
+  {
+    "strName": "JOBHeavy1TellThemWhoSentYouFaildead",
+    "strTitle": "Send a Clear Message",
+    "strDesc": "[them] [is] too dead for [us] to send a clear message. A little less brutal next time, maybe?",
+    "strActionGroup": "Use",
+    "nLogging": 2,
+    "strTargetPoint": "talk",
+    "fTargetPointRange": 1.0,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "CTTestUs": null,
+    "CTTestThem": "TIsHeavy1TargetDead",
     "LootCTsThem": null
   },
   {
@@ -13007,7 +13137,7 @@
   {
     "strName": "JOBDeadBody1DoAliveAllow",
     "strTitle": "Examine Medical Condition",
-    "strDesc": "[us] [is] doesn't have to get very close to recognize that [them]  remarkably robust for a supposed corpse. Well, this is awkward.",
+    "strDesc": "[us] doesn't have to get very close to recognize that [them] [is] remarkably robust for a supposed corpse. Well, this is awkward.",
     "strTooltip": "Examines medical condition.",
     "strActionGroup": "Use",
     "nLogging": 1,
@@ -13248,7 +13378,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": "TIsJOBMVPHoneypotTargetFinished",
-    "LootCTsUs": null
+    "LootCTsUs": "CTJOBMVPHoneypotFinishedClient"
   },
   {
     "strName": "JOBMVPHoneypotFinishPlayer",
@@ -13266,7 +13396,7 @@
     "fFactionScoreChangeThem": 10,
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsUs": "CTJOBMVPTestFinishedPlayer"
+    "LootCTsUs": "CTJOBMVPHoneypotFinishedPlayer"
   },
   {
     "strName": "JOBDeadBody1FinishClient",
@@ -13283,7 +13413,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": "TIsDeadBody1TargetFinished",
-    "LootCTsUs": null
+    "LootCTsUs": "CTJOBDeadBody1FinishedClient"
   },
   {
     "strName": "JOBMVPTestFinishClient",
@@ -13300,7 +13430,24 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": "TIsJOBMVPTargetFinished",
-    "LootCTsUs": null
+    "LootCTsUs": "CTJOBMVPTestFinishedClient"
+  },
+  {
+    "strName": "JOBMVPTest01FinishClient",
+    "strTitle": "Completed Security Recon Gig",
+    "strDesc": "[us] is client, [them] is target. Is job done? Plus apply rel/social effects",
+    "strActionGroup": "Use",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "CTTestUs": null,
+    "CTTestThem": "TIsJOBMVP01TargetFinished",
+    "LootCTsUs": "CTJOBMVPTest01FinishedClient"
   },
   {
     "strName": "JOBHeavy1FinishClient",
@@ -13317,7 +13464,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": "TIsHeavy1TargetFinished",
-    "LootCTsUs": null
+    "LootCTsUs": "CTJOBHeavy1FinishedClient"
   },
   {
     "strName": "JOBHeavy1FinishPlayer",
@@ -13353,7 +13500,25 @@
     "fFactionScoreChangeThem": 10,
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsUs": "CTJOBMVPHoneypotFinishedPlayer"
+    "LootCTsUs": "CTJOBMVPTestFinishedPlayer"
+  },
+  {
+    "strName": "JOBMVPTest01FinishPlayer",
+    "strTitle": "Completed Security Recon Gig",
+    "strDesc": "[us] is gig taker, [them] is client. Is job done? Plus apply rel/social effects",
+    "strActionGroup": "Use",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "fFactionScoreChangeThem": 10,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "LootCTsUs": "CTJOBMVPTest01FinishedPlayer"
   },
   {
     "strName": "JOBDeadBody1FinishPlayer",
@@ -13388,6 +13553,7 @@
     "bHumanOnly": false,
     "CTTestUs": null,
     "CTTestThem": null,
+    "LootCTsUs": "CTJOBMVPTestSetupClient",
     "LootCTsThem": "CTJOBMVPTestSetupThem",
     "PSpecTest3rd": "RandomAdultGigTargetLiving",
     "PSpecTestThem": "RandomAdultGigTargetLiving"
@@ -13406,19 +13572,21 @@
     "strThemType": "Other",
     "CTTestUs": null,
     "CTTestThem": null,
-    "LootCTsThem": "CTJOBMVPTestSetupThem",
+    "LootCTsUs": "CTJOBMVPTest01SetupClient",
+    "LootCTsThem": "CTJOBMVPTest01SetupThem",
     "PSpecTest3rd": "RandomAdultGigTargetLiving",
     "PSpecTestThem": "RandomAdultGigTargetLiving"
   },
   {
     "strName": "JOBViolentHeavy1SetupClient",
     "strTitle": "HEAVY HITTING",
-    "strDesc": "[us] [is] wants to show [them] how serious [us-subj] after [them] [txt1]\n\n\n - Board [them-shipfriendly]\n - Find and hurt [them] badly without rendering [them-obj] unconscious\n - Tell [them] [us] sends [us-pos] regards \n - Return to Job Kiosk and Turn-In gig",
+    "strDesc": "[us] wants to show [them] how serious [us-subj] [is] after [them] [txt1]\n\n\n - Board [them-shipfriendly]\n - Find and hurt [them] badly, without killing [them-obj]\n - Tell [them] [us] sends [us-pos] regards \n - Return to Job Kiosk and Turn-In gig",
     "strActionGroup": "Use",
     "nLogging": 0,
     "strThemType": "Other",
     "CTTestUs": null,
     "CTTestThem": null,
+    "LootCTsUs": "CTJOBHeavy1TargetSetupClient",
     "LootCTsThem": "CTJOBHeavy1TargetSetupThem",
     "PSpecTest3rd": "RandomAdultGigTargetLiving",
     "PSpecTestThem": "RandomAdultGigTargetLiving"
@@ -13432,6 +13600,7 @@
     "strThemType": "Other",
     "CTTestUs": null,
     "CTTestThem": "TIsNotBadPirateAlive",
+    "LootCTsUs": "CTJOBMVPHoneypotSetupClient",
     "LootCTsThem": "CTJOBMVPHoneypotSetupThem",
     "PSpecTest3rd": "RandomAdultGigTargetLiving",
     "PSpecTestThem": "RandomAdultGigTargetNonPirate"
@@ -13445,6 +13614,7 @@
     "strThemType": "Other",
     "CTTestUs": null,
     "CTTestThem": "TIsValidGigTargetDead",
+    "LootCTsUs": "CTJOBDeadBody1SetupClient",
     "LootCTsThem": "CTJOBDeadBody1SetupThem",
     "PSpecTest3rd": null,
     "PSpecTestThem": "RandomAdultGigTargetDead"
@@ -13497,6 +13667,23 @@
     "strThemType": "Other",
     "bHumanOnly": false,
     "LootCTsUs": "CTJOBMVPTestSetupPlayer",
+    "CTTestUs": "TIsPlayer",
+    "CTTestThem": null
+  },
+  {
+    "strName": "JOBMVPTest01SetupPlayer",
+    "strTitle": "Collateral for Security Recon Gig",
+    "strActionGroup": "Use",
+    "strDesc": "",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "LootCTsUs": "CTJOBMVPTest01SetupPlayer",
     "CTTestUs": "TIsPlayer",
     "CTTestThem": null
   },
@@ -15894,7 +16081,6 @@
     "strThemType": "Other",
     "strRaiseUI": null,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "strCancelInteraction": "SeekSleepSimpleCancel",
     "LootCondsUs": "CONDSleepLieDownDenyUs",
@@ -15920,7 +16106,6 @@
     "strThemType": "Other",
     "strRaiseUI": null,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsThem": "CONDSleepEndThem",
     "LootCTsUs": null,
@@ -15945,7 +16130,6 @@
     "strThemType": "Other",
     "strRaiseUI": null,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsThem": "CONDSleepEndThem",
     "LootCTsUs": null,
@@ -15958,7 +16142,7 @@
   {
     "strName": "SeekSleepSimpleWake",
     "strTitle": "",
-    "strDesc": "[us] [wakes].",
+    "strDesc": "[us] [wakes] up.",
     "strActionGroup": "Use",
     "strTargetPoint": null,
     "fTargetPointRange": 0,
@@ -15971,7 +16155,6 @@
     "strCancelInteraction": "SeekSleepSimpleCancel",
     "strRaiseUI": null,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "nLogging": 1,
     "LootCondsUs": "CONDSleepWake",
     "LootCondsThem": "CONDSleepEndThem",
@@ -16002,7 +16185,6 @@
     "strCancelInteraction": "SeekSleepSimpleCancel",
     "strRaiseUI": null,
     "bIgnoreFeelings": true,
-    "bPause": true,
     "bIgnoreCancel": true,
     "nLogging": 1,
     "LootCondsUs": "CONDSleepWake",
@@ -16634,7 +16816,7 @@
   {
     "strName": "StripSucceed",
     "strTitle": "Allow Strip",
-    "strDesc": "[them] stripped by [us] [is].",
+    "strDesc": "[them] [is] stripped by [us].",
     "strActionGroup": "Use",
     "strTargetPoint": null,
     "fTargetPointRange": 0,
@@ -16877,7 +17059,7 @@
   {
     "strName": "TASKCourseCorrectionOperate",
     "strTitle": "Корректировка курса",
-    "strDesc": "[us] [monitors] [them].",
+    "strDesc": "[us] [monitors] the [them].",
     "strActionGroup": "Use",
     "fTargetPointRange": 0,
     "strIdleAnim": "Sitting",
@@ -17900,8 +18082,8 @@
     "strTitle": "",
     "strDesc": "[them] [finishes] использовать [us] чтобы освежиться.",
     "strActionGroup": "Use",
-    "strTargetPoint": "",
-    "fTargetPointRange": 1,
+    "strTargetPoint": null,
+    "fTargetPointRange": 0,
     "strAnim": "Idle",
     "strIdleAnim": "Idle",
     "strBubble": "BblTouch",

@@ -12960,7 +12960,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemViolenceDeeperRevisit",
@@ -12970,7 +12970,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemViolenceDeeperFinal",
@@ -12980,7 +12980,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemDeadFriendDeeperClobber",
@@ -12990,7 +12990,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemDeadFriendDeeperRevisit",
@@ -13000,7 +13000,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemDeadFriendDeeperFinal",
@@ -13010,7 +13010,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemChildhoodDeeperClobber",
@@ -13020,7 +13020,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemChildhoodDeeperRevisit",
@@ -13030,7 +13030,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemChildhoodDeeperFinal",
@@ -13040,7 +13040,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemFoliageDeeperClobber",
@@ -13050,7 +13050,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemFoliageDeeperRevisit",
@@ -13060,7 +13060,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemFoliageDeeperFinal",
@@ -13070,7 +13070,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemDumbDeeperClobber",
@@ -13080,7 +13080,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemDumbDeeperRevisit",
@@ -13090,7 +13090,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemDumbDeeperFinal",
@@ -13100,7 +13100,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemProjectDeeperClobber",
@@ -13110,7 +13110,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemProjectDeeperRevisit",
@@ -13120,7 +13120,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemProjectDeeperFinal",
@@ -13130,7 +13130,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemLoveDeeperClobber",
@@ -13140,7 +13140,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemLoveDeeperRevisit",
@@ -13150,7 +13150,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemLoveDeeperFinal",
@@ -13160,7 +13160,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemBetrayalDeeperClobber",
@@ -13170,7 +13170,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemBetrayalDeeperRevisit",
@@ -13180,7 +13180,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemBetrayalDeeperFinal",
@@ -13190,7 +13190,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemMassesDeeperClobber",
@@ -13200,7 +13200,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemMassesDeeperRevisit",
@@ -13210,7 +13210,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemMassesDeeperFinal",
@@ -13220,7 +13220,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressFirst",
@@ -13230,7 +13230,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressSecond",
@@ -13240,7 +13240,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressThird",
@@ -13250,7 +13250,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressLoveFirst",
@@ -13260,7 +13260,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressLoveSecond",
@@ -13270,7 +13270,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressLoveThird",
@@ -13280,7 +13280,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressChildhoodFirst",
@@ -13290,7 +13290,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressChildhoodSecond",
@@ -13300,7 +13300,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressChildhoodThird",
@@ -13310,7 +13310,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressFoliageFirst",
@@ -13320,7 +13320,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressFoliageSecond",
@@ -13330,7 +13330,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressFoliageThird",
@@ -13340,7 +13340,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressDeadFriendFirst",
@@ -13350,7 +13350,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressDeadFriendSecond",
@@ -13360,7 +13360,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressDeadFriendThird",
@@ -13370,7 +13370,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressProjectFirst",
@@ -13380,7 +13380,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressProjectSecond",
@@ -13390,7 +13390,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressProjectThird",
@@ -13400,7 +13400,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressMassesFirst",
@@ -13410,7 +13410,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressMassesSecond",
@@ -13420,7 +13420,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressMassesThird",
@@ -13430,7 +13430,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressBetrayalFirst",
@@ -13440,7 +13440,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressBetrayalSecond",
@@ -13450,7 +13450,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressBetrayalThird",
@@ -13460,7 +13460,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressDumbFirst",
@@ -13470,7 +13470,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressDumbSecond",
@@ -13480,7 +13480,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "MemSuppressDumbThird",
@@ -13490,7 +13490,7 @@
     "bResetTimer": true,
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
-    "fDuration": 0.1
+    "fDuration": 0
   },
   {
     "strName": "IsAngryCeasefireViolated",
@@ -14385,6 +14385,16 @@
     "fClampMax": 1.0
   },
   {
+    "strName": "IsLEOArrestingCancelScan",
+    "strNameFriendly": "Scanning LEO",
+    "strColor": "Neutral",
+    "strDesc": "[us] [is] an LEO currently scanning for lost target.",
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0,
+    "fDuration": 0.0,
+    "fClampMax": 1.0
+  },
+  {
     "strName": "IsLEOAttacking",
     "strNameFriendly": "Атака полиции",
     "strColor": "Neutral",
@@ -14517,16 +14527,6 @@
     "aPer": [],
     "fClampMax": 1.0,
     "bPersists": true
-  },
-  {
-    "strName": "IsJOBMVPTestTarget",
-    "strNameFriendly": "Цель JOBMVPTest",
-    "strColor": "Neutral",
-    "strDesc": "[us] является целью JOBMVPTest.",
-    "nDisplaySelf": 0,
-    "nDisplayOther": 0,
-    "fDuration": 0.0,
-    "bRemoveAll": true
   },
   {
     "strName": "IsOblivious",
@@ -15717,6 +15717,26 @@
     "fDuration": 0.017
   },
   {
+    "strName": "IsSeekHygieneCooldown",
+    "strNameFriendly": "Seek Hygiene Cooldown",
+    "strColor": "Neutral",
+    "strDesc": "[us] [has] recently attempted to find a hygiene product.",
+    "bResetTimer": true,
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0,
+    "fDuration": 0.017
+  },
+  {
+    "strName": "IsSeekUnwearCooldown",
+    "strNameFriendly": "Seek Unwear Cooldown",
+    "strColor": "Neutral",
+    "strDesc": "[us] [has] recently attempted to unwear helmet.",
+    "bResetTimer": true,
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0,
+    "fDuration": 0.008
+  },
+  {
     "strName": "IsShakedownCooldownScowl",
     "strNameFriendly": "Хмурый взгляд: перезарядка",
     "strColor": "Neutral",
@@ -16299,7 +16319,7 @@
   },
   {
     "strName": "StatComputerNRAM",
-    "strNameFriendly": "NRAM",
+    "strNameFriendly": "",
     "strColor": "Neutral",
     "strDesc": "Объём NRAM у этого устройства.",
     "bResetTimer": false,
@@ -16519,7 +16539,7 @@
   },
   {
     "strName": "StatGasPpCH4",
-    "strNameFriendly": "Pp CH4",
+    "strNameFriendly": "",
     "strColor": "CH4BlueGreen",
     "strDesc": "Парциальное давление газа CH4 вокруг [us] (кПа)."
   },
@@ -16531,31 +16551,31 @@
   },
   {
     "strName": "StatGasPpCO2",
-    "strNameFriendly": "Pp CO2",
+    "strNameFriendly": "",
     "strColor": "CO2White",
     "strDesc": "Парциальное давление газа CO2 вокруг [us] (кПа)."
   },
   {
     "strName": "StatGasPpH2SO4",
-    "strNameFriendly": "Pp H2SO4",
+    "strNameFriendly": "",
     "strColor": "H2SO4Yellow",
     "strDesc": "Парциальное давление газа H2SO4 вокруг [us] (кПа)."
   },
   {
     "strName": "StatGasPpN2",
-    "strNameFriendly": "Pp N2",
+    "strNameFriendly": "",
     "strColor": "N2Blue",
     "strDesc": "Парциальное давление газа N2 вокруг [us] (кПа)."
   },
   {
     "strName": "StatGasPpNH3",
-    "strNameFriendly": "Pp NH3",
+    "strNameFriendly": "",
     "strColor": "NH3Beige",
     "strDesc": "Парциальное давление газа NH3 вокруг [us] (кПа)."
   },
   {
     "strName": "StatGasPpO2",
-    "strNameFriendly": "Pp O2",
+    "strNameFriendly": "",
     "strColor": "O2Green",
     "strDesc": "Парциальное давление газа O2 вокруг [us] (кПа)."
   },
@@ -17052,7 +17072,8 @@
     "bFatal": false,
     "bRemoveAll": false,
     "aNext": [],
-    "fDuration": 0.0
+    "fDuration": 0.0,
+    "fClampMax": 40
   },
   {
     "strName": "StatSmokePoison",
@@ -18094,5 +18115,14 @@
     "nDisplaySelf": 0,
     "nDisplayOther": 0,
     "fDuration": 0.05
+  },
+  {
+    "strName": "IsDockSysInUse",
+    "strNameFriendly": "Dock System In Use",
+    "strColor": "Neutral",
+    "strDesc": "[us] [is] a docking system in use.",
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0,
+    "bPersists": true
   }
 ]

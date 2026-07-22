@@ -4833,7 +4833,7 @@
     "strName": "CONDBurnsSeverePer",
     "aCOs": [
       "StatPain=1.0x10",
-      "ThreshStatFatigue=1.0x0.25",
+      "-ThreshStatFatigue=1.0x0.125",
       "StatInfection=1.0x10",
       "-StatWoundHealRate=1.0x0.005",
       "-StatInfectionHealRate=1.0x0.05",
@@ -6088,7 +6088,7 @@
       "IsOblivious=0.25x1",
       "IsPoorHearing=0.5x1",
       "IsWeakStomach=0.25x1",
-      "-ThreshStatDefecate=0.5x0.2",
+      "-ThreshStatDefecate=1.0x0.2",
       "StatMovSpeedPenalty=1.0x0.1",
       "-StatPassiveRewarmTemp=1.0x0.17",
       "-StatSafeTempMax=1.0x1",
@@ -6113,7 +6113,7 @@
       "IsVisualImpaired=0.7x1",
       "IsSleeperLight=0.75x1",
       "IsOblivious=0.5x1",
-      "-ThreshStatDefecate=0.75x0.3",
+      "-ThreshStatDefecate=1.0x0.3",
       "StatMovSpeedPenalty=1.0x0.2",
       "-StatPassiveRewarmTemp=1.0x0.35",
       "-StatSafeTempMax=1.0x3",
@@ -11147,7 +11147,7 @@
     "strName": "CONDChronicBadHandsPer",
     "aCOs": [
       "StatWorkSpeedPenalty=1.0x0.2",
-      "StatPain=1.0x26"
+      "StatPain=1.0x13"
     ],
     "aLoots": [],
     "strType": "condition"
@@ -11156,7 +11156,7 @@
     "strName": "CONDChronicBadKneePer",
     "aCOs": [
       "StatMovSpeedPenalty=1.0x0.2",
-      "StatPain=1.0x26"
+      "StatPain=1.0x13"
     ],
     "aLoots": [],
     "strType": "condition"
@@ -11224,9 +11224,9 @@
   {
     "strName": "CONDChronicScar2Per",
     "aCOs": [
-      "StatPain=1.0x30",
+      "StatPain=1.0x10",
       "Itching=0.5x1",
-      "-ThreshStatAltruism=0.8x0.3"
+      "-ThreshStatAltruism=1.0x0.13"
     ],
     "aLoots": [],
     "strType": "condition"
@@ -11234,8 +11234,8 @@
   {
     "strName": "CONDChronicArthritis2Per",
     "aCOs": [
-      "StatPain=1.0x10",
-      "-ThreshStatAltruism=0.8x0.1",
+      "StatPain=1.0x8",
+      "-ThreshStatAltruism=1.0x0.1",
       "StatWorkSpeedPenalty=1.0x0.05",
       "IsImpatientTemp=0.5x1.0"
     ],
@@ -11245,8 +11245,8 @@
   {
     "strName": "CONDChronicArthritis3Per",
     "aCOs": [
-      "StatPain=1.0x30",
-      "-ThreshStatAltruism=0.8x0.3",
+      "StatPain=1.0x16",
+      "-ThreshStatAltruism=1.0x0.3",
       "StatWorkSpeedPenalty=1.0x0.15",
       "IsImpatientTemp=0.7x1.0"
     ],
@@ -11256,7 +11256,7 @@
   {
     "strName": "CONDChronicTuberculosis3Per",
     "aCOs": [
-      "StatPain=1.0x30",
+      "StatPain=1.0x15",
       "ChestPain=1.0x1",
       "CoughingSevere=0.4x1",
       "CoughingBlood=0.1x1",
@@ -19230,7 +19230,7 @@
   {
     "strName": "CONDUndamageHullProgressNPC",
     "aCOs": [
-      "TDnStatDamage=1x0.125"
+      "TDnStatDamage=1x0.5"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -19246,7 +19246,7 @@
   {
     "strName": "CONDUndamageProgressNPC",
     "aCOs": [
-      "TDnStatDamage=1x0.0125"
+      "TDnStatDamage=1x0.5"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26223,9 +26223,41 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBMVPCourierTestAbandonedClient",
+    "aCOs": [
+      "TDnJOBMVPCourierTestClient=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBMVPCourierTestAbandonedPlayer",
     "aCOs": [
       "TDnJOBMVPCourierTestAgent=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPCourierTestFinishedClient",
+    "aCOs": [
+      "TDnJOBMVPCourierTestClient=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPPowerItemAbandonedClient",
+    "aCOs": [
+      "TDnJOBMVPPowerItemClient=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPPowerItemAbandonedThem",
+    "aCOs": [
+      "TDnJOBMVPPowerItemTarget=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26235,6 +26267,14 @@
     "aCOs": [
       "TDnJOBMVPPowerItemAgent=1.0x1",
       "TDnJOBMVPCourierTestAgent=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPPowerItemFinishedClient",
+    "aCOs": [
+      "TDnJOBMVPPowerItemClient=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26282,6 +26322,22 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBMVPTest01AbandonedPlayer",
+    "aCOs": [
+      "TDnJOBMVPTest01Agent=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPTestAbandonedClient",
+    "aCOs": [
+      "TDnJOBMVPTestClient=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBMVPTestAbandonedThem",
     "aCOs": [
       "TDnJOBMVPTestTarget=1.0x1"
@@ -26290,9 +26346,41 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBMVPTest01AbandonedClient",
+    "aCOs": [
+      "TDnJOBMVPTest01Client=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPTest01AbandonedThem",
+    "aCOs": [
+      "TDnJOBMVPTest01Target=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBHeavy1AbandonedClient",
+    "aCOs": [
+      "TDnJOBHeavy1Client=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBHeavy1AbandonedThem",
     "aCOs": [
       "TDnJOBHeavy1Target=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBDeadBody1AbandonedClient",
+    "aCOs": [
+      "TDnJOBDeadBody1Client=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26322,6 +26410,14 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBMVPHoneypotAbandonedClient",
+    "aCOs": [
+      "TDnJOBMVPHoneypotClient=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBMVPHoneypotAbandonedThem",
     "aCOs": [
       "TDnJOBMVPHoneypotTarget=1.0x1"
@@ -26338,9 +26434,33 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBMVPCourierDoTarget",
+    "aCOs": [
+      "TDnJOBMVPCourierTarget=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPCourierLockerDoTarget",
+    "aCOs": [
+      "TDnJOBMVPCourierTarget=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBMVPTestDoTarget",
     "aCOs": [
       "TDnJOBMVPTestTarget=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPTest01DoTarget",
+    "aCOs": [
+      "TDnJOBMVPTest01Target=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26362,9 +26482,25 @@
     "strType": "trigger"
   },
   {
+    "strName": "CONDJOBHeavy1DoTarget",
+    "aCOs": [
+      "IsSubdued=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
     "strName": "CTJOBMVPHoneypotDoTarget",
     "aCOs": [
       "TDnJOBMVPHoneypotTarget=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPHoneypotFinishedClient",
+    "aCOs": [
+      "TDnJOBMVPHoneypotClient=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26378,6 +26514,14 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBDeadBody1FinishedClient",
+    "aCOs": [
+      "TDnJOBDeadBody1Client=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBDeadBody1FinishedPlayer",
     "aCOs": [
       "TDnJOBDeadBody1Agent=1.0x1"
@@ -26386,9 +26530,25 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBHeavy1FinishedClient",
+    "aCOs": [
+      "TDnJOBHeavy1Client=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBHeavy1FinishedPlayer",
     "aCOs": [
       "TDnJOBHeavy1Agent=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPTestFinishedClient",
+    "aCOs": [
+      "TDnJOBMVPTestClient=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26410,9 +26570,41 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBMVPTest01SetupPlayer",
+    "aCOs": [
+      "TUpJOBMVPTest01Agent=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPTest01FinishedClient",
+    "aCOs": [
+      "TDnJOBMVPTest01Client=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPTest01FinishedPlayer",
+    "aCOs": [
+      "TDnJOBMVPTest01Agent=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBHeavy1SetupPlayer",
     "aCOs": [
       "TUpJOBHeavy1Agent=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPTestSetupClient",
+    "aCOs": [
+      "TUpJOBMVPTestClient=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26426,9 +26618,73 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBMVPTest01SetupClient",
+    "aCOs": [
+      "TUpJOBMVPTest01Client=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPTest01SetupThem",
+    "aCOs": [
+      "TUpJOBMVPTest01Target=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPCourierTestSetupClient",
+    "aCOs": [
+      "TUpJOBMVPCourierTestClient=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPCourierSetupThem",
+    "aCOs": [
+      "TUpJOBMVPCourierTarget=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPCourierLockerSetupClient",
+    "aCOs": [
+      "TUpJOBMVPCourierTestClient=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPCourierLockerSetupThem",
+    "aCOs": [
+      "TUpJOBMVPCourierLockerTarget=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBHeavy1TargetSetupClient",
+    "aCOs": [
+      "TUpJOBHeavy1Client=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBHeavy1TargetSetupThem",
     "aCOs": [
       "TUpJOBHeavy1Target=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTJOBMVPHoneypotSetupClient",
+    "aCOs": [
+      "TUpJOBMVPHoneypotClient=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26442,6 +26698,14 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBDeadBody1SetupClient",
+    "aCOs": [
+      "TUpJOBDeadBody1Client=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBDeadBody1SetupThem",
     "aCOs": [
       "TUpJOBDeadBody1Target=1.0x1"
@@ -26450,9 +26714,18 @@
     "strType": "trigger"
   },
   {
+    "strName": "CTJOBMVPPowerItemSetupClient",
+    "aCOs": [
+      "TUpJOBMVPPowerItemClient=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
     "strName": "CTJOBMVPPowerItemSetupThem",
     "aCOs": [
-      "TUpJOBMVPPowerItemTarget=1.0x1"
+      "TUpJOBMVPPowerItemTarget=1.0x1",
+      "TUpJOBMVPPowerItemClient=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -26521,7 +26794,8 @@
     "strName": "CTRemoveCanisterContents",
     "aCOs": [
       "TDnCanisterD2O=1.0x1",
-      "TDnCanisterHe=1.0x1"
+      "TDnCanisterHe=1.0x1",
+      "TDnCanisterHe3=1.0x1"
     ],
     "aLoots": [],
     "strType": "trigger"
@@ -28908,7 +29182,7 @@
     "aCOs": [],
     "aLoots": [
       "ItmCrewSlots=1.0x1",
-      "ItmRandomContainer=1.0x1-2",
+      "ItmRandomContainerUnlocked=1.0x1-2",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomOutfit=1.0x1",
       "ItmRandomFood=0.75x1-2",
@@ -28924,7 +29198,7 @@
     "aCOs": [],
     "aLoots": [
       "ItmCrewSlots=1.0x1",
-      "ItmRandomContainer=1.0x1-2",
+      "ItmRandomContainerUnlocked=1.0x1-2",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomOutfitBCER=1.0x1",
       "ItmRandomTrenchers02=0.75x1-2",
@@ -28939,7 +29213,7 @@
     "aCOs": [],
     "aLoots": [
       "ItmCrewSlots=1.0x1",
-      "ItmRandomContainer=1.0x1-2",
+      "ItmRandomContainerUnlocked=1.0x1-2",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomOutfitJATL=1.0x1",
       "ItmRandomTrenchers02=0.75x1-2",
@@ -28954,7 +29228,7 @@
     "aCOs": [],
     "aLoots": [
       "ItmCrewSlots=1.0x1",
-      "ItmRandomContainer=1.0x1-2",
+      "ItmRandomContainerUnlocked=1.0x1-2",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomOutfitVenus=1.0x1",
       "ItmRandomTrenchers02=0.75x1-2",
@@ -28970,7 +29244,7 @@
     "aCOs": [],
     "aLoots": [
       "ItmCrewSlots=1.0x1",
-      "ItmRandomContainer=0.25x1|ItmRandomBag=0.45x1",
+      "ItmRandomContainerUnlocked=0.25x1|ItmRandomBag=0.45x1",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomOutfit=1.0x1",
       "ItmRandomFood=0.75x1-2",
@@ -28987,7 +29261,7 @@
     "aLoots": [
       "ItmCrewSlots=1.0x1",
       "ItmRandomSpacesuitFull=1.0x1",
-      "ItmRandomContainer=1.0x1-2",
+      "ItmRandomContainerUnlocked=1.0x1-2",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomFood=0.75x1-2",
       "ItmRandomDrinkNew=0.5x1",
@@ -29003,7 +29277,7 @@
     "aLoots": [
       "ItmCrewSlots=1.0x1",
       "ItmRandomEVASuitFullMatch=0.7x1|ItmRandomEVASuitFull=0.3x1",
-      "ItmRandomContainer=1.0x1-2",
+      "ItmRandomContainerUnlocked=1.0x1-2",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomFood=0.75x1-2",
       "ItmRandomDrinkNew=0.5x1",
@@ -29072,6 +29346,15 @@
     ],
     "strType": "item",
     "bNested": true
+  },
+  {
+    "strName": "ItmPirateStartLootPrisoner",
+    "aCOs": [],
+    "aLoots": [
+      "ItmCrewSlots=1.0x1",
+      "ItmRandomClothesNonEVA=1.0x1"
+    ],
+    "strType": "item"
   },
   {
     "strName": "ItmPirateStartLootSuitWeapon",
@@ -31040,7 +31323,7 @@
     "aCOs": [],
     "aLoots": [
       "ItmCrewSlots=1.0x1",
-      "ItmRandomContainer=1.0x1-2",
+      "ItmRandomContainerUnlocked=1.0x1-2",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomOutfit=1.0x1",
       "ItmWeaponPistolEnergy01New=1.0x1",
@@ -31408,9 +31691,12 @@
       "ItmJukebox01Loose=1.0x6",
       "ItmTV01Loose=1.0x6",
       "ItmSignNeon01Loose=1.0x6",
-      "ItmLitWall1x0OffLooseCustom=1.0x20",
+      "ItmLitWall1x0OffLoose=1.0x40",
+      "ItmLitWall1x0OffLooseCustom=1.0x50",
+      "ItmVent01Loose=1.0x6",
       "ItmVent02Loose=1.0x6",
       "ItmHatch01Loose=1.0x6",
+      "ItmDoor01ClosedLoose=1.0x6",
       "ItmDockSys03ClosedLoose=1.0x1",
       "ItmBed02Loose=1.0x12",
       "ItmBed01Loose=1.0x6",
@@ -31424,10 +31710,14 @@
       "ItmFridge01Loose=1.0x6",
       "ItmHeater01OffLoose=1.0x6",
       "ItmCooler01OffLoose=1.0x6",
+      "ItmAlarmTempOffLoose=1.0x15",
       "ItmAtmoScrubber01OffLoose=1.0x6",
       "ItmAtmoScrubber02OffLoose=1.0x6",
-      "ItmAlarmContaminantsOffLoose=1.0x10",
-      "ItmAlarmSmokeOffLoose=1.0x5",
+      "ItmAlarmO2OffLoose=1.0x15",
+      "ItmAlarmN2OffLoose=1.0x15",
+      "ItmAlarmCO2OffLoose=1.0x15",
+      "ItmAlarmContaminantsOffLoose=1.0x15",
+      "ItmAlarmSmokeOffLoose=1.0x25",
       "ItmFusionABLWall01Loose=1.0x5",
       "ItmRandomDecorItem=1.0x5",
       "ItmWallWindow1x1Loose=1.0x21",
@@ -31466,6 +31756,7 @@
       "ItmJukebox01Loose=1.0x6",
       "ItmTV01Loose=1.0x6",
       "ItmSignNeon01Loose=1.0x6",
+      "ItmLitWall1x0OffLoose=1.0x40",
       "ItmLitWall1x0OffLooseCustom=1.0x20",
       "ItmLitCeiling1x1OffLooseCustom=1.0x50",
       "ItmLitCeiling1x1OffLoose=1.0x20",
@@ -31474,8 +31765,10 @@
       "ItmLitCeiling1x1VibrantPurpleOffLooseCustom=1.0x20",
       "ItmLitCeiling1x1VibrantGreenOffLooseCustom=1.0x20",
       "ItmLitCeiling1x1WhiteOffLooseCustom=1.0x20",
+      "ItmVent01Loose=1.0x6",
       "ItmVent02Loose=1.0x6",
       "ItmHatch01Loose=1.0x6",
+      "ItmDoor01ClosedLoose=1.0x6",
       "ItmDockSys03ClosedLoose=1.0x1",
       "ItmBed02Loose=1.0x12",
       "ItmBed01Loose=1.0x6",
@@ -31489,10 +31782,14 @@
       "ItmFridge01Loose=1.0x6",
       "ItmHeater01OffLoose=1.0x6",
       "ItmCooler01OffLoose=1.0x6",
+      "ItmAlarmTempOffLoose=1.0x15",
       "ItmAtmoScrubber01OffLoose=1.0x6",
       "ItmAtmoScrubber02OffLoose=1.0x6",
-      "ItmAlarmContaminantsOffLoose=1.0x10",
-      "ItmAlarmSmokeOffLoose=1.0x5",
+      "ItmAlarmO2OffLoose=1.0x15",
+      "ItmAlarmN2OffLoose=1.0x15",
+      "ItmAlarmCO2OffLoose=1.0x15",
+      "ItmAlarmContaminantsOffLoose=1.0x15",
+      "ItmAlarmSmokeOffLoose=1.0x25",
       "ItmFusionABLWall01Loose=1.0x5",
       "ItmRandomDecorItem=1.0x5",
       "ItmDoor05ClosedLoose=1.0x10",
@@ -31531,6 +31828,7 @@
       "ItmJukebox01Loose=1.0x6",
       "ItmTV01Loose=1.0x6",
       "ItmSignNeon01Loose=1.0x6",
+      "ItmLitWall1x0OffLoose=1.0x40",
       "ItmLitWall1x0OffLooseCustom=1.0x20",
       "ItmLitCeiling1x1OffLooseCustom=1.0x50",
       "ItmLitCeiling1x1OffLoose=1.0x20",
@@ -31539,8 +31837,10 @@
       "ItmLitCeiling1x1VibrantPurpleOffLooseCustom=1.0x20",
       "ItmLitCeiling1x1VibrantGreenOffLooseCustom=1.0x20",
       "ItmLitCeiling1x1WhiteOffLooseCustom=1.0x20",
+      "ItmVent01Loose=1.0x6",
       "ItmVent02Loose=1.0x6",
       "ItmHatch01Loose=1.0x6",
+      "ItmDoor04ClosedLoose=1.0x6",
       "ItmDockSys03ClosedLoose=1.0x1",
       "ItmBed02Loose=1.0x12",
       "ItmBed01Loose=1.0x6",
@@ -31554,10 +31854,14 @@
       "ItmFridge01Loose=1.0x6",
       "ItmHeater01OffLoose=1.0x6",
       "ItmCooler01OffLoose=1.0x6",
+      "ItmAlarmTempOffLoose=1.0x15",
       "ItmAtmoScrubber01OffLoose=1.0x6",
       "ItmAtmoScrubber02OffLoose=1.0x6",
-      "ItmAlarmContaminantsOffLoose=1.0x10",
-      "ItmAlarmSmokeOffLoose=1.0x5",
+      "ItmAlarmO2OffLoose=1.0x15",
+      "ItmAlarmN2OffLoose=1.0x15",
+      "ItmAlarmCO2OffLoose=1.0x15",
+      "ItmAlarmContaminantsOffLoose=1.0x15",
+      "ItmAlarmSmokeOffLoose=1.0x25",
       "ItmFusionABLWall01Loose=1.0x5",
       "ItmRandomDecorItem=1.0x5",
       "ItmDoor04ClosedLoose=1.0x10",
@@ -31769,7 +32073,7 @@
     "aCOs": [],
     "aLoots": [
       "ItmScavEVASuitFull=1.0x1",
-      "ItmRandomBag=0.5x1|ItmRandomContainer=0.5x1",
+      "ItmRandomBag=0.5x1|ItmRandomContainerUnlocked=0.5x1",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomTool=1.0x1-2",
       "ItmDocumentPermitOKLGUsed=0.15x1",
@@ -31796,7 +32100,7 @@
     "aCOs": [],
     "aLoots": [
       "ItmRandomSpacesuitFull=1.0x1",
-      "ItmRandomBag=0.5x1|ItmRandomContainer=0.5x1",
+      "ItmRandomBag=0.5x1|ItmRandomContainerUnlocked=0.5x1",
       "ItmWristPDA01LockedUsed=1.0x1",
       "ItmRandomTool=1.0x1-2",
       "ItmDocumentPermitOKLGUsed=0.15x1",
@@ -31816,7 +32120,12 @@
       "ItmDecorPoster01=1.0x20",
       "ItmAtmoScrubber01OffLoose=1.0x10",
       "ItmAtmoScrubber02OffLoose=1.0x10",
-      "ItmAlarmContaminantsOffLoose=1.0x20",
+      "ItmAlarmO2OffLoose=1.0x15",
+      "ItmAlarmN2OffLoose=1.0x15",
+      "ItmAlarmCO2OffLoose=1.0x15",
+      "ItmAlarmContaminantsOffLoose=1.0x15",
+      "ItmAlarmSmokeOffLoose=1.0x25",
+      "ItmAlarmTempOffLoose=1.0x15",
       "ItmDroneDecoy01=1.0x10",
       "ItmRandomFloorVenus=1.0x20-30",
       "ItmRandomFloorPartsRYOF=1.0x15-20",
@@ -32141,6 +32450,26 @@
     "strType": "item"
   },
   {
+    "strName": "ItmNavStationModsTorchShip2",
+    "aCOs": [
+      "ItmNavModControlToggle=1.0x1",
+      "ItmNavModCoursePlot=1.0x1",
+      "ItmNavModMap=1.0x1",
+      "ItmNavModDisplayControls=1.0x1",
+      "ItmNavModEngineMode=1.0x1",
+      "ItmNavModWarnings=1.0x1",
+      "ItmNavModReserves=1.0x1",
+      "ItmNavModSensorsMFD=1.0x1",
+      "ItmNavModTargetData=1.0x1",
+      "ItmNavModTorchDrive=1.0x1",
+      "ItmNavModFlightDynamics=1.0x1",
+      "ItmNavModTransponder=1.0x1",
+      "ItmNavModTimeZoom=1.0x1",
+      "ItmNavModDiagnostics=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
     "strName": "ItmNavStationModsAtmo",
     "aCOs": [
       "ItmNavModControlToggle=1.0x1",
@@ -32197,6 +32526,25 @@
       "ItmNavModTransponder=1.0x1",
       "ItmNavModControls=1.0x1",
       "ItmNavModCoursePlot=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmNavStationModsTorchCombat2",
+    "aCOs": [
+      "ItmNavModMap=1.0x1",
+      "ItmNavModDisplayControls=1.0x1",
+      "ItmNavModEngineMode=1.0x1",
+      "ItmNavModWarnings=1.0x1",
+      "ItmNavModReserves=1.0x1",
+      "ItmNavModSensorsMFD=1.0x1",
+      "ItmNavModTargetData=1.0x1",
+      "ItmNavModTorchDrive=1.0x1",
+      "ItmNavModFlightDynamics=1.0x1",
+      "ItmNavModTimeZoom=1.0x1",
+      "ItmNavModWeaponsMFD=1.0x1",
+      "ItmNavModMooringControl=1.0x1",
+      "ItmNavModFire2x2=1.0x1"
     ],
     "strType": "item"
   },
@@ -32524,6 +32872,14 @@
     "strName": "ItmRandomContainer",
     "aCOs": [
       "ItmCrate01=0.45x1|ItmCrate01Lock=0.45x1|ItmToolBox02=0.08x1|ItmToolBox01=0.02x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmRandomContainerUnlocked",
+    "aCOs": [
+      "ItmCrate01=0.6x1|ItmToolBox02=0.1x1|ItmToolBox01=0.3x1"
     ],
     "aLoots": [],
     "strType": "item"
@@ -34626,7 +34982,8 @@
   {
     "strName": "CONDLEONotArresting",
     "aCOs": [
-      "-IsLEOArresting=1.0x1"
+      "-IsLEOArresting=1.0x1",
+      "-IsLEOArrestingCancelScan=1.0x1"
     ],
     "aLoots": [],
     "strType": "condition"
@@ -42960,6 +43317,8 @@
       "PSPAISurviveCO2Add=1.0x1",
       "PSPAIEatFoodAdd=1.0x1",
       "PSPAIDrinkAdd=1.0x1",
+      "PSPAIHygieneAdd=1.0x1",
+      "PSPAIUnwearSuitAdd=1.0x1",
       "PSPAIStandUp=1.0x1",
       "PSPAIFirefightAdd=1.0x1",
       "PSPAIGreetCaptainAdd=1.0x1",
@@ -42968,7 +43327,8 @@
       "PSPAIGreetLoverAdd=1.0x1",
       "CGAssignAttraction=1.0x1",
       "NPCAssignFundsStrata=1.0x1",
-      "NPCAssignFundsCareer=1.0x1"
+      "NPCAssignFundsCareer=1.0x1",
+      "PSPAIRechargeAdd=1.0x1"
     ],
     "aLoots": [],
     "strType": "interaction"
@@ -43143,8 +43503,11 @@
       "PSPAISurviveCO2Add=1.0x1",
       "PSPAIEatFoodAdd=1.0x1",
       "PSPAIDrinkAdd=1.0x1",
+      "PSPAIHygieneAdd=1.0x1",
+      "PSPAIUnwearSuitAdd=1.0x1",
       "PSPAIFirefightAdd=1.0x1",
-      "PSPAIStandUp=1.0x1"
+      "PSPAIStandUp=1.0x1",
+      "PSPAIRechargeAdd=1.0x1"
     ],
     "aLoots": [],
     "strType": "interaction"
@@ -43433,7 +43796,7 @@
   {
     "strName": "RandomDerelictBig",
     "aCOs": [
-      "Li Bai Gen II Refit=0.05x1|Heavy Tug 01=0.1x1|Pequod2=0.05x1|RF-72m=0.1x1|Mesa=0.05x1|MesaCargo=0.05x1|02=0.03x1|02Indy=0.02x1|Edelweiss=0.05x1|Ocelot=0.05x1|Myna=0.05x1|Tombolo=0.05x1|Tombolo 2=0.05x1|LB-77a=0.05x1|Halberd=0.04x1|Halberd DANGER=0.01x1|Bulk Lifter=0.05x1|Ibex=0.05x1|IbexCargo=0.05x1|CR-53b=0.05x1"
+      "Li Bai Gen II Refit=0.05x1|Babak=0.05x1|Heavy Tug 01=0.05x1|Pequod2=0.05x1|RF-72m=0.1x1|Mesa=0.05x1|MesaCargo=0.05x1|02=0.03x1|02Indy=0.02x1|Edelweiss=0.05x1|Ocelot=0.05x1|Myna=0.05x1|Tombolo=0.05x1|Tombolo 2=0.05x1|LB-77a=0.05x1|Halberd=0.04x1|Halberd DANGER=0.01x1|Bulk Lifter=0.05x1|Ibex=0.05x1|IbexCargo=0.05x1|CR-53b=0.05x1"
     ],
     "aLoots": [],
     "strType": "ship"
@@ -43481,7 +43844,7 @@
   {
     "strName": "RandomNavyShip",
     "aCOs": [
-      "Vector3 Pirate Refit=0.75x1|Pequod Pirate Refit=0.25x1"
+      "Vector3 Pirate Refit=0.45x1|Babak Refit=0.45x1|Pequod Pirate Refit=0.1x1"
     ],
     "aLoots": [],
     "strType": "ship"
@@ -43497,7 +43860,7 @@
   {
     "strName": "RandomNavyShipBeltPirates",
     "aCOs": [
-      "Vector3 Pirate Refit=0.75x1|Pequod Pirate Refit=0.25x1"
+      "Vector3 Pirate Refit=0.45x1|Babak Refit=0.45x1|Pequod Pirate Refit=0.1x1"
     ],
     "aLoots": [],
     "strType": "ship"
@@ -43734,7 +44097,7 @@
   {
     "strName": "RandomShipBrokerBCER",
     "aCOs": [
-      "Inspection Pod=0.024x1|Katydid=0.024x1|Local Ferry=0.024x1|SCI Retrofit=0.024x1|Light Tug=0.024x1|SalvagePod=0.024x1|SalvagePodSmall=0.024x1|SalvagePodEndurance=0.024x1|ShuttleSmall=0.034x1|ShuttleSmallCargo=0.024x1|ShuttleSmallSleeper=0.024x1|UtilityPod=0.024x1|Royal Flush=0.024x1|LB-77a=0.024x1|TankerPod N2=0.024x1|TankerPod O2=0.024x1|TankerPod Unmarked=0.024x1|TankerPod D2O=0.024x1|TankerPod He-3=0.024x1|Tombolo=0.034x1|Tombolo 2=0.024x1|Myna=0.024x1|Rouncy=0.024x1|Bulk Lifter=0.044x1|Ibex=0.012x1|IbexCargo=0.012x1|CR-53b=0.034x1|Ocelot=0.024x1|Edelweiss=0.034x1|02=0.024x1|02Indy=0.01x1|Mesa=0.022x1|MesaCargo=0.022x1|RF-72m=0.024x1|Coffin=0.01x1|Whistler Hot-Rod=0.01x1|Argute Rapid Courier=0.024x1|Primigenial PY=0.01x1|Halberd=0.02x1|Halberd DANGER=0.004x1|Pequod2=0.024x1|Medium Ferry=0.024x1|Heavy Tug 01=0.024x1|Li Bai Gen II Refit=0.5x1"
+      "Babak=0.017x1|Inspection Pod=0.024x1|Katydid=0.024x1|Local Ferry=0.024x1|SCI Retrofit=0.024x1|Light Tug=0.024x1|SalvagePod=0.024x1|SalvagePodSmall=0.024x1|SalvagePodEndurance=0.024x1|ShuttleSmall=0.034x1|ShuttleSmallCargo=0.024x1|ShuttleSmallSleeper=0.024x1|UtilityPod=0.024x1|Royal Flush=0.024x1|LB-77a=0.024x1|TankerPod N2=0.024x1|TankerPod O2=0.024x1|TankerPod Unmarked=0.024x1|TankerPod D2O=0.024x1|TankerPod He-3=0.024x1|Tombolo=0.017x1|Tombolo 2=0.024x1|Myna=0.024x1|Rouncy=0.024x1|Bulk Lifter=0.044x1|Ibex=0.012x1|IbexCargo=0.012x1|CR-53b=0.034x1|Ocelot=0.024x1|Edelweiss=0.034x1|02=0.024x1|02Indy=0.01x1|Mesa=0.022x1|MesaCargo=0.022x1|RF-72m=0.024x1|Coffin=0.01x1|Whistler Hot-Rod=0.01x1|Argute Rapid Courier=0.024x1|Primigenial PY=0.01x1|Halberd=0.02x1|Halberd DANGER=0.004x1|Pequod2=0.024x1|Medium Ferry=0.024x1|Heavy Tug 01=0.024x1|Li Bai Gen II Refit=0.5x1"
     ],
     "aLoots": [],
     "strType": "ship"
@@ -43742,7 +44105,7 @@
   {
     "strName": "RandomShipBrokerBCRS",
     "aCOs": [
-      "Inspection Pod=0.024x1|Katydid=0.024x1|Local Ferry=0.024x1|SCI Retrofit=0.024x1|Light Tug=0.024x1|SalvagePod=0.024x1|SalvagePodSmall=0.024x1|SalvagePodEndurance=0.024x1|ShuttleSmall=0.034x1|ShuttleSmallCargo=0.024x1|ShuttleSmallSleeper=0.024x1|UtilityPod=0.024x1|Royal Flush=0.024x1|LB-77a=0.024x1|TankerPod N2=0.024x1|TankerPod O2=0.024x1|TankerPod Unmarked=0.024x1|TankerPod D2O=0.024x1|TankerPod He-3=0.024x1|Tombolo=0.034x1|Tombolo 2=0.024x1|Myna=0.024x1|Rouncy=0.024x1|Bulk Lifter=0.044x1|Ibex=0.012x1|IbexCargo=0.012x1|CR-53b=0.034x1|Ocelot=0.024x1|Edelweiss=0.034x1|02=0.024x1|02Indy=0.01x1|Mesa=0.022x1|MesaCargo=0.022x1|RF-72m=0.024x1|Coffin=0.01x1|Whistler Hot-Rod=0.01x1|Argute Rapid Courier=0.024x1|Primigenial PY=0.01x1|Halberd=0.02x1|Halberd DANGER=0.004x1|Pequod2=0.024x1|Medium Ferry=0.024x1|Heavy Tug 01=0.024x1|Li Bai Gen II Refit=0.5x1"
+      "Babak=0.017x1|Inspection Pod=0.024x1|Katydid=0.024x1|Local Ferry=0.024x1|SCI Retrofit=0.024x1|Light Tug=0.024x1|SalvagePod=0.024x1|SalvagePodSmall=0.024x1|SalvagePodEndurance=0.024x1|ShuttleSmall=0.034x1|ShuttleSmallCargo=0.024x1|ShuttleSmallSleeper=0.024x1|UtilityPod=0.024x1|Royal Flush=0.024x1|LB-77a=0.024x1|TankerPod N2=0.024x1|TankerPod O2=0.024x1|TankerPod Unmarked=0.024x1|TankerPod D2O=0.024x1|TankerPod He-3=0.024x1|Tombolo=0.017x1|Tombolo 2=0.024x1|Myna=0.024x1|Rouncy=0.024x1|Bulk Lifter=0.044x1|Ibex=0.012x1|IbexCargo=0.012x1|CR-53b=0.034x1|Ocelot=0.024x1|Edelweiss=0.034x1|02=0.024x1|02Indy=0.01x1|Mesa=0.022x1|MesaCargo=0.022x1|RF-72m=0.024x1|Coffin=0.01x1|Whistler Hot-Rod=0.01x1|Argute Rapid Courier=0.024x1|Primigenial PY=0.01x1|Halberd=0.02x1|Halberd DANGER=0.004x1|Pequod2=0.024x1|Medium Ferry=0.024x1|Heavy Tug 01=0.024x1|Li Bai Gen II Refit=0.5x1"
     ],
     "aLoots": [],
     "strType": "ship"
@@ -43750,7 +44113,7 @@
   {
     "strName": "RandomShipBrokerOKLG",
     "aCOs": [
-      "Inspection Pod=0.024x1|Katydid=0.024x1|Local Ferry=0.024x1|SCI Retrofit=0.024x1|Light Tug=0.024x1|SalvagePod=0.024x1|SalvagePodSmall=0.024x1|SalvagePodEndurance=0.024x1|ShuttleSmall=0.034x1|ShuttleSmallCargo=0.024x1|ShuttleSmallSleeper=0.024x1|UtilityPod=0.024x1|Royal Flush=0.024x1|LB-77a=0.024x1|TankerPod N2=0.024x1|TankerPod O2=0.024x1|TankerPod Unmarked=0.024x1|TankerPod D2O=0.024x1|TankerPod He-3=0.024x1|Tombolo=0.034x1|Tombolo 2=0.024x1|Myna=0.024x1|Rouncy=0.024x1|Bulk Lifter=0.044x1|Ibex=0.012x1|IbexCargo=0.012x1|CR-53b=0.034x1|Ocelot=0.024x1|Edelweiss=0.034x1|02=0.024x1|02Indy=0.01x1|Mesa=0.022x1|MesaCargo=0.022x1|RF-72m=0.024x1|Coffin=0.01x1|Whistler Hot-Rod=0.01x1|Argute Rapid Courier=0.024x1|Primigenial PY=0.01x1|Halberd=0.02x1|Halberd DANGER=0.004x1|Pequod2=0.024x1|Medium Ferry=0.024x1|Heavy Tug 01=0.024x1|Li Bai Gen II Refit=0.5x1"
+      "Babak=0.017x1|Inspection Pod=0.024x1|Katydid=0.024x1|Local Ferry=0.024x1|SCI Retrofit=0.024x1|Light Tug=0.024x1|SalvagePod=0.024x1|SalvagePodSmall=0.024x1|SalvagePodEndurance=0.024x1|ShuttleSmall=0.034x1|ShuttleSmallCargo=0.024x1|ShuttleSmallSleeper=0.024x1|UtilityPod=0.024x1|Royal Flush=0.024x1|LB-77a=0.024x1|TankerPod N2=0.024x1|TankerPod O2=0.024x1|TankerPod Unmarked=0.024x1|TankerPod D2O=0.024x1|TankerPod He-3=0.024x1|Tombolo=0.017x1|Tombolo 2=0.024x1|Myna=0.024x1|Rouncy=0.024x1|Bulk Lifter=0.044x1|Ibex=0.012x1|IbexCargo=0.012x1|CR-53b=0.034x1|Ocelot=0.024x1|Edelweiss=0.034x1|02=0.024x1|02Indy=0.01x1|Mesa=0.022x1|MesaCargo=0.022x1|RF-72m=0.024x1|Coffin=0.01x1|Whistler Hot-Rod=0.01x1|Argute Rapid Courier=0.024x1|Primigenial PY=0.01x1|Halberd=0.02x1|Halberd DANGER=0.004x1|Pequod2=0.024x1|Medium Ferry=0.024x1|Heavy Tug 01=0.024x1|Li Bai Gen II Refit=0.5x1"
     ],
     "aLoots": [],
     "strType": "ship"
@@ -44119,6 +44482,32 @@
     "strType": "relationship"
   },
   {
+    "strName": "TXTDefaultStarSystem",
+    "aCOs": [],
+    "aLoots": [
+      "TXTNewGameOKLG=1.0x1"
+    ],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTNewGameOKLG",
+    "aCOs": [
+      "NewGame=1.0x1",
+      "OKLG=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTCeresCOHO",
+    "aCOs": [
+      "Ceres Combat=1.0x1",
+      "COHO=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
     "strName": "TXTBonusFusionCondNames",
     "aCOs": [
       "IsFusionCapacitor=1.0x1",
@@ -44304,6 +44693,38 @@
     "strType": "text"
   },
   {
+    "strName": "TXTJobListBCER",
+    "aCOs": [
+      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOBCER=0.4x1|MVPTest00=0.05x1|MVPTest01=0.15x1|MVPCourierTestDeliverCOShortHopBCER=0.2x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTJobListBCRS",
+    "aCOs": [
+      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOBCRS=0.4x1|MVPTest00=0.05x1|MVPTest01=0.15x1|MVPCourierTestDeliverCOShortHopBCRS=0.2x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTJobListJATL",
+    "aCOs": [
+      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOJATL=0.4x1|MVPTest00=0.05x1|MVPTest01=0.15x1|MVPCourierTestDeliverCOShortHopJATL=0.2x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTJobListJFTS",
+    "aCOs": [
+      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOJFTS=0.6x1|MVPTest00=0.05x1|MVPTest01=0.15x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
     "strName": "TXTJobListOKLG",
     "aCOs": [
       "JOBDeadBody1=0.15x1.0|MVPCourierTestDeliverCO=0.2x1|MVPCourierTestDeliverCOShortHopOKLG=0.2x1|MVPTest00=0.05x1|MVPTest01=0.15x1|JOBViolentHeavy1=0.1x1|JOBMVPHoneypot=0.1x1|JOBMVPPowerItem=0.05x1"
@@ -44314,7 +44735,7 @@
   {
     "strName": "TXTJobListVENC",
     "aCOs": [
-      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOVENC=0.4x1|MVPCourierTestDeliverCOShortHopVENC=0.4x1"
+      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOVENC=0.4x1|MVPTest00=0.05x1|MVPTest01=0.15x1|MVPCourierTestDeliverCOShortHopVENC=0.2x1"
     ],
     "aLoots": [],
     "strType": "text"
@@ -44322,7 +44743,7 @@
   {
     "strName": "TXTJobListVNCA",
     "aCOs": [
-      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOVNCA=0.4x1|MVPCourierTestDeliverCOShortHopVNCA=0.4x1"
+      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOVNCA=0.4x1|MVPTest00=0.05x1|MVPTest01=0.15x1|MVPCourierTestDeliverCOShortHopVNCA=0.2x1"
     ],
     "aLoots": [],
     "strType": "text"
@@ -44330,7 +44751,7 @@
   {
     "strName": "TXTJobListVORB",
     "aCOs": [
-      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOVORB=0.4x1|MVPCourierTestDeliverCOShortHopVORB=0.4x1"
+      "JOBDeadBody1=0.2x1.0|MVPCourierTestDeliverCOVORB=0.4x1|MVPTest00=0.05x1|MVPTest01=0.15x1|MVPCourierTestDeliverCOShortHopVORB=0.2x1"
     ],
     "aLoots": [],
     "strType": "text"
@@ -44409,6 +44830,46 @@
     "strName": "TXTJOBMVPPowerItemSetupClient01Txt1",
     "aCOs": [
       "JOB_POWERITEM_TXT1_01=0.5x1|JOB_POWERITEM_TXT1_02=0.5x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTJobKioskOriginBCERShortHopRegIDs",
+    "aCOs": [
+      "BCER=0.5x1|BCER_ROOF=0.5x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTJobKioskOriginBCRSShortHopRegIDs",
+    "aCOs": [
+      "BCRS=0.4x1|BCRS_OFF=0.4x1|BCRS_OLD=0.5x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTJobKioskOriginCeresRegIDs",
+    "aCOs": [
+      "BCRS=0.2x1|BCRS_OFF=0.1x1|BCRS_OLD=0.2x1|BCER=0.25x1|BCER_ROOF=0.25x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTJobKioskOriginJATLShortHopRegIDs",
+    "aCOs": [
+      "JATL=0.33x1|JATL_SUB=0.33x1|JPTN=0.5x1"
+    ],
+    "aLoots": [],
+    "strType": "text"
+  },
+  {
+    "strName": "TXTJobKioskOriginJupiterRegIDs",
+    "aCOs": [
+      "JATL=0.2x1|JATL_SUB=0.1x1|JPTN=0.2x1|JFTS=0.5x1"
     ],
     "aLoots": [],
     "strType": "text"
@@ -44540,9 +45001,7 @@
       "VENC_SVL=1.0x1",
       "VENC_GRN=1.0x1",
       "VORB=1.0x1",
-      "VORB_HAB=1.0x1",
-      "OKLG_NAV2=1.0x1",
-      "OKLG_NAV3=1.0x1"
+      "VORB_HAB=1.0x1"
     ],
     "aLoots": [],
     "strType": "text"
@@ -45852,7 +46311,7 @@
       "-ThreshStatSecurity=1.0x0.1",
       "-ThreshStatAutonomy=1.0x0.1",
       "-ThreshStatAltruism=1.0x0.1",
-      "-ThreshStatAchievement=0.2x0.1",
+      "-ThreshStatAchievement=1.0x0.1",
       "-StatSleepComfort=1.0x2",
       "-ThreshStatPain=1.0x0.1",
       "-ThreshStatContact=1.0x0.1",
@@ -46196,6 +46655,22 @@
     ],
     "aLoots": [],
     "strType": "trigger"
+  },
+  {
+    "strName": "CONDRemoveAttemptCO2Us",
+    "aCOs": [
+      "-AttemptingPledgeSurviveCO2=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
+    "strName": "CONDRemoveAttemptO2Us",
+    "aCOs": [
+      "-AttemptingPledgeSurviveO2=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "condition"
   },
   {
     "strName": "BeaconFactions",

@@ -27,7 +27,7 @@
   },
   {
     "strName": "ItmKioskEmbassy01VNCA",
-    "strNameShort": "Kiosk: VNCA Embassy",
+    "strNameShort": "Kiosk: Newcal Embassy",
     "strNameFriendly": "Embassy Services: Newcal, Venus",
     "strCOBase": "ItmKioskEmbassy01VENC",
     "strCondLoot": "CNDOLKioskEmbassyVNCA",
@@ -40,7 +40,7 @@
   },
   {
     "strName": "ItmKioskEmbassy01OKLG",
-    "strNameShort": "Kiosk: OKLG Embassy",
+    "strNameShort": "Kiosk: K-Leg Embassy",
     "strNameFriendly": "Embassy Services: K-Leg, 1036-Ganymed",
     "strCOBase": "ItmKioskEmbassy01VENC",
     "strCondLoot": "CNDOLKioskEmbassyOKLG",

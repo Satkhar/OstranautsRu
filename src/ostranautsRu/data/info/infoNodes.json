@@ -221,22 +221,13 @@
   {
     "strName": "TutorialVisitShip1",
     "strNodeLabel": "Tutorial: Leaving K-LEG",
-    "strImage": "info/tutorialtoolbox",
+    "strImage": "info/walkleftclick",
     "strNodeParent": "TutorialObjectives",
     "strArticleTitle": "Leaving your room",
     "strLookup": "Anabasis",
-    "strTutorialKey": "Visit Your Ship",
-    "strArticleBody": "Your new ship, obtained through means legal or pragmatic, is waiting for you in OKLG's dock.\n\nYour toolbox is waiting for you by the door. Don't leave home without it."
-  },
-  {
-    "strName": "TutorialVisitShip1.5",
-    "strNodeLabel": "Leaving Your Room",
-    "strImage": "info/walkleftclick",
-    "strNodeParent": "TutorialVisitShip1",
-    "strArticleTitle": "Where Is My Ship?",
-    "strLookup": "Anabasis",
     "escapeChar": "␞",
-    "strArticleBody": "␞Click␞ on a walkable tile outside your room will move your captain there, opening any doors along the way. \n\nTo find your ship, you can ␞Click␞ on the objective notification to zoom to its position.\n\nLeaving your room will trigger an Encounter screen: you're walking K-LEG's hallways as a space captain for the very first time."
+    "strTutorialKey": "Visit Your Ship",
+    "strArticleBody": "Your new ship, obtained through means legal or pragmatic, is waiting for you in OKLG's dock.\n\n␞Click␞ on a walkable tile outside your room, and your captain will move there, opening any doors along the way. \n\nTo find your ship, you can ␞Click␞ on the objective notification to zoom to its position.\n\nLeaving your room will trigger an Encounter screen: you're walking K-LEG's hallways as a space captain for the very first time."
   },
   {
     "strName": "TutorialVisitShip2",

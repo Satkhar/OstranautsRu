@@ -833,7 +833,7 @@
     "strHomeworldFind": "OKLG",
     "strHomeworldSet": "HW_OKLG_Plus",
     "strStrata": "",
-    "strLoot": "ItmRandomClothesNonEVA",
+    "strLoot": "ItmPirateStartLootPrisoner",
     "strLootConds": "CONDNPCRandomOKLGPirate",
     "strRelSet": "",
     "strCTRelFind": "",
@@ -1054,7 +1054,7 @@
     "strCareerNow": "LEOfficer",
     "strHomeworldFind": "VNCA",
     "strHomeworldSet": "HW_VNCA",
-    "strStrata": "",
+    "strStrata": "resident",
     "strLoot": "ItmRobot01StartLoot",
     "strLootConds": "CONDRobot01",
     "strCT": "",
@@ -1062,11 +1062,12 @@
     "strCTRelFind": "",
     "nAgeRangeBelow": -1,
     "nAgeRangeAbove": -1,
+    "nAgeMax": 22,
     "bAlive": true,
     "strType": "Robot01",
     "strLootIAAdds": "PSPIAAddNPCRobotVenus",
     "aFactionAdds": [
-      "VENCLEO"
+      "VNCALEO"
     ]
   },
   {
@@ -1077,7 +1078,7 @@
     "strCareerNow": "LEOfficer",
     "strHomeworldFind": "VNCA",
     "strHomeworldSet": "HW_VNCA",
-    "strStrata": "",
+    "strStrata": "resident",
     "strLoot": "ItmRobot02StartLoot",
     "strLootConds": "CONDRobot01",
     "strCT": "",
@@ -1085,11 +1086,12 @@
     "strCTRelFind": "",
     "nAgeRangeBelow": -1,
     "nAgeRangeAbove": -1,
+    "nAgeMax": 22,
     "bAlive": true,
     "strType": "Robot02",
     "strLootIAAdds": "PSPIAAddNPCRobotVenus",
     "aFactionAdds": [
-      "VENCLEO"
+      "VNCALEO"
     ]
   },
   {
@@ -2316,6 +2318,46 @@
     "strRelSet": "",
     "strCTRelFind": "",
     "strCT": "TIsNotBadPirateAliveNotPlayer",
+    "nAgeRangeBelow": -1,
+    "nAgeRangeAbove": -1,
+    "bAlive": true,
+    "strLootIAAdds": "PSPIAAddNPCBasic",
+    "aFactionAdds": []
+  },
+  {
+    "strName": "RandomAdultGigTargetNonPirateNotCourierTarget",
+    "strFirstName": "",
+    "strLastName": "",
+    "strGender": "",
+    "strCareerNow": "",
+    "strHomeworldFind": "",
+    "strHomeworldSet": "",
+    "strStrata": "",
+    "strLoot": "ItmCrewStartLoot2",
+    "strLootConds": "CONDNPCRandom",
+    "strRelSet": "",
+    "strCTRelFind": "",
+    "strCT": "TIsNotBadPirateAliveNotPlayerNotCourierTarget",
+    "nAgeRangeBelow": -1,
+    "nAgeRangeAbove": -1,
+    "bAlive": true,
+    "strLootIAAdds": "PSPIAAddNPCBasic",
+    "aFactionAdds": []
+  },
+  {
+    "strName": "RandomAdultGigTargetNonPirateNotPowerItemTarget",
+    "strFirstName": "",
+    "strLastName": "",
+    "strGender": "",
+    "strCareerNow": "",
+    "strHomeworldFind": "",
+    "strHomeworldSet": "",
+    "strStrata": "",
+    "strLoot": "ItmCrewStartLoot2",
+    "strLootConds": "CONDNPCRandom",
+    "strRelSet": "",
+    "strCTRelFind": "",
+    "strCT": "TIsNotBadPirateAliveNotPlayerNotPowerItemTarget",
     "nAgeRangeBelow": -1,
     "nAgeRangeAbove": -1,
     "bAlive": true,

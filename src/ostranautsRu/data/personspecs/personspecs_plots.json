@@ -288,7 +288,8 @@
     "nAgeRangeAbove": -1,
     "nAgeMin": 77,
     "nAgeMax": 79,
-    "bAlive": true
+    "bAlive": true,
+    "strLootIAAdds": "PSPIAAddNPCBasic"
   },
   {
     "strName": "Plot_Ceres_Smiley_Make",
@@ -306,7 +307,8 @@
     "nAgeRangeAbove": -1,
     "nAgeMin": 27,
     "nAgeMax": 34,
-    "bAlive": true
+    "bAlive": true,
+    "strLootIAAdds": "PSPIAAddNPCBasic"
   },
   {
     "strName": "HomeHangzhou",

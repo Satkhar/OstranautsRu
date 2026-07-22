@@ -459,7 +459,7 @@
   {
     "strName": "SOCTradeFixerConvoAltruismFail",
     "strTitle": "Tell Them to Fuck Off",
-    "strDesc": "[us] [says] that [them] [is] useless to [us-subj], just another piece of space trash shoved into a forgotten corner of this wretched excuse for a station that everyone is forced to call 'home'.",
+    "strDesc": "[us] [says] that [them-subj] [them-is] useless to [us-obj], just another piece of space trash shoved into a forgotten corner of this wretched excuse for a station that everyone is forced to call 'home'.",
     "strActionGroup": "Talk",
     "strTargetPoint": "use",
     "fTargetPointRange": 2,

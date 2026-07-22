@@ -326,7 +326,7 @@
       },
       {
         "strLabelNameOptional": "Azikiwe Estates Transfer Station",
-        "strTargetRegID": "OKLG_Estates",
+        "strTargetRegID": "OKLG_RES",
         "ctKioskOrigin": "TIsTransit",
         "ctKioskDestination": "TIsTransit"
       },

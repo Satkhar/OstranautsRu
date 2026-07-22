@@ -666,7 +666,7 @@
       "IsSolid=1.0x1.0",
       "IsCumbersome=1.0x1.0",
       "IsSharpHearing=1.0x1",
-      "StatAge=1.0x18-28",
+      "StatAge=1.0x18",
       "StatAttDmgMult=1.0x0.5",
       "StatDefense=1.0x49",
       "StatGasPressure=1.0x101.3",
@@ -4921,7 +4921,7 @@
     ],
     "mapCondTolerance": [],
     "mapPoints": [
-      "use,0,0",
+      "use,-8,0",
       "PowerA,8,-16"
     ],
     "mapGUIPropMaps": [
@@ -4969,7 +4969,7 @@
       "IsCategoryHVAC=1.0x1"
     ],
     "mapPoints": [
-      "use,0,0"
+      "use,-8,0"
     ],
     "mapGUIPropMaps": [
       "Panel A",
@@ -5027,7 +5027,7 @@
       "Electrical,Electrical"
     ],
     "mapPoints": [
-      "use,0,0",
+      "use,-8,0",
       "GasInput,-8,0",
       "GasOutput,8,0",
       "PowerA,8,-16"
@@ -5080,7 +5080,7 @@
     ],
     "mapCondTolerance": [],
     "mapPoints": [
-      "use,0,0",
+      "use,-8,0",
       "PowerA,8,-16"
     ],
     "mapGUIPropMaps": [
@@ -5124,7 +5124,7 @@
       "IsCategoryHVAC=1.0x1"
     ],
     "mapPoints": [
-      "use,0,0"
+      "use,-8,0"
     ],
     "mapGUIPropMaps": [
       "Panel A",
@@ -6156,6 +6156,7 @@
       "IsBatteryEVA=1.0x1",
       "IsBingham=1.0x1",
       "IsPowerStorage=1.0x1",
+      "IsPocketable=1.0x1",
       "IsSolid=1.0x1.0",
       "StatPower=1.0x0.82",
       "StatPowerMax=1.0x0.82",
@@ -6203,6 +6204,7 @@
       "IsBatteryEVA=1.0x1",
       "IsBingham=1.0x1",
       "IsDamaged=1.0x1",
+      "IsPocketable=1.0x1",
       "IsPowerStorage=1.0x1",
       "IsSolid=1.0x1.0",
       "StatMass=1.0x11.5",
@@ -17566,7 +17568,9 @@
       "EquipItem",
       "DropItem",
       "PickupItem",
-      "PickupItemStack"
+      "PickupItemStack",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsAbsorbent=1.0x1.0",
@@ -17622,7 +17626,9 @@
       "EquipItem",
       "DropItem",
       "PickupItem",
-      "PickupItemStack"
+      "PickupItemStack",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsAbsorbent=1.0x1.0",
@@ -20781,7 +20787,7 @@
     "strName": "ItmLitWall1x0WhiteCustom",
     "strNameShort": "Light",
     "strNameFriendly": "Wall Light: White Setting",
-    "strItemDef": "ItmLitWall1x0Custom",
+    "strItemDef": "ItmLitWall1x0WhiteCustom",
     "strType": "Item",
     "strLoot": null,
     "aInteractions": [
@@ -20833,7 +20839,7 @@
     "strName": "ItmLitWall1x0WhiteOffCustom",
     "strNameShort": "Light",
     "strNameFriendly": "Wall Light: White Setting (Off)",
-    "strItemDef": "ItmLitWall1x0Off",
+    "strItemDef": "ItmLitWall1x0WhiteOff",
     "strType": "Item",
     "strLoot": null,
     "aInteractions": [],
@@ -21418,7 +21424,9 @@
       "EquipItem",
       "DropItem",
       "PickupItem",
-      "PickupItemStack"
+      "PickupItemStack",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsCurio=1.0x1.0",
@@ -21490,7 +21498,9 @@
       "EquipItem",
       "DropItem",
       "PickupItem",
-      "PickupItemStack"
+      "PickupItemStack",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsAbsorbent=1.0x1.0",
@@ -21572,7 +21582,9 @@
       "Inventory",
       "EquipItem",
       "DropItem",
-      "PickupItem"
+      "PickupItem",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsAbsorbent=1.0x1.0",
@@ -26491,7 +26503,9 @@
       "DropItem",
       "DropItemStack",
       "PickupItem",
-      "PickupItemStack"
+      "PickupItemStack",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsAbsorbent=1.0x1.0",
@@ -26546,7 +26560,9 @@
       "EquipItem",
       "DropItem",
       "PickupItem",
-      "PickupItemStack"
+      "PickupItemStack",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsAbsorbent=1.0x1.0",
@@ -30599,7 +30615,9 @@
       "DropItem",
       "DropItemStack",
       "PickupItem",
-      "PickupItemStack"
+      "PickupItemStack",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsAbsorbent=1.0x1.0",
@@ -33578,7 +33596,9 @@
       "Inventory",
       "EquipItem",
       "DropItem",
-      "PickupItem"
+      "PickupItem",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsCurio=1.0x1",
@@ -33660,7 +33680,9 @@
       "Inventory",
       "EquipItem",
       "DropItem",
-      "PickupItem"
+      "PickupItem",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsAyotimiwa=1.0x1",
@@ -33731,7 +33753,9 @@
       "Inventory",
       "EquipItem",
       "DropItem",
-      "PickupItem"
+      "PickupItem",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsVNCA=1.0x1",
@@ -33814,7 +33838,9 @@
       "Inventory",
       "EquipItem",
       "DropItem",
-      "PickupItem"
+      "PickupItem",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsUbiq=1.0x1.0",
@@ -33897,7 +33923,9 @@
       "Inventory",
       "EquipItem",
       "DropItem",
-      "PickupItem"
+      "PickupItem",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsJATL=1.0x1.0",
@@ -33980,7 +34008,9 @@
       "Inventory",
       "EquipItem",
       "DropItem",
-      "PickupItem"
+      "PickupItem",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsMTRS=1.0x1.0",
@@ -34052,7 +34082,9 @@
       "EquipItem",
       "DropItem",
       "PickupItem",
-      "ENCPurpleSuit"
+      "ENCPurpleSuit",
+      "MarkAsScrap",
+      "MarkAsNotScrap"
     ],
     "aStartingConds": [
       "IsGEC=1.0x1.0",

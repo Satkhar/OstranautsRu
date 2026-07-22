@@ -849,7 +849,7 @@
   },
   {
     "strName": "ChoiceFanSmokes",
-    "strNameFriendly": "Banter",
+    "strNameFriendly": "Smoking Banter",
     "strCancelBeat": "ChoiceFanSmokesCleanup",
     "aPhaseTitles": [
       "See what [target] wants.",

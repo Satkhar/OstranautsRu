@@ -95,6 +95,17 @@
     "nPriority": 9
   },
   {
+    "strName": "AIRechargeBatteries",
+    "strNameFriendly": "Recharge batteries",
+    "strType": "recharge",
+    "strIATrigger": "PLGAIFirefightDo",
+    "aIAEnd": null,
+    "strThemID": null,
+    "bThemAllowDocked": false,
+    "bThemForgetOnDo": true,
+    "nPriority": 4
+  },
+  {
     "strName": "AIMaintenanceTechWorkFireExtinguish",
     "strNameFriendly": "MaintenanceTech extinguish",
     "strType": "repeat",
@@ -134,6 +145,7 @@
     "strType": "repeat",
     "strIATrigger": "PLGAICrimeOKLGLEOArrestDo",
     "aIAEnd": [
+      "PLGAICrimeLEOArrestCancelScan",
       "PLGAICrimeOKLGLEOArrestEnd"
     ],
     "strThemID": "[them]",
@@ -156,6 +168,7 @@
     "strType": "repeat",
     "strIATrigger": "PLGAICrimeCCRELEOArrestDo",
     "aIAEnd": [
+      "PLGAICrimeLEOArrestCancelScan",
       "PLGAICrimeCCRELEOArrestEnd"
     ],
     "strThemID": "[them]",
@@ -168,6 +181,7 @@
     "strType": "repeat",
     "strIATrigger": "PLGAICrimeVenusLEOArrestDo",
     "aIAEnd": [
+      "PLGAICrimeLEOArrestCancelScan",
       "PLGAICrimeVenusLEOArrestEnd",
       "PLGAIEndHack",
       "PLGAIEndDecoy"
@@ -519,14 +533,6 @@
     "nPriority": 5
   },
   {
-    "strName": "Bartender",
-    "strType": "repeat",
-    "strIATrigger": "PLGBartend",
-    "aIAEnd": null,
-    "strThemID": null,
-    "nPriority": 5
-  },
-  {
     "strName": "DisembarkCommand",
     "strNameFriendly": "Disembark",
     "strType": "disembark",
@@ -834,6 +840,32 @@
     "aIAEnd": null,
     "strThemID": null,
     "nPriority": 4
+  },
+  {
+    "strName": "AIUnwearSuit",
+    "strNameFriendly": "Remove Suit",
+    "strType": "unwearsuit",
+    "strIATrigger": "PLGAIUnwearSuit",
+    "aIAEnd": null,
+    "strThemID": null,
+    "nPriority": 4
+  },
+  {
+    "strName": "AIHygiene",
+    "strNameFriendly": "Hygiene",
+    "strType": "hygiene",
+    "strIATrigger": "PLGAIHygiene",
+    "aIAEnd": null,
+    "strThemID": null,
+    "nPriority": 3
+  },
+  {
+    "strName": "Bartender",
+    "strType": "repeat",
+    "strIATrigger": "PLGBartend",
+    "aIAEnd": null,
+    "strThemID": null,
+    "nPriority": 3
   },
   {
     "strName": "Patrol",

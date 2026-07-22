@@ -498,6 +498,21 @@
     "bAND": true
   },
   {
+    "strName": "TAirlockCanBeDismantled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "StatDismantleProgressMax"
+    ],
+    "aForbids": [
+      "IsInContainer",
+      "IsDockSysInUse"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TCanBeDrafted",
     "strCondName": "",
     "fChance": 1.0,
@@ -2301,7 +2316,7 @@
   },
   {
     "strName": "TDnCanisterD2O",
-    "strCondName": "StatLiqHe",
+    "strCondName": "StatLiqD2O",
     "fChance": 1.0,
     "fCount": -1000000.0,
     "aReqs": [],
@@ -2311,7 +2326,17 @@
   },
   {
     "strName": "TDnCanisterHe",
-    "strCondName": "StatLiqD2O",
+    "strCondName": "StatLiqHe",
+    "fChance": 1.0,
+    "fCount": -1000000.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnCanisterHe3",
+    "strCondName": "StatSolidHe3",
     "fChance": 1.0,
     "fCount": -1000000.0,
     "aReqs": [],
@@ -2597,8 +2622,68 @@
     "bAND": true
   },
   {
+    "strName": "TDnJOBMVPCourierTestClient",
+    "strCondName": "IsJOBMVPCourierTestClient",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TDnJOBMVPTestAgent",
     "strCondName": "IsJOBMVPTestAgent",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPTestClient",
+    "strCondName": "IsJOBMVPTestClient",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPTestTarget",
+    "strCondName": "IsJOBMVPTestTarget",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPTest01Agent",
+    "strCondName": "IsJOBMVPTest01Agent",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPTest01Client",
+    "strCondName": "IsJOBMVPTest01Client",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPTest01Target",
+    "strCondName": "IsJOBMVPTest01Target",
     "fChance": 1.0,
     "fCount": -1.0,
     "aReqs": [],
@@ -2627,6 +2712,16 @@
     "bAND": true
   },
   {
+    "strName": "TDnJOBHeavy1Client",
+    "strCondName": "IsJOBHeavy1Client",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TDnJOBDeadBody1Target",
     "strCondName": "IsJOBDeadBody1Target",
     "fChance": 1.0,
@@ -2647,8 +2742,28 @@
     "bAND": true
   },
   {
-    "strName": "TDnJOBMVPTestTarget",
-    "strCondName": "IsJOBMVPTestTarget",
+    "strName": "TDnJOBDeadBody1Client",
+    "strCondName": "IsJOBDeadBody1Client",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPCourierTarget",
+    "strCondName": "IsJOBMVPCourierTarget",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPCourierLockerTarget",
+    "strCondName": "IsJOBMVPCourierLockerTarget",
     "fChance": 1.0,
     "fCount": -1.0,
     "aReqs": [],
@@ -2677,8 +2792,28 @@
     "bAND": true
   },
   {
+    "strName": "TDnJOBMVPHoneypotClient",
+    "strCondName": "IsJOBMVPHoneypotClient",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TDnJOBMVPPowerItemAgent",
     "strCondName": "IsJOBMVPPowerItemAgent",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPPowerItemClient",
+    "strCondName": "IsJOBMVPPowerItemClient",
     "fChance": 1.0,
     "fCount": -1.0,
     "aReqs": [],
@@ -3535,7 +3670,9 @@
     "aReqs": [
       "DcSleepComfort02"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "DcSleep00"
+    ],
     "aTriggersForbid": [
       "TIsNotNeedsToBeAwake"
     ],
@@ -3997,6 +4134,20 @@
     "fCount": 1.0,
     "aReqs": [
       "IsLEOArresting"
+    ],
+    "aForbids": [],
+    "aTriggers": [
+      "TIsAICrimeReady"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsAICrimeReadyArrestCancelScan",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsLEOArrestingCancelScan"
     ],
     "aForbids": [],
     "aTriggers": [
@@ -4530,6 +4681,24 @@
     "aForbids": [
       "IsOff"
     ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsAirSafeUnwear",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "DcGasPpO2",
+      "DcGasTemp02",
+      "DcGasPpCO2",
+      "DcGasPpCO",
+      "DcGasPpH2SO4",
+      "DcGasPpNH3",
+      "DcGasPpSmoke"
+    ],
+    "aForbids": [],
     "aTriggers": [],
     "bAND": true
   },
@@ -11293,6 +11462,21 @@
     "bAND": true
   },
   {
+    "strName": "TIsRechargingContainerOn",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsRechargingContainer"
+    ],
+    "aForbids": [
+      "IsOff",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
     "strName": "TIsChargerBattery04Installed",
     "strCondName": "",
     "fChance": 1.0,
@@ -13501,14 +13685,15 @@
     "bAND": true
   },
   {
-    "strName": "TIsAbsorbantClothUnslotted",
+    "strName": "TIsAbsorbentScrapClothUnslotted",
     "strCondName": "",
     "fChance": 1.0,
     "fCount": 1.0,
     "aReqs": [
       "IsAbsorbent",
       "IsFlexible",
-      "IsSheet"
+      "IsSheet",
+      "IsScrap"
     ],
     "aForbids": [
       "IsSlotted"
@@ -15389,6 +15574,22 @@
     "bAND": true
   },
   {
+    "strName": "TIsDockSys03ClosedNotDmg",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsDockSys",
+      "IsTypeB"
+    ],
+    "aForbids": [
+      "IsOpen",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsDockSys03Open",
     "strCondName": "",
     "fChance": 1.0,
@@ -15403,6 +15604,22 @@
     "bAND": true
   },
   {
+    "strName": "TIsDockSys03OpenNotDmg",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsDockSys",
+      "IsTypeB",
+      "IsOpen"
+    ],
+    "aForbids": [
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsDockSys03Installed",
     "strCondName": "",
     "fChance": 1.0,
@@ -15412,7 +15629,9 @@
       "IsTypeB",
       "IsInstalled"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "IsDockSysInUse"
+    ],
     "aTriggers": [],
     "bAND": true
   },
@@ -15427,7 +15646,9 @@
       "IsDamaged",
       "IsInstalled"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "IsDockSysInUse"
+    ],
     "aTriggers": [],
     "bAND": true
   },
@@ -21980,6 +22201,21 @@
     "bAND": false
   },
   {
+    "strName": "TIsHelmetUndamaged",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsEVAHelmet",
+      "IsPSHelmet"
+    ],
+    "aForbids": [
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
     "strName": "TIsHelmetWorn",
     "strCondName": "",
     "fChance": 1.0,
@@ -23032,6 +23268,20 @@
     "bAND": true
   },
   {
+    "strName": "TIsJOBMVP01Agent",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsJOBMVPTest01Agent"
+    ],
+    "aForbids": [],
+    "aTriggers": [
+      "TIsHumanAwake"
+    ],
+    "bAND": true
+  },
+  {
     "strName": "TIsJOBMVPTarget",
     "strCondName": "",
     "fChance": 1.0,
@@ -23040,6 +23290,114 @@
       "IsJOBMVPTestTarget"
     ],
     "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsJOBMVP01Target",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsJOBMVPTest01Target"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsJOBMVPCourierTestTarget",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsJOBMVPCourierTarget"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotJOBMVPCourierClient",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBMVPCourierTestClient"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotJOBMVPClient",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBMVPTestClient"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotJOBMVP01Client",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBMVPTest01Client"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotJOBDeadBody1Client",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBDeadBody1Client"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotJOBHeavy1Client",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBHeavy1Client"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotJOBHoneypotClient",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBMVPHoneypotClient"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotJOBPowerItemClient",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBMVPPowerItemClient"
+    ],
     "aTriggers": [],
     "bAND": true
   },
@@ -23203,12 +23561,30 @@
     "fChance": 1.0,
     "fCount": 1.0,
     "aReqs": [
-      "IsJOBHeavy1Target",
-      "DcPain03"
+      "IsJOBHeavy1Target"
+    ],
+    "aForbids": [
+      "IsDead"
+    ],
+    "aTriggers": [
+      "TIsHeavy1TargetPainOptions"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsHeavy1TargetPainOptions",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "DcPain03",
+      "DcPain04",
+      "DcSecurity04",
+      "DcSecurity05"
     ],
     "aForbids": [],
     "aTriggers": [],
-    "bAND": true
+    "bAND": false
   },
   {
     "strName": "TIsHeavy1TargetNotInPain",
@@ -23219,10 +23595,27 @@
       "IsJOBHeavy1Target"
     ],
     "aForbids": [
-      "DcPain03"
+      "IsDead",
+      "DcPain03",
+      "DcPain04",
+      "DcSecurity04",
+      "DcSecurity05"
     ],
     "aTriggers": [],
-    "bAND": false
+    "bAND": true
+  },
+  {
+    "strName": "TIsHeavy1TargetDead",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsJOBHeavy1Target",
+      "IsDead"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
   },
   {
     "strName": "TIsJOBDeadBody1Agent",
@@ -23281,6 +23674,18 @@
     "aReqs": [],
     "aForbids": [
       "IsJOBMVPTestTarget"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsJOBMVP01TargetFinished",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBMVPTest01Target"
     ],
     "aTriggers": [],
     "bAND": true
@@ -25267,6 +25672,36 @@
     "bAND": true
   },
   {
+    "strName": "TIsNotBadPirateAliveNotPlayerNotCourierTarget",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsPlayer",
+      "IsJOBMVPCourierTarget"
+    ],
+    "aTriggers": [
+      "TIsNotBadPirateAlive"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotBadPirateAliveNotPlayerNotPowerItemTarget",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsPlayer",
+      "IsJOBMVPPowerItemTarget"
+    ],
+    "aTriggers": [
+      "TIsNotBadPirateAlive"
+    ],
+    "bAND": true
+  },
+  {
     "strName": "TIsNPCPrunable",
     "strCondName": "",
     "fChance": 1.0,
@@ -26311,7 +26746,9 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsGasContCarving"
+      "IsGasContCarving",
+      "AttemptingPledgeSurviveO2",
+      "AttemptingPledgeSurviveCO2"
     ],
     "aTriggers": [
       "TIsHumanAwake"
@@ -26485,12 +26922,41 @@
     "bAND": true
   },
   {
+    "strName": "TIsUnpoweredPowerObservableNoStorage",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsPowerObservable"
+    ],
+    "aForbids": [
+      "IsPowerStorage",
+      "IsPowered",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsPowerStorage",
     "strCondName": "",
     "fChance": 1.0,
     "fCount": 1.0,
     "aReqs": [
       "IsPowerStorage"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsPowerStorageHandheld",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsPowerStorage",
+      "IsPocketable"
     ],
     "aForbids": [],
     "aTriggers": [],
@@ -31378,6 +31844,30 @@
     "bAND": true
   },
   {
+    "strName": "TIsScrap",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsScrap"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotScrap",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsScrap"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsScrapAluminum",
     "strCondName": "",
     "fChance": 1.0,
@@ -35609,6 +36099,19 @@
     "bAND": true
   },
   {
+    "strName": "TIsTrafficRefreshable",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsPowerStorage",
+      "IsVesselO2"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsTransitWaypoint",
     "strCondName": "",
     "fChance": 1.0,
@@ -37280,6 +37783,27 @@
     "fCount": 1.0,
     "aReqs": [
       "IsHuman"
+    ],
+    "aForbids": [
+      "IsInCombat",
+      "Unconscious",
+      "Prone",
+      "Recovering",
+      "Stunned",
+      "IsDead",
+      "IsTempDrafted"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsValidSocialTargetStrictNoAI",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHuman",
+      "IsAIManual"
     ],
     "aForbids": [
       "IsInCombat",
@@ -44205,6 +44729,16 @@
     "bAND": true
   },
   {
+    "strName": "TUpJOBMVPCourierTestClient",
+    "strCondName": "IsJOBMVPCourierTestClient",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TUpJOBMVPTestAgent",
     "strCondName": "IsJOBMVPTestAgent",
     "fChance": 1.0,
@@ -44215,8 +44749,78 @@
     "bAND": true
   },
   {
+    "strName": "TUpJOBMVPTestClient",
+    "strCondName": "IsJOBMVPTestClient",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBMVPTestTarget",
+    "strCondName": "IsJOBMVPTestTarget",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBMVPTest01Agent",
+    "strCondName": "IsJOBMVPTest01Agent",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBMVPTest01Client",
+    "strCondName": "IsJOBMVPTest01Client",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBMVPTest01Target",
+    "strCondName": "IsJOBMVPTest01Target",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBDeadBodyClient",
+    "strCondName": "IsJOBDeadBodyClient",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TUpJOBMVPPowerItemAgent",
     "strCondName": "IsJOBMVPPowerItemAgent",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBMVPPowerItemClient",
+    "strCondName": "IsJOBMVPPowerItemClient",
     "fChance": 1.0,
     "fCount": 1.0,
     "aReqs": [],
@@ -44245,6 +44849,16 @@
     "bAND": true
   },
   {
+    "strName": "TUpJOBHeavy1Client",
+    "strCondName": "IsJOBHeavy1Client",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TUpJOBDeadBody1Target",
     "strCondName": "IsJOBDeadBody1Target",
     "fChance": 1.0,
@@ -44265,8 +44879,28 @@
     "bAND": true
   },
   {
-    "strName": "TUpJOBMVPTestTarget",
-    "strCondName": "IsJOBMVPTestTarget",
+    "strName": "TUpJOBDeadBody1Client",
+    "strCondName": "IsJOBDeadBody1Client",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBMVPCourierTarget",
+    "strCondName": "IsJOBMVPCourierTarget",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBMVPCourierLockerTarget",
+    "strCondName": "IsJOBMVPCourierLockerTarget",
     "fChance": 1.0,
     "fCount": 1.0,
     "aReqs": [],
@@ -44287,6 +44921,16 @@
   {
     "strName": "TUpJOBMVPHoneypotAgent",
     "strCondName": "IsJOBMVPHoneypotAgent",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpJOBMVPHoneypotClient",
+    "strCondName": "IsJOBMVPHoneypotClient",
     "fChance": 1.0,
     "fCount": 1.0,
     "aReqs": [],

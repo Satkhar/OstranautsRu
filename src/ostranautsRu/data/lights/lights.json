@@ -1096,7 +1096,7 @@
   {
     "strName": "Ceiling1x1White",
     "strImg": "lights/ItmLitCeilingWhite",
-    "strColor": "WhiteLightCeilingCustom",
+    "strColor": "WhiteLightCeiling",
     "fRadius": 18,
     "ptPos": {
       "x": 0,
@@ -1412,6 +1412,60 @@
     "ptPos": {
       "x": -250,
       "y": 250
+    }
+  },
+  {
+    "strName": "SunVenusYellow02",
+    "strColor": "SunVenusYellowHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -245,
+      "y": 250
+    }
+  },
+  {
+    "strName": "SunVenusYellow03",
+    "strColor": "SunVenusYellowHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -240,
+      "y": 250
+    }
+  },
+  {
+    "strName": "SunVenusYellow04",
+    "strColor": "SunVenusYellowHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -235,
+      "y": 250
+    }
+  },
+  {
+    "strName": "SunVenusYellow05",
+    "strColor": "SunVenusYellowHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -250,
+      "y": 245
+    }
+  },
+  {
+    "strName": "SunVenusYellow06",
+    "strColor": "SunVenusYellowHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -250,
+      "y": 240
+    }
+  },
+  {
+    "strName": "SunVenusYellow07",
+    "strColor": "SunVenusYellowHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -250,
+      "y": 235
     }
   },
   {

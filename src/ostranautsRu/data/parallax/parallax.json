@@ -143,6 +143,12 @@
     "strLootSpriteList": "TXTParallaxVenusAtmosphere",
     "aSunLights": [
       "SunVenusYellow",
+      "SunVenusYellow02",
+      "SunVenusYellow03",
+      "SunVenusYellow04",
+      "SunVenusYellow05",
+      "SunVenusYellow06",
+      "SunVenusYellow07",
       "SunVenusBlue01",
       "SunVenusBlue02",
       "SunVenusBlue03"
