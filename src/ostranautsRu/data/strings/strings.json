@@ -15,7 +15,7 @@
       "AI_PATHFIND_NO_EVA_GRAV",
       " cannot EVA to this point while accelerating/in gravity.",
       "AI_PATHFIND_NO_GENERAL",
-      "Cannot reach that location.",
+      "Не удаётся добраться до указанного места.",
       "AI_PATHFIND_NO_HELMET",
       " cannot open airlock without space helmet.",
       "AI_PATHFIND_NO_SUIT",

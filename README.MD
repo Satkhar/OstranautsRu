@@ -7,7 +7,7 @@
 
 [Количество добавленных строк за день](CHANGELOG_BY_STRINGS.MD)
 
-![Progress](https://img.shields.io/badge/Прогресс-9354%2F21730(43.05%25)-green)
+![Progress](https://img.shields.io/badge/Прогресс-9409%2F21730(43.3%25)-green)
 
 Прогресс учитывает обычные текстовые поля, системные строки,
 `conditions_simple`, статьи Ostraka, приложения PDA и игровые подсказки.

@@ -10641,7 +10641,7 @@
   {
     "strName": "ItmConduit00Loose",
     "strNameShort": "Кабельный канал",
-    "strNameFriendly": "Кабельный канал (не закреплён)",
+    "strNameFriendly": "Кабельный канал (незакреплён)",
     "strDesc": "Стационарный кабельный канал, способный передавать электроэнергию между бортовыми компонентами. В настоящее время лоток не закреплён на своём месте. Любой уважающий себя инженер знает важность качественной прокладки кабелей, особенно при утилизации повреждённых звездолётов. Без надёжного крепления кабельная укладка непригодна для эксплуатации.",
     "strItemDef": "ItmConduit00Loose",
     "strType": "Item",
@@ -10683,7 +10683,7 @@
   {
     "strName": "ItmConduit00DmgLoose",
     "strNameShort": "Кабельный канал",
-    "strNameFriendly": "Кабельный канал (повреждён, не закреплён)",
+    "strNameFriendly": "Кабельный канал (повреждён, незакреплён)",
     "strDesc": "Повреждённый и незакреплённый стационарный кабельный канал. Для интеграции в бортовую сеть требуется срочный ремонт и надёжное крепление на штатное место. Любой уважающий себя инженер знает важность качественной прокладки кабелей, особенно при утилизации повреждённых звездолётов. Использование этого узла в текущем состоянии гарантированно приведёт к катастрофическому отказу систем и пожару на борту.",
     "strItemDef": "ItmConduit00DmgLoose",
     "strType": "Item",
@@ -11846,9 +11846,9 @@
   },
   {
     "strName": "ItmDocumentPermitOKLG01",
-    "strNameShort": "Лицензия",
-    "strNameFriendly": "Лицензия: Жёлтая лицензия на утилизацию Ayotimiwa",
-    "strDesc": "Суточная лицензия на утилизацию нижнего уровня от Ayotimiwa Ship Breaking Co. Непросроченные лицензии позволяют сборщикам утилизировать брошенные суда на кладбище OKLG без вмешательства службы безопасности Ayotimiwa.",
+    "strNameShort": "Разрешение",
+    "strNameFriendly": "Жёлтое разрешение Ayotimiwa на утилизацию",
+    "strDesc": "Суточное разрешение начального уровня на утилизацию от Ayotimiwa Ship Breaking Co. Пока разрешение действует, разборщики кораблей могут утилизировать заброшенные суда на кладбище кораблей OKLG без вмешательства службы безопасности Ayotimiwa.",
     "strItemDef": "ItmPaper02Loose",
     "strType": "Item",
     "strLoot": null,
@@ -11902,9 +11902,9 @@
   },
   {
     "strName": "ItmDocumentPermitOKLG01b",
-    "strNameShort": "Лицензия",
-    "strNameFriendly": "Лицензия: Красная лицензия на утилизацию Ayotimiwa",
-    "strDesc": "72-часовая лицензия на утилизацию низкого уровня от Ayotimiwa Ship Breaking Co. Непросроченные лицензии позволяют сборщикам утилизировать брошенные суда на кладбище OKLG без вмешательства службы безопасности Ayotimiwa.",
+    "strNameShort": "Разрешение",
+    "strNameFriendly": "Красное разрешение Ayotimiwa на утилизацию",
+    "strDesc": "72-часовое разрешение базового уровня на утилизацию от Ayotimiwa Ship Breaking Co. Пока разрешение действует, разборщики кораблей могут утилизировать заброшенные суда на кладбище кораблей OKLG без вмешательства службы безопасности Ayotimiwa.",
     "strItemDef": "ItmPaper02bLoose",
     "strType": "Item",
     "strLoot": null,
@@ -11958,9 +11958,9 @@
   },
   {
     "strName": "ItmDocumentPermitOKLG01c",
-    "strNameShort": "Лицензия",
-    "strNameFriendly": "Лицензия: Синяя лицензия на утилизацию Ayotimiwa",
-    "strDesc": "7-дневная лицензия на утилизацию среднего уровня от Ayotimiwa Ship Breaking Co. Непросроченные лицензии позволяют сборщикам утилизировать брошенные суда на кладбище OKLG без вмешательства службы безопасности Ayotimiwa.",
+    "strNameShort": "Разрешение",
+    "strNameFriendly": "Синее разрешение Ayotimiwa на утилизацию",
+    "strDesc": "7-дневное разрешение среднего уровня на утилизацию от Ayotimiwa Ship Breaking Co. Пока разрешение действует, разборщики кораблей могут утилизировать заброшенные суда на кладбище кораблей OKLG без вмешательства службы безопасности Ayotimiwa.",
     "strItemDef": "ItmPaper02cLoose",
     "strType": "Item",
     "strLoot": null,
@@ -12014,9 +12014,9 @@
   },
   {
     "strName": "ItmDocumentPermitOKLG01d",
-    "strNameShort": "Лицензия",
-    "strNameFriendly": "Лицензия: Серебряная лицензия на утилизацию Ayotimiwa",
-    "strDesc": "30-дневная лицензия на утилизацию высокого уровня от Ayotimiwa Ship Breaking Co. Непросроченные лицензии позволяют сборщикам утилизировать брошенные суда на кладбище OKLG без вмешательства службы безопасности Ayotimiwa.",
+    "strNameShort": "Разрешение",
+    "strNameFriendly": "Серебряное разрешение Ayotimiwa на утилизацию",
+    "strDesc": "30-дневное разрешение высокого уровня на утилизацию от Ayotimiwa Ship Breaking Co. Пока разрешение действует, разборщики кораблей могут утилизировать заброшенные суда на кладбище кораблей OKLG без вмешательства службы безопасности Ayotimiwa.",
     "strItemDef": "ItmPaper02dLoose",
     "strType": "Item",
     "strLoot": null,
@@ -12070,9 +12070,9 @@
   },
   {
     "strName": "ItmDocumentPermitOKLG01e",
-    "strNameShort": "Лицензия",
-    "strNameFriendly": "Лицензия: Чёрная лицензия на утилизацию Ayotimiwa",
-    "strDesc": "300-дневная лицензия на утилизацию премиум-уровня от Ayotimiwa Ship Breaking Co. Непросроченные лицензии позволяют сборщикам утилизировать брошенные суда на кладбище OKLG без вмешательства службы безопасности Ayotimiwa.",
+    "strNameShort": "Разрешение",
+    "strNameFriendly": "Чёрное разрешение Ayotimiwa на утилизацию",
+    "strDesc": "300-дневное разрешение премиального уровня на утилизацию от Ayotimiwa Ship Breaking Co. Пока разрешение действует, разборщики кораблей могут утилизировать заброшенные суда на кладбище кораблей OKLG без вмешательства службы безопасности Ayotimiwa.",
     "strItemDef": "ItmPaper02eLoose",
     "strType": "Item",
     "strLoot": null,
@@ -17187,8 +17187,8 @@
   {
     "strName": "ItmKioskSupplies03",
     "strNameShort": "Киоск",
-    "strNameFriendly": "Лицензионный киоск припасов OKLG",
-    "strDesc": "Находящийся в собственности и управлении корпорации Ayotimiwa, этот киоск покупает ценные утильсырьё, полученное в местном космосе. Требуется временная лицензия, которую также можно приобрести в этом киоске.",
+    "strNameFriendly": "Лицензированный киоск снабжения OKLG",
+    "strDesc": "Этот киоск принадлежит корпорации Ayotimiwa и покупает ценный утиль, добытый в окрестностях OKLG. Для продажи требуется временное разрешение на утилизацию, которое можно приобрести здесь же.",
     "strItemDef": "ItmKioskSupplies03",
     "strType": "Item",
     "strLoot": null,
@@ -27603,8 +27603,8 @@
   },
   {
     "strName": "ItmSwitch01On",
-    "strNameShort": "Переключатель",
-    "strNameFriendly": "Выключатель питания (вкл.)",
+    "strNameShort": "Выключатель",
+    "strNameFriendly": "Выключатель питания (включён)",
     "strItemDef": "ItmSwitch01On",
     "strType": "Item",
     "aInteractions": [
@@ -27640,7 +27640,7 @@
   },
   {
     "strName": "ItmSwitch01Off",
-    "strNameShort": "Переключатель",
+    "strNameShort": "Выключатель",
     "strNameFriendly": "Выключатель питания (выключен)",
     "strItemDef": "ItmSwitch01Off",
     "strType": "Item",
@@ -27678,8 +27678,8 @@
   },
   {
     "strName": "ItmSwitch01Loose",
-    "strNameShort": "Переключатель",
-    "strNameFriendly": "Выключатель питания (не закреплён)",
+    "strNameShort": "Выключатель",
+    "strNameFriendly": "Выключатель питания (незакреплён)",
     "strItemDef": "ItmSwitch01Loose",
     "strType": "Item",
     "aInteractions": [
@@ -27717,7 +27717,7 @@
   },
   {
     "strName": "ItmSwitch01Dmg",
-    "strNameShort": "Переключатель",
+    "strNameShort": "Выключатель",
     "strNameFriendly": "Выключатель питания (повреждён)",
     "strItemDef": "ItmSwitch01Dmg",
     "strType": "Item",
@@ -27748,8 +27748,8 @@
   },
   {
     "strName": "ItmSwitch01DmgLoose",
-    "strNameShort": "Переключатель",
-    "strNameFriendly": "Выключатель питания (повреждён, не закреплён)",
+    "strNameShort": "Выключатель",
+    "strNameFriendly": "Выключатель питания (повреждён, незакреплён)",
     "strItemDef": "ItmSwitch01DmgLoose",
     "strType": "Item",
     "aInteractions": [

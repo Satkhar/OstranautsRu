@@ -7,12 +7,15 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using System.Text;
+using System.Text.RegularExpressions;
 
 namespace OstranautsRuTranslation
 {
     [BepInPlugin("ru.skobochki.rutranslation", "ostranautsRu", "0.4.0")]
     public class RuTranslation : BaseUnityPlugin
     {
+        private float _nextHardcodedLabelScan;
+
         private void Awake()
         {
             Logger.LogInfo("[RU] Ru Translation Set Up");
@@ -23,7 +26,7 @@ namespace OstranautsRuTranslation
             }
             catch (Exception ex)
             {
-                Logger.LogError($"[RU] Failed to initialize GrammarUtils: {ex.Message}");
+                Logger.LogError("[RU] Failed to initialize GrammarUtils: " + ex.Message);
             }
 
             ReplaceGrammarDictionaries();
@@ -32,6 +35,16 @@ namespace OstranautsRuTranslation
             harmony.PatchAll();
         }
 
+        private void Update()
+        {
+            if (UnityEngine.Time.unscaledTime < _nextHardcodedLabelScan)
+            {
+                return;
+            }
+
+            _nextHardcodedLabelScan = UnityEngine.Time.unscaledTime + 1f;
+            Patch_HardcodedInterfaceLabels.TranslateLoadedTexts();
+        }
 
         private void ReplaceGrammarDictionaries()
         {
@@ -57,7 +70,7 @@ namespace OstranautsRuTranslation
                 return;
             }
 
-            Logger.LogInfo($"[RU] Found fields: '{partsField.Name}' and '{partsSentenceField.Name}'");
+            Logger.LogInfo("[RU] Found fields: '" + partsField.Name + "' and '" + partsSentenceField.Name + "'");
             
             var russianParts = new Dictionary<GrammarUtils.GrammarLUTIndex, string[]>
     {
@@ -2256,7 +2269,7 @@ namespace OstranautsRuTranslation
     // GrammarUtils
 
     // Patch for CondOwner.LogMessage – замена "are no longer" на русский
-    [HarmonyPatch(typeof(CondOwner), nameof(CondOwner.LogMessage))]
+    [HarmonyPatch(typeof(CondOwner), "LogMessage")]
     public static class Patch_CondOwner_LogMessage
     {
         static void Prefix(ref string strMsg)
@@ -2265,7 +2278,194 @@ namespace OstranautsRuTranslation
             {
                 strMsg = strMsg.Replace(" are no longer ", " больше не ");
                 strMsg = strMsg.Replace(" are ", " ");
+                strMsg = strMsg.Replace(" opening the ", " открывать ");
+                strMsg = strMsg.Replace(" closing the ", " закрывать ");
+                strMsg = strMsg.Replace(" открывать the ", " открывать ");
+                strMsg = strMsg.Replace(" закрывать the ", " закрывать ");
+
+                strMsg = strMsg.Replace("Я start ", "Я начинаю ");
+                strMsg = strMsg.Replace("Ты start ", "Ты начинаешь ");
+                strMsg = strMsg.Replace("Он starts ", "Он начинает ");
+                strMsg = strMsg.Replace("Она starts ", "Она начинает ");
+                strMsg = strMsg.Replace("Оно starts ", "Оно начинает ");
+                strMsg = strMsg.Replace("Они start ", "Они начинают ");
+
+                strMsg = strMsg.Replace(" я start ", " я начинаю ");
+                strMsg = strMsg.Replace(" ты start ", " ты начинаешь ");
+                strMsg = strMsg.Replace(" он starts ", " он начинает ");
+                strMsg = strMsg.Replace(" она starts ", " она начинает ");
+                strMsg = strMsg.Replace(" оно starts ", " оно начинает ");
+                strMsg = strMsg.Replace(" они start ", " они начинают ");
+                strMsg = Patch_HardcodedInterfaceLabels.NormalizeRussianGrammar(strMsg);
             }
+        }
+    }
+
+    // Короткие подписи, зашитые непосредственно в prefab интерфейса и поэтому
+    // недоступные через strings.json. Подменяем только полные совпадения.
+    [HarmonyPatch]
+    public static class Patch_HardcodedInterfaceLabels
+    {
+        internal static void TranslateLoadedTexts()
+        {
+            TranslateLoadedTexts(typeof(UnityEngine.UI.Text));
+            TranslateLoadedTexts(AccessTools.TypeByName("TMPro.TextMeshProUGUI"));
+            TranslateLoadedTexts(AccessTools.TypeByName("TMPro.TextMeshPro"));
+        }
+
+        private static void TranslateLoadedTexts(Type textType)
+        {
+            if (textType == null)
+            {
+                return;
+            }
+
+            PropertyInfo textProperty = AccessTools.Property(textType, "text");
+            if (textProperty == null || !textProperty.CanRead || !textProperty.CanWrite)
+            {
+                return;
+            }
+
+            foreach (UnityEngine.Object textObject in UnityEngine.Object.FindObjectsOfType(textType))
+            {
+                string currentText = textProperty.GetValue(textObject, null) as string;
+                string translatedText = TranslateLabel(currentText);
+                if (!String.Equals(currentText, translatedText, StringComparison.Ordinal))
+                {
+                    textProperty.SetValue(textObject, translatedText, null);
+                }
+            }
+        }
+
+        static IEnumerable<MethodBase> TargetMethods()
+        {
+            var setters = new HashSet<MethodBase>();
+
+            AddTextSetter(setters, typeof(UnityEngine.UI.Text));
+            AddTextSetter(setters, AccessTools.TypeByName("TMPro.TMP_Text"));
+            AddTextSetter(setters, AccessTools.TypeByName("TMPro.TextMeshProUGUI"));
+            AddTextSetter(setters, AccessTools.TypeByName("TMPro.TextMeshPro"));
+
+            return setters;
+        }
+
+        private static void AddTextSetter(HashSet<MethodBase> setters, Type textType)
+        {
+            if (textType == null)
+            {
+                return;
+            }
+
+            MethodInfo setter = AccessTools.PropertySetter(textType, "text");
+            if (setter != null && !setter.IsAbstract)
+            {
+                setters.Add(setter);
+            }
+        }
+
+        static void Prefix(ref string __0)
+        {
+            __0 = TranslateLabel(__0);
+        }
+
+        private static string TranslateLabel(string value)
+        {
+            if (value == "Rank")
+            {
+                return "Звание";
+            }
+            if (value == "Captain")
+            {
+                return "Капитан";
+            }
+            if (value == "Create a Zone")
+            {
+                return "Создайте зону";
+            }
+            if (value == "Select tiles on the ground and press the ADD NEW ZONE button")
+            {
+                return "Выделите клетки на полу и нажмите кнопку «ДОБАВИТЬ ЗОНУ»";
+            }
+            if (value == "ADD NEW ZONE")
+            {
+                return "ДОБАВИТЬ ЗОНУ";
+            }
+            if (value == "Zone created")
+            {
+                return "Зона создана";
+            }
+
+            string translated = value;
+            if (translated != null)
+            {
+                translated = translated.Replace(", Captain,", ", Капитан,");
+                translated = translated.Replace("Active Shift:", "Текущая смена:");
+            }
+            translated = TranslateLinePrefix(translated, "Age:", "Возраст:");
+            translated = TranslateLinePrefix(translated, "Gender:", "Пол:");
+            translated = TranslateLinePrefix(translated, "Career:", "Профессия:");
+            translated = TranslateLinePrefix(translated, "Homeworld:", "Родной мир:");
+            translated = TranslateLinePrefix(translated, "Strata:", "Сословие:");
+            translated = TranslateLinePrefix(translated, "Factions:", "Фракции:");
+            translated = TranslateLinePrefix(translated, "My Standings:", "Репутация:");
+            translated = TranslateLinePrefix(translated, "Mass:", "Масса:");
+            translated = TranslateLinePrefix(translated, "Condition:", "Состояние:");
+            translated = TranslateLinePrefix(translated, "Current:", "Текущее действие:");
+            translated = TranslateLinePrefix(translated, "Log:", "Журнал:");
+            return NormalizeRussianGrammar(translated);
+        }
+
+        internal static string NormalizeRussianGrammar(string value)
+        {
+            if (String.IsNullOrEmpty(value) || !ContainsCyrillic(value))
+            {
+                return value;
+            }
+
+            bool removedLeadingArticle = Regex.IsMatch(value, @"^The (?=[А-Яа-яЁё])");
+            if (removedLeadingArticle)
+            {
+                value = value.Substring("The ".Length);
+            }
+
+            value = Regex.Replace(value, @" the (?=[А-Яа-яЁё])", " ");
+            value = Regex.Replace(value, @"(?<=[А-Яа-яЁё]) is (?=[А-Яа-яЁё])", " ");
+            value = Regex.Replace(value, @"(?<=[А-Яа-яЁё]) are (?=[А-Яа-яЁё])", " ");
+
+            if (removedLeadingArticle && value.Length > 0 && Char.IsLower(value[0]))
+            {
+                value = Char.ToUpperInvariant(value[0]) + value.Substring(1);
+            }
+
+            return value;
+        }
+
+        private static bool ContainsCyrillic(string value)
+        {
+            foreach (char character in value)
+            {
+                if ((character >= 'А' && character <= 'я') || character == 'Ё' || character == 'ё')
+                {
+                    return true;
+                }
+            }
+
+            return false;
+        }
+
+        private static string TranslateLinePrefix(string value, string source, string target)
+        {
+            if (value == null)
+            {
+                return null;
+            }
+
+            if (value.StartsWith(source, StringComparison.Ordinal))
+            {
+                value = target + value.Substring(source.Length);
+            }
+
+            return value.Replace("\n" + source, "\n" + target);
         }
     }
 }

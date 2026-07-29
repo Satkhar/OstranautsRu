@@ -242,7 +242,7 @@
     "strCustomPrefabPathOptional": "GUITransitOKLG",
     "aConnections": [
       {
-        "strLabelNameOptional": "Port Azikiwe Station",
+        "strLabelNameOptional": "Порт Азикиве",
         "ctUserOptional": null,
         "strTargetRegID": "OKLG",
         "ctKioskOrigin": "TIsTransitNotLift",
@@ -298,7 +298,7 @@
         "ctKioskDestination": "TIsTransit"
       },
       {
-        "strLabelNameOptional": "Port Azikiwe Station",
+        "strLabelNameOptional": "Порт Азикиве",
         "ctUserOptional": null,
         "strTargetRegID": "OKLG",
         "ctKioskOrigin": "TIsTransit",
@@ -331,7 +331,7 @@
         "ctKioskDestination": "TIsTransit"
       },
       {
-        "strLabelNameOptional": "Port Azikiwe Station",
+        "strLabelNameOptional": "Порт Азикиве",
         "ctUserOptional": null,
         "strTargetRegID": "OKLG",
         "ctKioskOrigin": "TIsTransit",
@@ -352,7 +352,7 @@
     "strCustomPrefabPathOptional": "GUITransitOKLG",
     "aConnections": [
       {
-        "strLabelNameOptional": "Port Azikiwe Station",
+        "strLabelNameOptional": "Порт Азикиве",
         "ctUserOptional": null,
         "strTargetRegID": "OKLG",
         "ctKioskOrigin": "TIsTransit",
@@ -394,7 +394,7 @@
     "strCustomPrefabPathOptional": "GUITransitOKLG",
     "aConnections": [
       {
-        "strLabelNameOptional": "Port Azikiwe Station",
+        "strLabelNameOptional": "Порт Азикиве",
         "ctUserOptional": null,
         "strTargetRegID": "OKLG",
         "ctKioskOrigin": "TIsTransit",
