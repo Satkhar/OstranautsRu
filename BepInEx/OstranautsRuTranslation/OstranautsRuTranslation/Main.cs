@@ -2394,6 +2394,106 @@ namespace OstranautsRuTranslation
             {
                 return "Зона создана";
             }
+            if (value == "The First Intra-System Dating App!")
+            {
+                return "Первое приложение для знакомств во Внутренней системе!";
+            }
+            if (value == "PRONOUN")
+            {
+                return "МЕСТОИМЕНИЕ";
+            }
+            if (value == "HE\nHIM")
+            {
+                return "ОН";
+            }
+            if (value == "SHE\nHER")
+            {
+                return "ОНА";
+            }
+            if (value == "THEY\nTHEM")
+            {
+                return "ОНИ";
+            }
+            if (value == "FLIRTS WITH")
+            {
+                return "КТО НРАВИТСЯ";
+            }
+            if (value == "RANDOMIZE")
+            {
+                return "СЛУЧАЙНО";
+            }
+            if (value == "DONE!")
+            {
+                return "ГОТОВО!";
+            }
+            if (value == "NAME")
+            {
+                return "ИМЯ";
+            }
+            if (value == "SKIN")
+            {
+                return "КОЖА";
+            }
+            if (value == "HAIR")
+            {
+                return "ПРИЧЁСКА";
+            }
+            if (value == "SCAR")
+            {
+                return "ШРАМ";
+            }
+            if (value == "GLASSES")
+            {
+                return "ОЧКИ";
+            }
+            if (value == "BEARD")
+            {
+                return "БОРОДА";
+            }
+            if (value == "PUPILS")
+            {
+                return "ЗРАЧКИ";
+            }
+            if (value == "EYES")
+            {
+                return "ГЛАЗА";
+            }
+            if (value == "NOSE")
+            {
+                return "НОС";
+            }
+            if (value == "TEETH")
+            {
+                return "ЗУБЫ";
+            }
+            if (value == "LIPS")
+            {
+                return "ГУБЫ";
+            }
+            if (value == "NECK")
+            {
+                return "ШЕЯ";
+            }
+            if (value == "HEAD")
+            {
+                return "ГОЛОВА";
+            }
+            if (value == "BODY")
+            {
+                return "ТЕЛО";
+            }
+            if (value == "NOT\nFINISHED")
+            {
+                return "НЕ\nЗАВЕРШЕНО";
+            }
+            if (value == "RESUME\nREADY")
+            {
+                return "РЕЗЮМЕ\nГОТОВО";
+            }
+            if (value == "SUBMIT")
+            {
+                return "ОТПРАВИТЬ";
+            }
 
             string translated = value;
             if (translated != null)
