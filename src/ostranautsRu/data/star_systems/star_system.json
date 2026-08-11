@@ -4150,7 +4150,7 @@
       },
       {
         "strName": "OKLGCiv",
-        "strNameFriendly": "OKLG Civilian",
+        "strNameFriendly": "Гражданское население OKLG",
         "aMembers": [],
         "bAutoAdd": true,
         "strInteractionTriggered": "AF_OKLGCiv",

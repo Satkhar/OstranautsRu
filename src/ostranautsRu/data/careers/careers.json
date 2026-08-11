@@ -109,7 +109,7 @@
   },
   {
     "strName": "Shipbreaker",
-    "strNameFriendly": "Утилизатор Кораблей",
+    "strNameFriendly": "Разборщик кораблей",
     "strCTPrereqs": "TNotIsImprisoned",
     "strLootConds": "CGCareerShipbreaker",
     "strLootCondsNext": "CGCareerShipbreakerNext",
@@ -223,7 +223,7 @@
   },
   {
     "strName": "Prisoner",
-    "strNameFriendly": "Заключенный",
+    "strNameFriendly": "Заключённый",
     "strCTPrereqs": "TIsImprisoned",
     "strLootConds": "CGCareerPrisoner",
     "strLootCondsNext": "CGCareerPrisonerNext",
@@ -478,7 +478,7 @@
   },
   {
     "strName": "LEOfficer",
-    "strNameFriendly": "Сотрудник правоохранительных органов",
+    "strNameFriendly": "Сотрудник правопорядка",
     "bComingSoon": true,
     "strCTPrereqs": "TIsLEOPrereqs",
     "strLootConds": "CGCareerLEOfficer",
@@ -929,7 +929,7 @@
   },
   {
     "strName": "Scientist",
-    "strNameFriendly": "Ученый",
+    "strNameFriendly": "Учёный",
     "strCTPrereqs": "TNotIsImprisoned",
     "strLootConds": "CGCareerScientist",
     "strLootCondsNext": "CGCareerScientistNext",

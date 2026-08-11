@@ -207,5 +207,31 @@ class ProgressTrackerTests(unittest.TestCase):
         self.assertFalse(report["parse_errors"])
 
 
+class CareerTranslationTests(unittest.TestCase):
+    def test_career_descriptions_do_not_use_english_auxiliary_tokens(self):
+        root = Path(__file__).resolve().parents[1]
+        path = (
+            root
+            / "src"
+            / "ostranautsRu"
+            / "data"
+            / "conditions_simple"
+            / "conditions_simple.json"
+        )
+        values = json.loads(path.read_text(encoding="utf-8"))[0]["aValues"]
+
+        career_descriptions = {
+            values[index]: values[index + 2]
+            for index in range(0, len(values), 7)
+            if str(values[index]).startswith("Career")
+        }
+
+        self.assertTrue(career_descriptions)
+        for key, description in career_descriptions.items():
+            with self.subTest(key=key):
+                self.assertNotIn("[is]", description)
+                self.assertNotIn("[has]", description)
+
+
 if __name__ == "__main__":
     unittest.main()
