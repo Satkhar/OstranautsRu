@@ -1,7 +1,7 @@
 # OstranautsRu
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-0.3.0b-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-0.4.1-brightgreen)]()
 
 Перевод Ostranauts на Русский язык
 
@@ -35,8 +35,10 @@ python version_upgrade.py --game-dir "ПУТЬ/К/data" --output-dir updated-dat
 
 Скрипт сохраняет русские значения всех полей, включая `strings.json`,
 `conditions_simple.json`, статьи Ostraka, названия приложений PDA и
-`strBody` подсказок. `schemas` и `tokens/verbs.json` намеренно не обновляются,
-а новые файлы игры не добавляются автоматически.
+`strBody` подсказок. Каталог `schemas` намеренно не обновляется, а новые файлы
+игры не добавляются автоматически. Для перехода на `1.0.0.9` отдельно
+учитываются новая схема `tokens/verbs.json`, перенос файла заданий и удалённые
+карты станций.
 
 ## Отчёт прогресса
 
