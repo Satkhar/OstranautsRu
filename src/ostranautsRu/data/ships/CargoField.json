@@ -1,13 +1,13 @@
 [
   {
     "strName": "CargoField",
-    "strRegID": "E-FLS",
+    "strRegID": "H-73KD",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-M-W4B5",
+      "strID": "CO-H-73KD",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "M-W4B5",
+      "strCondID": "H-73KD",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,11 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "E-NGAW",
-        "E-FLS"
+        "E-FLS",
+        "H-73KD"
       ],
-      "strFriendlyName": "CO-M-W4B5",
-      "strRegIDLast": "E-FLS",
+      "strFriendlyName": "CO-H-73KD",
+      "strRegIDLast": "H-73KD",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -4900,7 +4901,7 @@
         "fX": -19.0,
         "fY": 10.0,
         "fRotation": 0.0,
-        "strID": "9cbe93be-bb9e-4962-b9cc-473853495f53"
+        "strID": "bf4f1582-b304-4fc4-89fe-67cc75129b8e"
       }
     ],
     "vShipPos": {
@@ -4929,7 +4930,7 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4108
+        65627498854.4099
       ],
       "aPathRecentX": [
         -1.22571180862342e-07
@@ -4953,12 +4954,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 860,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "9cbe93be-bb9e-4962-b9cc-473853495f53",
+        "strID": "bf4f1582-b304-4fc4-89fe-67cc75129b8e",
         "bVoid": true,
         "aTiles": [
           0,
@@ -6188,6 +6193,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -6223,6 +6229,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 27,
-    "nCols": 46
+    "nCols": 46,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

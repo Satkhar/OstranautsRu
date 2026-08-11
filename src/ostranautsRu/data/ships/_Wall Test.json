@@ -1,13 +1,13 @@
 [
   {
     "strName": "_Wall Test",
-    "strRegID": "H-V15Y",
+    "strRegID": "M-YK26",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 0.3333333,
+    "fTimeEngaged": 12.04226,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-H-GE1",
+      "strID": "CO-M-YK26",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "H-GE1",
+      "strCondID": "M-YK26",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,11 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "B-W4A",
-        "H-V15Y"
+        "H-V15Y",
+        "M-YK26"
       ],
-      "strFriendlyName": "CO-H-GE1",
-      "strRegIDLast": "H-V15Y",
+      "strFriendlyName": "CO-M-YK26",
+      "strRegIDLast": "M-YK26",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -3446,14 +3447,14 @@
         "fX": -12.0,
         "fY": 19.0,
         "fRotation": 0.0,
-        "strID": "b0b2bc08-7f9d-4d4a-81cf-90cf5bd7a6d4"
+        "strID": "1a88e7f2-f056-4fe5-adb0-d5b7dd166fa8"
       },
       {
         "strName": "Compartment",
         "fX": -8.0,
         "fY": 11.0,
         "fRotation": 0.0,
-        "strID": "e2ee54f8-74a9-43c8-97b5-0f03cff65cad"
+        "strID": "082c0429-cb7f-4f89-8fbf-635ef4426d09"
       }
     ],
     "vShipPos": {
@@ -3462,12 +3463,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
-      "vPosy": -1.78815523968264e-07,
+      "vPosx": 0.0029158836467866,
+      "vPosy": 0.0042537649385041,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
-      "vVelY": -1.07289311183488e-06,
+      "vVelX": 0.000465425819023496,
+      "vVelY": 0.000678975422763438,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -3482,12 +3483,27 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4108
+        65627498864.4344,
+        65627498862.434,
+        65627498860.4337,
+        65627498858.431,
+        65627498856.4217,
+        65627498854.4054
       ],
       "aPathRecentX": [
+        0.00213398154418499,
+        0.00120296143500467,
+        0.000271925070173755,
+        -2.46335996957072e-05,
+        -6.32230198807832e-06,
         -1.22571180862342e-07
       ],
       "aPathRecentY": [
+        0.00311310559178491,
+        0.00175490897613862,
+        0.00039668864632277,
+        -3.59372646180815e-05,
+        -9.22342430715474e-06,
         -1.78815523968264e-07
       ],
       "vAccLift": {
@@ -3506,12 +3522,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 360,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "b0b2bc08-7f9d-4d4a-81cf-90cf5bd7a6d4",
+        "strID": "1a88e7f2-f056-4fe5-adb0-d5b7dd166fa8",
         "bVoid": true,
         "aTiles": [
           0,
@@ -3923,10 +3943,10 @@
           566
         ],
         "roomSpec": "Blank",
-        "roomValue": 16083.0
+        "roomValue": 22083.0
       },
       {
-        "strID": "e2ee54f8-74a9-43c8-97b5-0f03cff65cad",
+        "strID": "082c0429-cb7f-4f89-8fbf-635ef4426d09",
         "bVoid": false,
         "aTiles": [
           172,
@@ -4011,6 +4031,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -4019,14 +4040,14 @@
     "designation": "",
     "publicName": "$TEMPLATE",
     "dimensions": "6.72m x 8.64m",
-    "fShallowMass": 1933.5,
+    "fShallowMass": 1956.0,
     "fShallowRCSRemass": 0.0,
     "fShallowRCSRemassMax": 0.0,
     "fShallowFusionRemain": 0.0,
     "fFusionThrustMax": 0.0,
     "fFusionPelletMax": 0.0,
     "fLastQuotedPrice": 0.0,
-    "fEpochNextGrav": 65627498855.3845,
+    "fEpochNextGrav": 65627498866.8172,
     "fBreakInMultiplier": 0.0,
     "nRCSCount": 0.0,
     "fShallowRotorStrength": 0.0,
@@ -4046,6 +4067,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 27,
-    "nCols": 21
+    "nCols": 21,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

@@ -1323,11 +1323,11 @@
       "STARTING",
       "STARTING",
       "STARTING",
-      "What is up with these mysterious deaths?",
-      "Meet the Middlemist Detective in the Venusian Lounge.",
-      "Visit suspects. Test alibis. Who's to blame in the Middlemist case?",
-      "What happens now? Take your findings to the Detective.",
-      "What is really going on?"
+      "Why is everyone so suddenly fixated on TV news about a missing person?",
+      "Meet [lead_detective] investigating Middlemist at Sol Vermhelo Lounge on VENC",
+      "Interrogate suspects, test alibis, and find hard evidence. Collaborate with [lead_detective] as you go",
+      "Confront your prime suspect in the Middlemist murder",
+      "What happened to Josephus Tanner?"
     ],
     "aIADos": [
       [],
@@ -1926,34 +1926,30 @@
   {
     "strName": "Ceres",
     "FriendlyName": "Ceres",
-    "strNameFriendly": "The Ceres Affair",
+    "strNameFriendly": "New Arrival",
     "aPhases": [
       [
-        "Beat_Ceres_Start_Character_Add_Isambard"
+        "CeresStartPhaseAVClub"
       ],
       [
-        "Beat_Ceres_The_AV_Club"
+        "CeresEnterPhaseScholar"
       ],
       [
-        "Beat_Ceres_The_Scholar"
+        "CeresEnterPhaseClandestine"
       ],
       [
-        "Beat_Ceres_Clandestine_Interventions"
+        "CeresEnterPhaseValkyrie"
       ],
       [
-        "Beat_Ceres_Valkyrie"
-      ],
-      [
-        "Beat_Ceres_Our_Strange_Denouement"
+        "CeresEnterDenouement"
       ]
     ],
     "aPhaseTitles": [
       "STARTING",
-      "Have you seen the tape?",
-      "Build inroads in the Ceres conflict",
+      "Take Me Home Tonight! Cult Classic!",
+      "Entering the wilderness of mirrors",
       "Prove your loyalty and worth",
-      "Make a strange border crossing",
-      "The hour is upon you. Make your choice."
+      "Make a strange border crossing at 'The Mouth'"
     ],
     "aIADos": [
       [],
@@ -1966,20 +1962,48 @@
         "AVClub_The_Return,[protag]"
       ],
       [
-        "Scholar_Isambard_Contact,[protag]",
         "Plot_Scholar_Flat_Enter,[protag]",
         "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE,[protag]",
-        "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS,[protag]"
+        "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS,[protag]",
+        "Plot_Scholar_Flat_Enter1,[protag]",
+        "PLOT_Ceres_The_Scholar_Discuss_Tradecraft,[protag]"
       ],
       [
         "PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Mojave,[protag]",
+        "PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Ring_Station,[protag]",
         "Plot_Ceres_Clandestine_Interventions_Titan_Codeword,[protag]",
         "Plot_Ceres_Clandestine_Interventions_Xinhua_Codeword,[protag]",
         "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Cup,[protag]",
         "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Planter,[protag]",
         "Plot_Ceres_Clandestine_Interventions_Poison_Agent_Xinhua,[protag]",
-        "Plot_Ceres_Clandestine_Interventions_Poison_Agent_Titan,[protag]"
+        "Plot_Ceres_Clandestine_Interventions_Poison_Agent_Titan,[protag]",
+        "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE",
+        "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS",
+        "PLOT_Ceres_Ask_Prove_BCER",
+        "PLOT_Ceres_Ask_Prove_BCRS"
+      ],
+      []
+    ]
+  },
+  {
+    "strName": "79au",
+    "FriendlyName": "Ceres",
+    "strNameFriendly": "The Object at 79au",
+    "aPhases": [
+      [
+        "79auDreamOne"
+      ],
+      [
+        "79auDreamTwo"
       ]
+    ],
+    "aPhaseTitles": [
+      "STARTING",
+      "A golden beacon is calling to you in dreams."
+    ],
+    "aIADos": [
+      [],
+      []
     ]
   }
 ]

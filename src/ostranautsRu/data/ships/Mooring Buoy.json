@@ -1,13 +1,13 @@
 [
   {
     "strName": "Mooring Buoy",
-    "strRegID": "H-HS7L",
+    "strRegID": "B-VTED",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 43.1907,
+    "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-J-710Z",
+      "strID": "CO-B-VTED",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "J-710Z",
+      "strCondID": "B-VTED",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -26,10 +26,11 @@
       "aMyShips": [
         "J-710Z",
         "H-K63",
-        "H-HS7L"
+        "H-HS7L",
+        "B-VTED"
       ],
-      "strFriendlyName": "CO-J-710Z",
-      "strRegIDLast": "H-HS7L",
+      "strFriendlyName": "CO-B-VTED",
+      "strRegIDLast": "B-VTED",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -3982,6 +3983,23 @@
               "strGUIPrefabDown",
               null
             ]
+          },
+          {
+            "strName": "Panel Right",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIJobs/GUIBounties",
+              "strFriendlyName",
+              "Bounty Board",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              "Panel A",
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
           }
         ]
       },
@@ -4260,28 +4278,28 @@
         "fX": -9.0,
         "fY": 10.0,
         "fRotation": 0.0,
-        "strID": "a3134cc3-c8e7-4454-9e63-b88a23f347c8"
+        "strID": "9131f7d6-fb28-4f36-9ea1-5ea379874d54"
       },
       {
         "strName": "Compartment",
         "fX": 2.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "fc66ee6c-9af5-45be-915a-b0803902eccc"
+        "strID": "c6780f27-551e-4996-97d9-a78aaddbfd83"
       },
       {
         "strName": "Compartment",
         "fX": 8.0,
         "fY": 1.0,
         "fRotation": 0.0,
-        "strID": "231d5b33-08f1-4f76-81fe-f24fd625ec62"
+        "strID": "2dc0c4c2-8b13-41d8-92b6-e7cce84b109e"
       },
       {
         "strName": "Compartment",
         "fX": 1.0,
         "fY": -5.0,
         "fRotation": 0.0,
-        "strID": "09685b45-bb81-401c-913b-88c290d86730"
+        "strID": "de9a3e3d-6031-48da-89b9-128a9da00c96"
       }
     ],
     "aShallowPSpecs": [
@@ -4372,12 +4390,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -0.0210691617410568,
-      "vPosy": -0.0307381898814456,
+      "vPosx": -1.2257116823047e-07,
+      "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -0.000559981061027451,
-      "vVelY": -0.000816966798724905,
+      "vVelX": -7.3542698746539e-07,
+      "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -4392,70 +4410,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498896.8582,
-        65627498894.8528,
-        65627498892.8304,
-        65627498890.8046,
-        65627498888.7991,
-        65627498886.7818,
-        65627498884.7536,
-        65627498882.7379,
-        65627498880.7285,
-        65627498878.7,
-        65627498876.6621,
-        65627498874.6538,
-        65627498872.6408,
-        65627498870.6099,
-        65627498868.5783,
-        65627498866.5635,
-        65627498864.5496,
-        65627498862.5325,
-        65627498860.5184,
-        65627498858.491
+        65627498854.5051
       ],
       "aPathRecentX": [
-        -0.0208155930787503,
-        -0.0196925556681141,
-        -0.0185600682698601,
-        -0.0174256351658221,
-        -0.0163025946974467,
-        -0.015172950428349,
-        -0.0140372022956867,
-        -0.0129084380187272,
-        -0.011783203594739,
-        -0.010647266990319,
-        -0.00950609057661766,
-        -0.008381493133103,
-        -0.00725424683325461,
-        -0.00611699375838875,
-        -0.00497933436283965,
-        -0.00385108809157992,
-        -0.00272333514195352,
-        -0.0015937741067569,
-        -0.00046588946632699,
-        -2.47064019299335e-05
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
-        -0.0303682538376776,
-        -0.0287298336444441,
-        -0.0270776266882832,
-        -0.0254225811057183,
-        -0.0237841564514921,
-        -0.0221360973894064,
-        -0.0204791332870911,
-        -0.0188323580619243,
-        -0.0171907326049955,
-        -0.0155334935377229,
-        -0.0138686100151065,
-        -0.0122279138608534,
-        -0.0105833532407641,
-        -0.00892419355024095,
-        -0.007264441070906,
-        -0.00561842157390195,
-        -0.00397312179301627,
-        -0.00232518416241974,
-        -0.000679692255370611,
-        -3.60434750466676e-05
+        -1.78815523968264e-07
       ],
       "vAccLift": {
         "x": 0.0,
@@ -4473,12 +4434,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 460,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "a3134cc3-c8e7-4454-9e63-b88a23f347c8",
+        "strID": "9131f7d6-fb28-4f36-9ea1-5ea379874d54",
         "bVoid": true,
         "aTiles": [
           0,
@@ -4858,10 +4823,10 @@
           503
         ],
         "roomSpec": "Blank",
-        "roomValue": 18269.91015625
+        "roomValue": 15198.0
       },
       {
-        "strID": "fc66ee6c-9af5-45be-915a-b0803902eccc",
+        "strID": "c6780f27-551e-4996-97d9-a78aaddbfd83",
         "bVoid": false,
         "aTiles": [
           207,
@@ -4913,7 +4878,7 @@
         "roomValue": 30533.9994800091
       },
       {
-        "strID": "231d5b33-08f1-4f76-81fe-f24fd625ec62",
+        "strID": "2dc0c4c2-8b13-41d8-92b6-e7cce84b109e",
         "bVoid": false,
         "aTiles": [
           269,
@@ -4934,10 +4899,10 @@
           324
         ],
         "roomSpec": "Engineering",
-        "roomValue": 12718.9998425305
+        "roomValue": 12718.9997833967
       },
       {
-        "strID": "09685b45-bb81-401c-913b-88c290d86730",
+        "strID": "de9a3e3d-6031-48da-89b9-128a9da00c96",
         "bVoid": false,
         "aTiles": [
           430,
@@ -4960,6 +4925,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "ASC",
     "model": "Mooring Buoy 01",
     "year": "2036",
@@ -4999,6 +4965,7 @@
     "nInitConstructionProgress": 0,
     "nRows": 18,
     "nCols": 28,
-    "nGridRotation": 0
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

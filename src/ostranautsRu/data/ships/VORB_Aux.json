@@ -5278,7 +5278,66 @@
         "fX": -5.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "838b5133-cd76-4547-8680-d7e2e7b9a2af"
+        "strID": "838b5133-cd76-4547-8680-d7e2e7b9a2af",
+        "aGPMSettings": [
+          {
+            "strName": "Panel A",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUITrade/GUITrade",
+              "strFriendlyName",
+              "Trading Interface",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
+          },
+          {
+            "strName": "Trade",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUITrade/GUITrade",
+              "strFriendlyName",
+              "Trading Interface",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
+          },
+          {
+            "strName": "Trader",
+            "dictGUIPropMap": [
+              "strLoot",
+              "ItmVendingMachineCoffeeRestock",
+              "strRestockCond",
+              "IsReadyRestock",
+              "strTicker",
+              "RestockNPCTrader",
+              "strLootBuyDiscount",
+              "CONDTraderDiscountBuyKiosk",
+              "strLootSellDiscount",
+              "CONDTraderDiscountSellKioskScrap",
+              "strLootCTsBuy",
+              "TraderCTsBuyFoodKiosk",
+              "strLootCTsSell",
+              "TraderCTsSellFoodKiosk",
+              "strCTBuyLast",
+              "TNever",
+              "strCTSellLast",
+              "TIsBarterOKLGFoodKioskSell"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmWallMSSLFWhite",

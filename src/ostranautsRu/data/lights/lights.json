@@ -669,6 +669,15 @@
     }
   },
   {
+    "strName": "Mineral79Light",
+    "strColor": "AlarmPurple",
+    "strImg": "ItmLitOre",
+    "ptPos": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  {
     "ptPos": {
       "x": 0,
       "y": 0
@@ -1475,6 +1484,69 @@
     "ptPos": {
       "x": -250,
       "y": 250
+    }
+  },
+  {
+    "strName": "SunFaintPale02",
+    "strColor": "SunFaintPaleHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -245,
+      "y": 250
+    }
+  },
+  {
+    "strName": "SunFaintPale03",
+    "strColor": "SunFaintPaleHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -240,
+      "y": 250
+    }
+  },
+  {
+    "strName": "SunFaintPale04",
+    "strColor": "SunFaintPaleHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -235,
+      "y": 250
+    }
+  },
+  {
+    "strName": "SunFaintPale05",
+    "strColor": "SunFaintPaleHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -250,
+      "y": 245
+    }
+  },
+  {
+    "strName": "SunFaintPale06",
+    "strColor": "SunFaintPaleHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -250,
+      "y": 240
+    }
+  },
+  {
+    "strName": "SunFaintPale07",
+    "strColor": "SunFaintPaleHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": -250,
+      "y": 235
+    }
+  },
+  {
+    "strName": "SunFaintPale08",
+    "strColor": "SunFaintPaleHalf",
+    "fRadius": 1000,
+    "ptPos": {
+      "x": 250,
+      "y": -250
     }
   },
   {

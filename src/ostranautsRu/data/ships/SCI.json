@@ -1,13 +1,13 @@
 [
   {
     "strName": "SCI",
-    "strRegID": "J-F02",
+    "strRegID": "J-W3KC",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 0.1812247,
+    "fTimeEngaged": 0.1543361,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-H-F28K",
+      "strID": "CO-J-W3KC",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "H-F28K",
+      "strCondID": "J-W3KC",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,11 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "H-F28K",
-        "J-F02"
+        "J-F02",
+        "J-W3KC"
       ],
-      "strFriendlyName": "CO-H-F28K",
-      "strRegIDLast": "J-F02",
+      "strFriendlyName": "CO-J-W3KC",
+      "strRegIDLast": "J-W3KC",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -784,70 +785,6 @@
         ]
       },
       {
-        "strName": "ItmCigUnicornDreamBox01",
-        "fX": 2.5,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "7fc7ec51-237d-4653-863d-79a1cf16056c",
-        "strParentID": "30d7d394-e9f5-46c1-9ae2-03d6715d3d26"
-      },
-      {
-        "strName": "ItmScrapClothClean",
-        "fX": 2.5,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "ba447612-7f93-46e7-b732-a3cacba50f3b",
-        "strParentID": "30d7d394-e9f5-46c1-9ae2-03d6715d3d26"
-      },
-      {
-        "strName": "ItmScrapClothClean",
-        "fX": 2.5,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "a8d35c97-130f-462a-a89f-81bb9277bec1",
-        "strParentID": "ba447612-7f93-46e7-b732-a3cacba50f3b"
-      },
-      {
-        "strName": "ItmBackpack02",
-        "fX": 2.5,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "c1cf479b-0443-4ad2-b1c7-3f75a68196fb",
-        "strParentID": "30d7d394-e9f5-46c1-9ae2-03d6715d3d26"
-      },
-      {
-        "strName": "PocketPouchSmall01",
-        "fX": 2.5,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "ff16ff9e-66b9-4de1-871a-7cc66e7ed95b",
-        "strSlotParentID": "c1cf479b-0443-4ad2-b1c7-3f75a68196fb"
-      },
-      {
-        "strName": "PocketPouchSmall01",
-        "fX": 2.5,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "47bf706c-bcac-4974-aaa6-e0fec81f6698",
-        "strSlotParentID": "c1cf479b-0443-4ad2-b1c7-3f75a68196fb"
-      },
-      {
-        "strName": "PocketPouchSmall01",
-        "fX": 2.5,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "fa0fcf94-6ca5-47b5-9413-1469c31a34f5",
-        "strSlotParentID": "c1cf479b-0443-4ad2-b1c7-3f75a68196fb"
-      },
-      {
-        "strName": "PocketPouchSmall01",
-        "fX": 2.5,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "c8144139-ac3b-4591-aab7-6b62f82a8ea8",
-        "strSlotParentID": "c1cf479b-0443-4ad2-b1c7-3f75a68196fb"
-      },
-      {
         "strName": "ItmCrate01Lock",
         "fX": 2.5,
         "fY": -1.5,
@@ -882,132 +819,76 @@
         ]
       },
       {
-        "strName": "ItmAmmoHullsafe",
+        "strName": "ItmPartsScreen01",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "1769741d-f31c-4306-a612-020f3e0fc034",
+        "strID": "d33c5037-127e-48cc-9ba4-400ddac1cd45",
         "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
-        "strName": "ItmAmmoHullsafe",
+        "strName": "ItmComponentMotor01",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "62f0d1d8-8503-40f9-8998-aa178bd70572",
-        "strParentID": "1769741d-f31c-4306-a612-020f3e0fc034"
-      },
-      {
-        "strName": "ItmAmmoHullsafe",
-        "fX": -0.4999998,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "115cd146-5cf1-42a9-afd1-55945e73a4ec",
-        "strParentID": "1769741d-f31c-4306-a612-020f3e0fc034"
-      },
-      {
-        "strName": "ItmAmmoHullsafe",
-        "fX": -0.4999998,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "20de239a-79ea-4a35-b7e5-0eaa1899db1a",
-        "strParentID": "1769741d-f31c-4306-a612-020f3e0fc034"
-      },
-      {
-        "strName": "ItmSplint01",
-        "fX": -0.4999998,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "de6af6b2-5be6-424c-b6fd-218694d13c8f",
+        "strID": "b54b9c94-3220-43de-973c-4f0a972eb087",
         "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
-        "strName": "ItmToolDrill01",
+        "strName": "ItmComponentMotor01",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "0708f5d6-6b19-4749-b006-09c1d21beaa3",
+        "strID": "7f8665c5-7572-46c5-bf0d-49f0bad2dbeb",
         "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
-        "strName": "ItmCigViceroyBox01",
+        "strName": "ItmTrencherMysteryMeatInSurpriseSauce",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "93cbfa5b-8ded-4b66-81e5-df6f5b4d5937",
+        "strID": "5fe46f2b-c834-4445-904f-74a459b3ab9c",
         "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
-        "strName": "ItmCigViceroy01",
+        "strName": "ItmTrencherKungPaoChicken",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "14c2ec70-c929-4336-b1a8-9b44d8c9a184",
-        "strParentID": "93cbfa5b-8ded-4b66-81e5-df6f5b4d5937"
-      },
-      {
-        "strName": "ItmCigViceroy01",
-        "fX": -0.4999998,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "b540fefb-6bd2-45d2-92b1-1c3a62ad6bf9",
-        "strParentID": "14c2ec70-c929-4336-b1a8-9b44d8c9a184"
-      },
-      {
-        "strName": "ItmCigViceroy01",
-        "fX": -0.4999998,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "753e52f5-6f14-4f69-b717-9045eebb3b55",
-        "strParentID": "14c2ec70-c929-4336-b1a8-9b44d8c9a184"
-      },
-      {
-        "strName": "OutfitCargoPantsStrapped02",
-        "fX": -0.4999998,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "cef8c7ab-955f-4c16-ab4a-db1b33eb0aa9",
+        "strID": "f79a9fd4-1408-4484-9fe9-4f6ce372cb8e",
         "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
-        "strName": "PocketCargo01",
+        "strName": "ItmComponentMobo01",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "e8bf5f45-c194-4ad8-9030-5fb1984ec982",
-        "strSlotParentID": "cef8c7ab-955f-4c16-ab4a-db1b33eb0aa9"
+        "strID": "0eeb5c8e-a61c-4801-9cbe-3d82ff290f06",
+        "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
-        "strName": "PocketClipPoint01",
+        "strName": "ItmPartsScreen01",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "53049703-97b0-4dfb-afb8-4760e1b22818",
-        "strSlotParentID": "cef8c7ab-955f-4c16-ab4a-db1b33eb0aa9"
+        "strID": "b56738e8-fba7-42cf-a810-81e3daa4505f",
+        "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
-        "strName": "PocketCargo01",
+        "strName": "ItmComponentMotor01",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "414cab43-9d65-4538-9857-862c2f0a129e",
-        "strSlotParentID": "cef8c7ab-955f-4c16-ab4a-db1b33eb0aa9"
+        "strID": "bd946f76-4235-4acc-af10-4ba0fc3cc154",
+        "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
-        "strName": "PocketHip01",
+        "strName": "ItmComponentMobo01",
         "fX": -0.4999998,
         "fY": -1.5,
         "fRotation": 0.0,
-        "strID": "84d83e81-108f-4701-89e4-9cd15c64fe07",
-        "strSlotParentID": "cef8c7ab-955f-4c16-ab4a-db1b33eb0aa9"
-      },
-      {
-        "strName": "PocketHip01",
-        "fX": -0.4999998,
-        "fY": -1.5,
-        "fRotation": 0.0,
-        "strID": "e8c7df08-52ac-4844-bfac-0ac956461313",
-        "strSlotParentID": "cef8c7ab-955f-4c16-ab4a-db1b33eb0aa9"
+        "strID": "9f421a4a-389e-490f-8c25-93f488b606ef",
+        "strParentID": "856342b7-e13e-4cd0-86c4-e34b151c1150"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -1078,41 +959,20 @@
         ]
       },
       {
-        "strName": "ItmHullPatch01",
-        "fX": 2.5,
-        "fY": 0.4999998,
-        "fRotation": 0.0,
-        "strID": "0df7c762-fcd9-49dd-840d-3764fa906d13",
-        "strParentID": "4c060301-1f5d-4ecf-9cc8-fe2c90dae528",
-        "aGPMSettings": [
-          {
-            "strName": "Panel OneSheet",
-            "dictGUIPropMap": [
-              "strGUIPrefab",
-              "GUIOneSheet",
-              "strFriendlyName",
-              "Hull Patch",
-              "strGUIPrefabRight",
-              null,
-              "strGUIPrefabLeft",
-              null,
-              "strGUIPrefabUp",
-              null,
-              "strGUIPrefabDown",
-              null,
-              "strPNG",
-              "manuals/Holden Patch by Halvorson/000.png"
-            ]
-          }
-        ]
-      },
-      {
         "strName": "ItmDrinkBottle01",
         "fX": 2.5,
         "fY": 0.4999998,
         "fRotation": 0.0,
-        "strID": "62fd37c6-01bd-4fe3-adb0-309f73b13425",
+        "strID": "e3de491c-25c7-4dc5-bd68-00ef13d920eb",
         "strParentID": "4c060301-1f5d-4ecf-9cc8-fe2c90dae528"
+      },
+      {
+        "strName": "LiquidCoffee",
+        "fX": 2.5,
+        "fY": 0.4999998,
+        "fRotation": 0.0,
+        "strID": "a3f74dcc-154a-44ff-b5fe-bbf90c8ba064",
+        "strParentID": "e3de491c-25c7-4dc5-bd68-00ef13d920eb"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -1342,14 +1202,14 @@
         "fX": -3.0,
         "fY": 5.0,
         "fRotation": 0.0,
-        "strID": "b4a37bb3-a2af-4f15-9010-8809afc059ab"
+        "strID": "fbe87f3e-25bc-4a5a-8554-1c79524cfd63"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "fa54c343-c2ea-4907-8dbc-fb687e9cbf77"
+        "strID": "ca88c3cd-cfd4-4d1a-a6d8-5411ac5e8acf"
       }
     ],
     "aShallowPSpecs": [
@@ -1400,12 +1260,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -3.6229779895963e-08,
-      "vPosy": -5.28545646873982e-08,
+      "vPosx": -2.62764029265999e-08,
+      "vPosy": -3.83338745701535e-08,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -3.99832684380534e-07,
-      "vVelY": -5.83304191784003e-07,
+      "vVelX": -3.40508847927919e-07,
+      "vVelY": -4.96758384431782e-07,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -1420,13 +1280,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.2587
+        65627498854.2359
       ],
       "aPathRecentX": [
-        -3.6229779895963e-08
+        -2.62764029265999e-08
       ],
       "aPathRecentY": [
-        -5.28545646873982e-08
+        -3.83338745701535e-08
       ],
       "vAccLift": {
         "x": 0.0,
@@ -1444,12 +1304,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 120,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "b4a37bb3-a2af-4f15-9010-8809afc059ab",
+        "strID": "fbe87f3e-25bc-4a5a-8554-1c79524cfd63",
         "bVoid": true,
         "aTiles": [
           0,
@@ -1503,7 +1367,7 @@
         "roomValue": 368.0
       },
       {
-        "strID": "fa54c343-c2ea-4907-8dbc-fb687e9cbf77",
+        "strID": "ca88c3cd-cfd4-4d1a-a6d8-5411ac5e8acf",
         "bVoid": false,
         "aTiles": [
           21,
@@ -1555,6 +1419,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "Testudo",
     "model": "4C Intermodal",
     "year": "2040",
@@ -1563,7 +1428,7 @@
     "designation": "Container Intermodal",
     "publicName": "$TEMPLATE",
     "dimensions": "2.88m x 3.84m",
-    "fShallowMass": 1172.61,
+    "fShallowMass": 1187.76,
     "fShallowRCSRemass": 0.0,
     "fShallowRCSRemassMax": 0.0,
     "fShallowFusionRemain": 0.0,
@@ -1593,6 +1458,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 12,
-    "nCols": 9
+    "nCols": 9,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

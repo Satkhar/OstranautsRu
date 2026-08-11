@@ -1299,6 +1299,29 @@
     "mapMeshTextures": []
   },
   {
+    "strName": "HeldItmMineralOre79L",
+    "strSlotImage": "paperdoll/held/bodyMineralOre79",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultL",
+    "strIAUnslotParents": "UNSLOTWieldDefaultL",
+    "bWholeBody": true,
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "HeldItmMineralOre79R",
+    "strSlotImage": "paperdoll/held/bodyMineralOre79",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultR",
+    "strIAUnslotParents": "UNSLOTWieldDefaultR",
+    "bMirror": true,
+    "bWholeBody": true,
+    "mapMeshTextures": []
+  },
+  {
     "strName": "HeldItmMineralStone01L",
     "strSlotImage": "paperdoll/held/bodyMineralStone01",
     "strSlotImageUnder": null,

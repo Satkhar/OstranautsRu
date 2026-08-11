@@ -42,6 +42,12 @@
     "bHidden": false
   },
   {
+    "strName": "bounties",
+    "strFriendlyName": "BOUNTIES",
+    "strIcon": "pda_apps/IcoPDABounties",
+    "bHidden": false
+  },
+  {
     "strName": "ferry",
     "strFriendlyName": "P.A.S.S",
     "strIcon": "pda_apps/IcoPDAPASS",

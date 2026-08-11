@@ -20,7 +20,15 @@ COMMENT_LINE_RE = re.compile(r"^\s*//.*$", re.MULTILINE)
 BRACKET_TOKEN_RE = re.compile(r"\[[^\[\]\r\n]+\]")
 MARKUP_RE = re.compile(r"<[^<>]+>")
 KEY_MARKER_RE = re.compile(r"␞[^␞]+␞")
-SKIPPED_FILES = {"tokens/verbs.json"}
+SKIPPED_FILES: set[str] = set()
+MOVED_FILES = {
+    "jobs/jobs.json": "jobs/jobs/jobs.json",
+}
+REMOVED_FILES = {
+    "ships/Station_BCER.json",
+    "ships/Station_VNCA.json",
+    "ships/Station_VORB.json",
+}
 SPECIAL_STRINGS = "strings/strings.json"
 SPECIAL_CONDITIONS = "conditions_simple/conditions_simple.json"
 
@@ -39,12 +47,26 @@ def contains_translation(value: Any) -> bool:
     return False
 
 
+def stable_list_identifier(value: Any) -> tuple[str, str] | None:
+    if not isinstance(value, dict):
+        return None
+    for key in ("strID", "strName"):
+        identifier = value.get(key)
+        if isinstance(identifier, str) and identifier:
+            return key, identifier
+    return None
+
+
 def load_json(path: Path) -> Any:
     text = path.read_text(encoding="utf-8-sig")
     try:
         return json.loads(text)
     except json.JSONDecodeError:
-        return json.loads(COMMENT_LINE_RE.sub("", text))
+        # Some official game tables contain literal control characters inside
+        # strings. Unity accepts them, while Python's strict JSON parser does
+        # not. Keep strict parsing as the default and relax it only for game
+        # files that need the compatibility fallback.
+        return json.loads(COMMENT_LINE_RE.sub("", text), strict=False)
 
 
 def write_json_atomic(path: Path, data: Any) -> None:
@@ -191,8 +213,53 @@ def overlay_translations(
         return result
 
     if isinstance(source, list) and isinstance(target, list):
-        if len(source) != len(target):
-            if contains_translation(source):
+        source_identifiers = [stable_list_identifier(item) for item in source]
+        target_identifiers = [stable_list_identifier(item) for item in target]
+        stable_order_changed = (
+            len(source) == len(target)
+            and all(identifier is not None for identifier in source_identifiers)
+            and all(identifier is not None for identifier in target_identifiers)
+            and source_identifiers != target_identifiers
+        )
+        if len(source) != len(target) or stable_order_changed:
+            translated_items = [
+                (index, item)
+                for index, item in enumerate(source)
+                if contains_translation(item)
+            ]
+            target_indices: dict[tuple[str, str], list[int]] = defaultdict(list)
+            for index, item in enumerate(target):
+                identifier = stable_list_identifier(item)
+                if identifier is not None:
+                    target_indices[identifier].append(index)
+
+            result = copy.deepcopy(target)
+            matched = 0
+            unmatched: list[int] = []
+            for source_index, source_item in translated_items:
+                identifier = stable_list_identifier(source_item)
+                candidates = target_indices.get(identifier, [])
+                if identifier is None or len(candidates) != 1:
+                    unmatched.append(source_index)
+                    continue
+                target_index = candidates[0]
+                result[target_index] = overlay_translations(
+                    source_item,
+                    target[target_index],
+                    report,
+                    f"{context}[{source_index}->{target_index}]",
+                    field_name,
+                )
+                matched += 1
+
+            if matched:
+                report["stats"]["translated_list_items_matched_by_id"] += matched
+                for source_index in unmatched:
+                    report["removed_translations"].append(
+                        f"{context}[{source_index}]"
+                    )
+                return result
+            if translated_items:
                 report["stats"]["translated_lists_skipped_shape_change"] += 1
                 report["removed_translations"].append(context)
             return target
@@ -212,14 +279,26 @@ def merge_strings(source: Any, target: Any, report: dict[str, Any]) -> Any:
         translations[source_values[index]].append(source_values[index + 1])
     result = copy.deepcopy(target)
     values = result[0]["aValues"]
+    target_values_by_key: dict[str, list[str]] = defaultdict(list)
+    for index in range(0, len(values), 2):
+        target_values_by_key[values[index]].append(values[index + 1])
+    duplicate_fallbacks: dict[str, str] = {}
+    for key, source_translations in translations.items():
+        russian = {value for value in source_translations if contains_russian(value)}
+        target_texts = target_values_by_key.get(key, [])
+        if len(russian) == 1 and len(target_texts) > 1 and len(set(target_texts)) == 1:
+            duplicate_fallbacks[key] = next(iter(russian))
+
     occurrences: Counter[str] = Counter()
     for index in range(0, len(values), 2):
         key = values[index]
         occurrence = occurrences[key]
         occurrences[key] += 1
-        if key not in translations or occurrence >= len(translations[key]):
-            continue
-        translation = translations[key][occurrence]
+        translation = None
+        if key in translations and occurrence < len(translations[key]):
+            translation = translations[key][occurrence]
+        if not contains_russian(translation):
+            translation = duplicate_fallbacks.get(key)
         if not contains_russian(translation):
             continue
         record_formatting_issues(values[index + 1], translation, f"{SPECIAL_STRINGS}:{key}", report)
@@ -290,6 +369,7 @@ def merge_regular(source: Any, target: Any, relative: str, report: dict[str, Any
 
     result = copy.deepcopy(target)
     occurrences: Counter[str] = Counter()
+    matched_target_indices: set[int] = set()
     for index, target_record in enumerate(result):
         name = target_record["strName"]
         occurrence = occurrences[name]
@@ -301,8 +381,28 @@ def merge_regular(source: Any, target: Any, relative: str, report: dict[str, Any
                 report,
                 f"{relative}:{name}#{occurrence + 1}",
             )
+            matched_target_indices.add(index)
+
+    positional_fallbacks: Counter[str] = Counter()
+    if len(source) == len(target):
+        for index, (source_record, target_record) in enumerate(zip(source, target)):
+            if index in matched_target_indices:
+                continue
+            source_name = source_record.get("strName")
+            target_name = target_record.get("strName")
+            if not contains_russian(source_name) or source_name == target_name:
+                continue
+            result[index] = overlay_translations(
+                source_record,
+                target_record,
+                report,
+                f"{relative}:{source_name}=>{target_name}#position-{index + 1}",
+            )
+            positional_fallbacks[source_name] += 1
+            report["stats"]["records_matched_by_position"] += 1
+
     for name, records in source_records.items():
-        target_count = len(target_records.get(name, []))
+        target_count = len(target_records.get(name, [])) + positional_fallbacks[name]
         for occurrence, record in enumerate(records[target_count:], start=target_count + 1):
             if contains_translation(record):
                 report["removed_translations"].append(
@@ -349,6 +449,8 @@ def update_data(
         "stats": Counter(),
         "preserved_fields": Counter(),
         "changed_files": [],
+        "moved_files": [],
+        "removed_files": [],
         "repo_only_files": [],
         "duplicate_special_keys": {},
         "game_only_json_count": len(set(game_files) - set(source_data)),
@@ -371,36 +473,53 @@ def update_data(
 
     destination_root = source_root if in_place else output_root
     pending_changes: dict[str, Any] = {}
+    pending_deletions: set[str] = set()
     for relative, old_data in sorted(source_data.items()):
         if relative.startswith("schemas/") or relative in SKIPPED_FILES:
             report["stats"]["files_kept_intentionally"] += 1
             continue
-        game_path = game_files.get(relative)
+        if relative in REMOVED_FILES:
+            pending_deletions.add(relative)
+            report["removed_files"].append(relative)
+            report["stats"]["files_removed"] += 1
+            continue
+        target_relative = MOVED_FILES.get(relative, relative)
+        game_path = game_files.get(target_relative)
         if game_path is None:
             report["repo_only_files"].append(relative)
             continue
         game_data = load_json(game_path)
-        validate_special(relative, game_data)
-        if relative == SPECIAL_STRINGS:
+        validate_special(target_relative, game_data)
+        if target_relative == SPECIAL_STRINGS:
             merged = merge_strings(old_data, game_data, report)
-        elif relative == SPECIAL_CONDITIONS:
+        elif target_relative == SPECIAL_CONDITIONS:
             merged = merge_conditions(old_data, game_data, report)
         else:
-            merged = merge_regular(old_data, game_data, relative, report)
+            merged = merge_regular(old_data, game_data, target_relative, report)
         json.loads(json.dumps(merged, ensure_ascii=False))
         report["stats"]["files_compared"] += 1
-        if merged == old_data:
+        if target_relative != relative:
+            pending_deletions.add(relative)
+            report["moved_files"].append(
+                {"from": relative, "to": target_relative}
+            )
+            report["stats"]["files_moved"] += 1
+        if merged == old_data and target_relative == relative:
             report["stats"]["files_unchanged"] += 1
             continue
-        report["changed_files"].append(relative)
+        report["changed_files"].append(target_relative)
         report["stats"]["files_changed"] += 1
-        pending_changes[relative] = merged
+        pending_changes[target_relative] = merged
 
     if destination_root is not None:
         if output_root is not None:
             shutil.copytree(source_root, output_root)
         for relative, merged in pending_changes.items():
             write_json_atomic(destination_root / Path(relative), merged)
+        for relative in pending_deletions:
+            path = destination_root / Path(relative)
+            if path.is_file():
+                path.unlink()
         validate_tree(destination_root)
     report["stats"]["removed_translation_targets"] = len(
         report["removed_translations"]

@@ -1,13 +1,13 @@
 [
   {
     "strName": "Nav Buoy",
-    "strRegID": "E-1KRUH",
+    "strRegID": "B-NMJF",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 74.99152,
+    "fTimeEngaged": 0.2279446,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-O-A4J",
+      "strID": "CO-B-NMJF",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "O-A4J",
+      "strCondID": "B-NMJF",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -26,10 +26,11 @@
       "aMyShips": [
         "O-A4J",
         "O-1SA",
-        "E-1KRUH"
+        "E-1KRUH",
+        "B-NMJF"
       ],
-      "strFriendlyName": "CO-O-A4J",
-      "strRegIDLast": "E-1KRUH",
+      "strFriendlyName": "CO-B-NMJF",
+      "strRegIDLast": "B-NMJF",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -1928,23 +1929,23 @@
       {
         "strName": "Compartment",
         "fX": -3.0,
-        "fY": 12.0,
+        "fY": 13.0,
         "fRotation": 0.0,
-        "strID": "64ce45af-7b01-42e2-8ad8-4963bcc296fb"
+        "strID": "c40d8525-2d6f-4a97-a0cb-c28a57b74cf4"
       },
       {
         "strName": "Compartment",
         "fX": 1.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "3b24beba-025e-4745-b3a8-699254a6dfe1"
+        "strID": "8512adf3-67ca-4f56-b19c-a1d086cb7b7b"
       },
       {
         "strName": "Compartment",
         "fX": 1.0,
         "fY": -4.0,
         "fRotation": 0.0,
-        "strID": "4b791682-d1d1-431c-98d6-52caae4518ed"
+        "strID": "50c82d45-ec7b-427d-b241-5b9ffd2bd272"
       }
     ],
     "aShallowPSpecs": [
@@ -2035,12 +2036,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -0.14756893999149,
-      "vPosy": -0.215297850050977,
+      "vPosx": -5.73177931770125e-08,
+      "vPosy": -8.36192581938405e-08,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -0.00212790101311178,
-      "vVelY": -0.00310453218945875,
+      "vVelX": -5.02909863010827e-07,
+      "vVelY": -7.33680544075742e-07,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -2055,70 +2056,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498927.3546,
-        65627498925.3534,
-        65627498923.3383,
-        65627498921.3277,
-        65627498919.3016,
-        65627498917.2881,
-        65627498915.2747,
-        65627498913.2475,
-        65627498911.2189,
-        65627498908.9844,
-        65627498906.9638,
-        65627498904.9631,
-        65627498902.9538,
-        65627498900.9428,
-        65627498898.9379,
-        65627498896.9271,
-        65627498894.9053,
-        65627498892.8881,
-        65627498890.8831,
-        65627498888.7089
+        65627498854.3181
       ],
       "aPathRecentX": [
-        -0.143830131325309,
-        -0.139571774520304,
-        -0.135283709793691,
-        -0.131005296283351,
-        -0.126693924947357,
-        -0.122409463848229,
-        -0.118125047709411,
-        -0.113811340171145,
-        -0.109494735884782,
-        -0.104740143139674,
-        -0.100440431005015,
-        -0.096183185182978,
-        -0.091907539721822,
-        -0.0876283852380402,
-        -0.0833621452095315,
-        -0.0790832793972613,
-        -0.0747811003866906,
-        -0.0704887669522017,
-        -0.0662223100398925,
-        -0.0615959217698547
+        -5.73177931770125e-08
       ],
       "aPathRecentY": [
-        -0.209843060667983,
-        -0.203630268957336,
-        -0.197374134441573,
-        -0.191132080708425,
-        -0.184841942675299,
-        -0.178591065724366,
-        -0.172340254368932,
-        -0.166046707899459,
-        -0.15974893517714,
-        -0.152812152810856,
-        -0.146539025139406,
-        -0.140327854313549,
-        -0.134089839066091,
-        -0.127846704278942,
-        -0.121622411224495,
-        -0.115379697598854,
-        -0.109102970842848,
-        -0.10284060843353,
-        -0.0966159989533022,
-        -0.0898662623740319
+        -8.36192581938405e-08
       ],
       "vAccLift": {
         "x": 0.0,
@@ -2136,45 +2080,59 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 120,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "64ce45af-7b01-42e2-8ad8-4963bcc296fb",
+        "strID": "c40d8525-2d6f-4a97-a0cb-c28a57b74cf4",
         "bVoid": true,
         "aTiles": [
+          0,
+          1,
           11,
+          2,
           12,
           22,
+          3,
           13,
           23,
           33,
+          4,
           14,
           24,
           34,
           44,
+          5,
           15,
           25,
           35,
           45,
           55,
+          6,
           16,
           36,
           46,
           56,
           66,
+          7,
           17,
           37,
           47,
           57,
           67,
           77,
+          8,
           18,
           58,
           68,
           78,
           88,
+          9,
           19,
           29,
           59,
@@ -2182,6 +2140,7 @@
           79,
           89,
           99,
+          10,
           20,
           30,
           40,
@@ -2287,7 +2246,7 @@
         "roomValue": 4246.0
       },
       {
-        "strID": "3b24beba-025e-4745-b3a8-699254a6dfe1",
+        "strID": "8512adf3-67ca-4f56-b19c-a1d086cb7b7b",
         "bVoid": false,
         "aTiles": [
           125,
@@ -2314,10 +2273,10 @@
           181
         ],
         "roomSpec": "Engineering",
-        "roomValue": 18496.0367943894
+        "roomValue": 16345.6997216344
       },
       {
-        "strID": "4b791682-d1d1-431c-98d6-52caae4518ed",
+        "strID": "50c82d45-ec7b-427d-b241-5b9ffd2bd272",
         "bVoid": false,
         "aTiles": [
           191,
@@ -2340,6 +2299,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "ASC",
     "model": "Perimeter Buoy 01",
     "year": "2036",
@@ -2379,6 +2339,7 @@
     "nInitConstructionProgress": 0,
     "nRows": 20,
     "nCols": 11,
-    "nGridRotation": 0
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

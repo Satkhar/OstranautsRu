@@ -46,5 +46,23 @@
     "bRemoveOnTrigger": false,
     "strRunEncounter": null,
     "bRunEncounterInterrupt": false
+  },
+  {
+    "strName": "TriggerCeresP4XinhuaIntro",
+    "bRemoveOnTrigger": false,
+    "strRunEncounter": "ValkyrieBorderIntro",
+    "bRunEncounterInterrupt": true
+  },
+  {
+    "strName": "TriggerCeresP4XinhuaIntroTorture",
+    "bRemoveOnTrigger": false,
+    "strRunEncounter": "ValkyrieBorderIntroTorture",
+    "bRunEncounterInterrupt": true
+  },
+  {
+    "strName": "TriggerCeresP4TitanIntro",
+    "bRemoveOnTrigger": false,
+    "strRunEncounter": "ValkyrieTitanIntro1",
+    "bRunEncounterInterrupt": true
   }
 ]

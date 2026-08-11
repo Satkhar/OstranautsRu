@@ -5862,6 +5862,30 @@
     "strType": "item"
   },
   {
+    "strName": "ItmVent03Components",
+    "aCOs": [
+      "ItmPartsMechSmall01=0.5x1",
+      "ItmPartsElecSmall01=0.5x1-2",
+      "ItmComponentMotor01=0.5x1",
+      "ItmScrapSteel=0.5x1",
+      "ItmScrapTrash=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmVent03Dismantle",
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x1",
+      "ItmPartsElecSmall01=0.5x2",
+      "ItmComponentMotor01=0.5x1",
+      "ItmScrapSteel=1.0x1",
+      "ItmScrapTrash=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
     "strName": "ItmWall1x1Dmg",
     "aCOs": [
       "ItmWall1x1Dmg=1.0x1"

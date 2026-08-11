@@ -1,13 +1,13 @@
 [
   {
     "strName": "SalvageCustom2",
-    "strRegID": "B-57N",
+    "strRegID": "E-QA6",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 55.25266,
+    "fTimeEngaged": 0.260023,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-E-NSR",
+      "strID": "CO-E-QA6",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "E-NSR",
+      "strCondID": "E-QA6",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -28,10 +28,11 @@
         "O-PSN",
         "O-HQBA",
         "J-JU26",
-        "B-57N"
+        "B-57N",
+        "E-QA6"
       ],
-      "strFriendlyName": "CO-E-NSR",
-      "strRegIDLast": "B-57N",
+      "strFriendlyName": "CO-E-QA6",
+      "strRegIDLast": "E-QA6",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -682,24 +683,24 @@
         "fX": 1.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "227465fa-c5d8-41ae-bf4c-ed43181f0f0a",
+        "strID": "1cfd80c2-543f-4fa6-aef6-6e7c47f03a29",
         "strSlotParentID": "2e727249-ce3b-41ff-919a-de4301c6fae9"
       },
       {
-        "strName": "DataIMGCryptid02",
+        "strName": "DataIMGXinhua02",
         "fX": 1.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "351e0d28-e8b6-4135-99b9-d11ae27e083f",
-        "strParentID": "227465fa-c5d8-41ae-bf4c-ed43181f0f0a"
+        "strID": "4695cb2c-9df5-4f60-bfaf-dd81ddeca905",
+        "strParentID": "1cfd80c2-543f-4fa6-aef6-6e7c47f03a29"
       },
       {
-        "strName": "DataVIDVlog05",
+        "strName": "DataSNDSilversmythAlbum",
         "fX": 1.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "0cfd4976-4456-4e44-a44e-868495b11d13",
-        "strParentID": "227465fa-c5d8-41ae-bf4c-ed43181f0f0a"
+        "strID": "da19249c-da50-44f3-8b0a-074e24264ea7",
+        "strParentID": "1cfd80c2-543f-4fa6-aef6-6e7c47f03a29"
       },
       {
         "strName": "ItmStationNav",
@@ -1479,7 +1480,7 @@
             "strName": "Data",
             "dictGUIPropMap": [
               "strRegID",
-              "B-57N"
+              "E-QA6"
             ]
           },
           {
@@ -1685,14 +1686,14 @@
         "fX": -4.0,
         "fY": 9.0,
         "fRotation": 0.0,
-        "strID": "8df74540-9ce0-44f2-ba9b-d5a4bc3bfc23"
+        "strID": "1426849c-739b-4454-92ac-b3e53592a504"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "eb2c18e4-f5ed-4992-8754-97483ff10bdc"
+        "strID": "55ea7a92-dd2f-4038-95b4-722cb1c72292"
       }
     ],
     "aShallowPSpecs": [
@@ -1823,12 +1824,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -0.21776234651173,
-      "vPosy": -0.317712756241642,
+      "vPosx": -7.45854949065784e-08,
+      "vPosy": -1.08810605056753e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -0.00439168620608385,
-      "vVelY": -0.00640741974368122,
+      "vVelX": -5.73683831980458e-07,
+      "vVelY": -8.36930625013049e-07,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -1843,70 +1844,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498908.7648,
-        65627498906.7566,
-        65627498904.7365,
-        65627498902.7168,
-        65627498900.7111,
-        65627498898.7083,
-        65627498896.7063,
-        65627498894.687,
-        65627498892.6754,
-        65627498890.6736,
-        65627498888.6585,
-        65627498886.6301,
-        65627498884.6012,
-        65627498882.578,
-        65627498880.5696,
-        65627498878.5424,
-        65627498876.5346,
-        65627498874.5166,
-        65627498872.4962,
-        65627498870.4673
+        65627498854.386
       ],
       "aPathRecentX": [
-        -0.215079366593309,
-        -0.206259967011696,
-        -0.197388324342323,
-        -0.188518379937416,
-        -0.179710146606017,
-        -0.170914541973923,
-        -0.162122418715818,
-        -0.153254368871483,
-        -0.144420053756093,
-        -0.135628671738892,
-        -0.126779291805375,
-        -0.117871041345639,
-        -0.108960703480536,
-        -0.100075549801011,
-        -0.0912550043660027,
-        -0.0823523910350963,
-        -0.0735346997704754,
-        -0.0646725048605488,
-        -0.0557994735231372,
-        -0.0468894887520633
+        -7.45854949065784e-08
       ],
       "aPathRecentY": [
-        -0.313798319350095,
-        -0.300930916636222,
-        -0.287987291857229,
-        -0.275046144826592,
-        -0.262195033543557,
-        -0.249362347387787,
-        -0.23653474051669,
-        -0.223596357628172,
-        -0.210707193321797,
-        -0.197880667912668,
-        -0.18496952420964,
-        -0.171972489084886,
-        -0.158972408459672,
-        -0.146009071272019,
-        -0.133139996771201,
-        -0.120151186152676,
-        -0.107286275853678,
-        -0.0943564352472265,
-        -0.0814107844175126,
-        -0.0684112189524322
+        -1.08810605056753e-07
       ],
       "vAccLift": {
         "x": 0.0,
@@ -1924,12 +1868,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 140,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "8df74540-9ce0-44f2-ba9b-d5a4bc3bfc23",
+        "strID": "1426849c-739b-4454-92ac-b3e53592a504",
         "bVoid": true,
         "aTiles": [
           0,
@@ -2068,10 +2016,10 @@
           159
         ],
         "roomSpec": "Blank",
-        "roomValue": 95847.9985351563
+        "roomValue": 88663.5
       },
       {
-        "strID": "eb2c18e4-f5ed-4992-8754-97483ff10bdc",
+        "strID": "55ea7a92-dd2f-4038-95b4-722cb1c72292",
         "bVoid": false,
         "aTiles": [
           59,
@@ -2109,6 +2057,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "Custom",
     "model": "Box Sled",
     "year": "2079",
@@ -2134,7 +2083,7 @@
       "72fc7126-7d7c-47af-8bd7-22a7d4aa76cc"
     ],
     "bFusionTorch": false,
-    "strXPDR": "B-57N",
+    "strXPDR": "E-QA6",
     "bXPDRAntenna": true,
     "bShipHidden": false,
     "bIsUnderConstruction": false,

@@ -10767,6 +10767,33 @@
     "objLootModeSwitch": null
   },
   {
+    "strName": "GUIBounties",
+    "strTitle": "Bounty Board",
+    "strDesc": "[us] [accesses] [them].",
+    "strTooltip": "Accesses the bounty board at a kiosk.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 0,
+    "strAnim": "Use",
+    "strBubble": "BblTouch",
+    "aInverse": [
+      "GUIAccessPanelRightAllow"
+    ],
+    "fDuration": 0.00027,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 1,
+    "bOpener": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsHuman",
+    "CTTestThem": "TIsJobsKiosk",
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
     "strName": "GUIPDAFerry",
     "strTitle": "Использовать",
     "strDesc": "[us] [accesses] [them].",
@@ -11520,7 +11547,8 @@
     "aLootItms": [
       "addus,ItmDocumentPermitOKLG01"
     ],
-    "strLedgerDef": "OKLGSalvagePermit"
+    "strLedgerDef": "OKLGSalvagePermit",
+    "strAchievementUnlock": "ACH_PERMIT"
   },
   {
     "strName": "GUITradeBuyOKLGLicenseB",
@@ -11568,7 +11596,8 @@
     "aLootItms": [
       "addus,ItmDocumentPermitOKLG01b"
     ],
-    "strLedgerDef": "OKLGSalvagePermitb"
+    "strLedgerDef": "OKLGSalvagePermitb",
+    "strAchievementUnlock": "ACH_PERMIT"
   },
   {
     "strName": "GUITradeBuyOKLGLicenseC",
@@ -11616,7 +11645,8 @@
     "aLootItms": [
       "addus,ItmDocumentPermitOKLG01c"
     ],
-    "strLedgerDef": "OKLGSalvagePermitc"
+    "strLedgerDef": "OKLGSalvagePermitc",
+    "strAchievementUnlock": "ACH_PERMIT"
   },
   {
     "strName": "GUITradeBuyOKLGLicenseD",
@@ -11664,7 +11694,8 @@
     "aLootItms": [
       "addus,ItmDocumentPermitOKLG01d"
     ],
-    "strLedgerDef": "OKLGSalvagePermitd"
+    "strLedgerDef": "OKLGSalvagePermitd",
+    "strAchievementUnlock": "ACH_PERMIT"
   },
   {
     "strName": "GUITradeBuyOKLGLicenseE",
@@ -11712,7 +11743,8 @@
     "aLootItms": [
       "addus,ItmDocumentPermitOKLG01e"
     ],
-    "strLedgerDef": "OKLGSalvagePermite"
+    "strLedgerDef": "OKLGSalvagePermite",
+    "strAchievementUnlock": "ACH_PERMIT"
   },
   {
     "strName": "GUITradeBuyOKLGLicenseDeny",
@@ -12634,7 +12666,7 @@
     "strThemType": "Other",
     "bHumanOnly": false,
     "CTTestUs": null,
-    "CTTestThem": null,
+    "CTTestThem": "TIsNotJOBMVPCourierTestTarget",
     "LootCTsUs": "CTJOBMVPCourierTestFinishedClient"
   },
   {
@@ -12948,6 +12980,63 @@
     "strThemType": "Self",
     "bHumanOnly": false,
     "LootCTsUs": "CTJOBHeavy1AbandonedPlayer"
+  },
+  {
+    "strName": "ClaimBounty",
+    "strTitle": "Claim Bounty",
+    "strDesc": "[us] [attempts] to claim the bounty on [them].",
+    "strTooltip": "Attempts to claim a bounty",
+    "strActionGroup": "Use",
+    "nLogging": 0,
+    "strTargetPoint": "talk",
+    "fTargetPointRange": 2.0,
+    "strAnim": "Idle",
+    "aInverse": [
+      "ClaimBountyAllow,[us],[them]",
+      "ClaimBountyDeny,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestThem": "TIsBountyTargetDead"
+  },
+  {
+    "strName": "ClaimBountyAllow",
+    "strTitle": "Claiming Bounty",
+    "strDesc": "[us] [claims] bounty on [them].",
+    "strTooltip": "Claims bounty.",
+    "strActionGroup": "Use",
+    "nLogging": 1,
+    "strTargetPoint": "talk",
+    "fTargetPointRange": 3.0,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.00083,
+    "strThemType": "Other",
+    "bHumanOnly": true,
+    "bNoWalk": true,
+    "CTTestThem": "TIsBountyTargetDead",
+    "LootCTsThem": "CTBountyClaim"
+  },
+  {
+    "strName": "ClaimBountyDeny",
+    "strTitle": "Bounty Fail",
+    "strDesc": "[us] cannot claim the bounty on [them].",
+    "strTooltip": "Fails to claim the bounty.",
+    "strActionGroup": "Use",
+    "nLogging": 1,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": true,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "LootCTsThem": null
   },
   {
     "strName": "JOBMVPTestDo",
@@ -15074,7 +15163,7 @@
     "strName": "SeekDrugAntiHypoVPrescDirect",
     "strTitle": "Inject Meds",
     "strDesc": "[us] decides to inject [them].",
-    "strTooltip": "Injects medication to improve hypovolemia symptoms in the body.",
+    "strTooltip": "Injects medication to eventually improve hypovolemia symptoms in the body.",
     "strActionGroup": "Use",
     "strTargetPoint": "use",
     "fTargetPointRange": 0,
@@ -15090,6 +15179,7 @@
     "strRaiseUI": null,
     "nLogging": 1,
     "bOpener": true,
+    "bHumanOnly": true,
     "bIgnoreFeelings": true,
     "LootCTsUs": null,
     "LootCTsThem": null,
@@ -17311,10 +17401,11 @@
     "strRaiseUI": null,
     "nLogging": 1,
     "bOpener": true,
+    "bPassThrough": true,
     "LootCTsUs": "CTSeekDrugStartDirectUs",
     "LootCTsThem": null,
     "CTTestUs": null,
-    "CTTestThem": null,
+    "CTTestThem": "TIsCigaretteUnlit",
     "aLootItms": [],
     "objLootModeSwitch": null
   },
@@ -17322,24 +17413,24 @@
     "strName": "ACTDrawCigAllow",
     "strTitle": "Вытянуть Сигарету: Выполнено",
     "strActionGroup": "Use",
-    "strDesc": "",
+    "strDesc": "[them] [draws] [us].",
     "strTargetPoint": null,
     "fTargetPointRange": 0,
     "strAnim": null,
     "strBubble": null,
     "aInverse": [],
-    "fDuration": 2.7e-05,
+    "fDuration": 0.0,
     "bIgnoreFeelings": true,
     "strThemType": "Other",
     "strRaiseUI": null,
     "nLogging": 1,
     "LootCTsUs": null,
     "LootCTsThem": null,
-    "CTTestUs": null,
+    "CTTestUs": "TIsCigaretteUnlit",
     "CTTestThem": null,
     "bEquip": true,
     "aLootItms": [
-      "Give,CTCigaretteUnlit,false,false"
+      "Give,CT[us],false,false"
     ],
     "objLootModeSwitch": null
   },

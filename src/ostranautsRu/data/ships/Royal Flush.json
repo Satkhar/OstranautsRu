@@ -1,13 +1,13 @@
 [
   {
     "strName": "Royal Flush",
-    "strRegID": "H-W2J",
+    "strRegID": "E-TMZ",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 168.7722,
+    "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-H-W2J",
+      "strID": "CO-E-TMZ",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "H-W2J",
+      "strCondID": "E-TMZ",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -27,10 +27,11 @@
         "M-8NGQ",
         "O-71B",
         "E-8DX",
-        "H-W2J"
+        "H-W2J",
+        "E-TMZ"
       ],
-      "strFriendlyName": "CO-H-W2J",
-      "strRegIDLast": "H-W2J",
+      "strFriendlyName": "CO-E-TMZ",
+      "strRegIDLast": "E-TMZ",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -158,24 +159,32 @@
         "fX": -15.0,
         "fY": -2.0,
         "fRotation": 0.0,
-        "strID": "3daf26e8-e24c-4922-8472-7c603d248300",
+        "strID": "db9a9f6c-f5ca-4f98-8157-7fe2a3bdc3b7",
         "strSlotParentID": "c52b7171-e5a8-4a7d-bdb9-1e016dcc4827"
       },
       {
-        "strName": "DataSNDRoar",
+        "strName": "DataTXTFusionManual01",
         "fX": -15.0,
         "fY": -2.0,
         "fRotation": 0.0,
-        "strID": "3128400b-5a51-456d-8e07-c876e724a3f3",
-        "strParentID": "3daf26e8-e24c-4922-8472-7c603d248300"
+        "strID": "1de6ec86-151d-4adf-acf1-13dd2f8f2505",
+        "strParentID": "db9a9f6c-f5ca-4f98-8157-7fe2a3bdc3b7"
       },
       {
-        "strName": "DataVIDMundane01",
+        "strName": "DataSNDVoiceMemo",
         "fX": -15.0,
         "fY": -2.0,
         "fRotation": 0.0,
-        "strID": "f256e3ec-9911-4474-9c06-ad9062a9cecc",
-        "strParentID": "3daf26e8-e24c-4922-8472-7c603d248300"
+        "strID": "c47942dc-f706-4371-823e-c869400e3f8a",
+        "strParentID": "db9a9f6c-f5ca-4f98-8157-7fe2a3bdc3b7"
+      },
+      {
+        "strName": "DataBINRoster_PMC",
+        "fX": -15.0,
+        "fY": -2.0,
+        "fRotation": 0.0,
+        "strID": "c5b70b15-923f-42f1-ae69-500c43ae286f",
+        "strParentID": "db9a9f6c-f5ca-4f98-8157-7fe2a3bdc3b7"
       },
       {
         "strName": "ItmStationNav",
@@ -3683,7 +3692,7 @@
             "strName": "Data",
             "dictGUIPropMap": [
               "strRegID",
-              "H-W2J"
+              "E-TMZ"
             ]
           },
           {
@@ -4732,28 +4741,28 @@
         "fX": -19.0,
         "fY": 7.0,
         "fRotation": 0.0,
-        "strID": "913bb134-431c-4254-ba96-d292eef58d93"
+        "strID": "0f5571da-7326-4423-b741-cd5db275ab38"
       },
       {
         "strName": "Compartment",
         "fX": -16.0,
         "fY": -1.0,
         "fRotation": 0.0,
-        "strID": "80e9e9b7-1612-43fd-853e-55202a223784"
+        "strID": "7e9fe90c-2072-4eac-a087-dc469412ac96"
       },
       {
         "strName": "Compartment",
         "fX": -10.0,
         "fY": -2.0,
         "fRotation": 0.0,
-        "strID": "3832b242-f1e0-4f88-99c1-5dfa0fc4d80e"
+        "strID": "ca868d4f-296f-40ca-baea-391fe9a672d3"
       },
       {
         "strName": "Compartment",
         "fX": -5.0,
         "fY": -4.0,
         "fRotation": 0.0,
-        "strID": "215414cc-1b14-43fa-9b96-ebd9e3e07ece"
+        "strID": "6d6f6b93-7ab2-4a46-b6df-46545f9e911e"
       }
     ],
     "aShallowPSpecs": [
@@ -4924,12 +4933,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": 192.112141149518,
-      "vPosy": 279.861091306767,
+      "vPosx": -1.2257116823047e-07,
+      "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": 1.17776068646443,
-      "vVelY": 1.71571348475775,
+      "vVelX": -7.3542698746539e-07,
+      "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -4944,70 +4953,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627499021.58,
-        65627499019.5587,
-        65627499017.5459,
-        65627499015.5281,
-        65627499013.4989,
-        65627499011.49,
-        65627499009.48,
-        65627499007.4715,
-        65627499005.47,
-        65627499003.4477,
-        65627499001.4419,
-        65627498999.4372,
-        65627498997.417,
-        65627498995.3966,
-        65627498993.3815,
-        65627498991.3603,
-        65627498989.3525,
-        65627498987.3361,
-        65627498985.3341,
-        65627498983.3314
+        65627498854.4203
       ],
       "aPathRecentX": [
-        190.567216166045,
-        188.186614389326,
-        185.816029335386,
-        183.439503789003,
-        181.049620422884,
-        178.683521352335,
-        176.316309539277,
-        173.950795802971,
-        171.593505201194,
-        169.211708338453,
-        166.849294002671,
-        164.488267306048,
-        162.108872724852,
-        159.729404181366,
-        157.356037503688,
-        154.975558437679,
-        152.610834155299,
-        150.235929671873,
-        147.87806360773,
-        145.519366048631
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
-        277.610507926334,
-        274.142544852769,
-        270.689173730305,
-        267.227148741985,
-        263.745664629489,
-        260.298828503723,
-        256.850371380286,
-        253.404387945448,
-        249.970383635878,
-        246.500679609989,
-        243.059211254773,
-        239.619764355394,
-        236.153559874777,
-        232.687247648929,
-        229.229824371039,
-        225.762040057405,
-        222.317206666682,
-        218.857543176421,
-        215.422700556867,
-        211.98664664955
+        -1.78815523968264e-07
       ],
       "vAccLift": {
         "x": 0.0,
@@ -5027,11 +4979,14 @@
       "bIsNoFees": true,
       "bGrounded": false,
       "size": 280,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "913bb134-431c-4254-ba96-d292eef58d93",
+        "strID": "0f5571da-7326-4423-b741-cd5db275ab38",
         "bVoid": true,
         "aTiles": [
           0,
@@ -5404,7 +5359,7 @@
         "roomValue": 8030.0
       },
       {
-        "strID": "80e9e9b7-1612-43fd-853e-55202a223784",
+        "strID": "7e9fe90c-2072-4eac-a087-dc469412ac96",
         "bVoid": false,
         "aTiles": [
           147,
@@ -5435,10 +5390,10 @@
           276
         ],
         "roomSpec": "BridgeArea",
-        "roomValue": 85177.1216804092
+        "roomValue": 79186.8970954418
       },
       {
-        "strID": "3832b242-f1e0-4f88-99c1-5dfa0fc4d80e",
+        "strID": "ca868d4f-296f-40ca-baea-391fe9a672d3",
         "bVoid": false,
         "aTiles": [
           171,
@@ -5498,10 +5453,10 @@
           205
         ],
         "roomSpec": "Engineering",
-        "roomValue": 77308.6966917932
+        "roomValue": 67250.3988547325
       },
       {
-        "strID": "215414cc-1b14-43fa-9b96-ebd9e3e07ece",
+        "strID": "6d6f6b93-7ab2-4a46-b6df-46545f9e911e",
         "bVoid": false,
         "aTiles": [
           212,
@@ -5530,6 +5485,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "Van Hummel",
     "model": "Royal Flush",
     "year": "2071",
@@ -5555,7 +5511,7 @@
       "5212cc96-f029-4f89-b568-638a2f62384f"
     ],
     "bFusionTorch": false,
-    "strXPDR": "H-W2J",
+    "strXPDR": "E-TMZ",
     "bXPDRAntenna": true,
     "bShipHidden": false,
     "bIsUnderConstruction": false,

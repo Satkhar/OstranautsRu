@@ -1,13 +1,13 @@
 [
   {
     "strName": "LA_BILGE_1",
-    "strRegID": "O-KYX7",
+    "strRegID": "O-G8S0",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-J-2YR",
+      "strID": "CO-O-G8S0",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "J-2YR",
+      "strCondID": "O-G8S0",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -27,10 +27,11 @@
         "V-3QNQ",
         "B-N28",
         "M-QYA1",
-        "O-KYX7"
+        "O-KYX7",
+        "O-G8S0"
       ],
-      "strFriendlyName": "CO-J-2YR",
-      "strRegIDLast": "O-KYX7",
+      "strFriendlyName": "CO-O-G8S0",
+      "strRegIDLast": "O-G8S0",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -68629,182 +68630,182 @@
         "fX": -44.0,
         "fY": 14.0,
         "fRotation": 0.0,
-        "strID": "599b51e6-9c4d-4025-b7f2-37d39f138eeb"
+        "strID": "9f156e18-22a5-4c61-9656-9f5d9f25b949"
       },
       {
         "strName": "Compartment",
         "fX": -9.0,
         "fY": 9.0,
         "fRotation": 0.0,
-        "strID": "b4466bf6-1ce3-440c-a428-db9a51f83e6e"
+        "strID": "faa40b92-2847-400b-90bb-eb5d27b6f61e"
       },
       {
         "strName": "Compartment",
         "fX": -14.0,
         "fY": 6.0,
         "fRotation": 0.0,
-        "strID": "033e25a9-9a2f-43ab-93ad-515def69d7da"
+        "strID": "bd984b2a-6f93-4409-b73a-889dfc063b51"
       },
       {
         "strName": "Compartment",
         "fX": 13.0,
         "fY": 6.0,
         "fRotation": 0.0,
-        "strID": "45623f31-12e0-4abc-b1a2-c9433ac4d046"
+        "strID": "661ce47f-281c-48cb-9393-682072cd7296"
       },
       {
         "strName": "Compartment",
         "fX": 30.0,
         "fY": -10.0,
         "fRotation": 0.0,
-        "strID": "5f6c41fa-0c0c-49f7-a228-163403b37398"
+        "strID": "5c8c5841-68a5-4b33-a16f-42427d8a9a56"
       },
       {
         "strName": "Compartment",
         "fX": -14.0,
         "fY": -12.0,
         "fRotation": 0.0,
-        "strID": "886271d9-0188-4ba1-9af0-2419a5590f82"
+        "strID": "afde628b-9e36-4be3-8417-524c9a873905"
       },
       {
         "strName": "Compartment",
         "fX": 10.0,
         "fY": -12.0,
         "fRotation": 0.0,
-        "strID": "1dd102ca-a2b0-43fc-9bdb-4471f4f21c9a"
+        "strID": "ad53750a-ea5e-43b1-af47-1a5e01e53816"
       },
       {
         "strName": "Compartment",
         "fX": -6.0,
         "fY": -17.0,
         "fRotation": 0.0,
-        "strID": "b839db8a-efa3-4602-bd15-d20bd58fb734"
+        "strID": "154a761b-62b4-4a1f-97d5-1612230dbe25"
       },
       {
         "strName": "Compartment",
         "fX": -37.0,
         "fY": -18.0,
         "fRotation": 0.0,
-        "strID": "6608a29b-f637-4358-987d-598036e2ca7b"
+        "strID": "efa4cc91-3e2d-4e8e-b6fc-8a966cd44360"
       },
       {
         "strName": "Compartment",
         "fX": 36.0,
         "fY": -18.0,
         "fRotation": 0.0,
-        "strID": "f2839752-ed8c-48a2-b688-4c4c81a4b899"
+        "strID": "ce5b9163-0dc8-4058-877c-4b6d079cb460"
       },
       {
         "strName": "Compartment",
         "fX": -32.0,
         "fY": -20.0,
         "fRotation": 0.0,
-        "strID": "806eabbf-2c46-4efe-955b-fb65755bbe02"
+        "strID": "72110130-0185-4859-84a2-dbcf09d37842"
       },
       {
         "strName": "Compartment",
         "fX": 34.0,
         "fY": -20.0,
         "fRotation": 0.0,
-        "strID": "9eaf3db1-27b9-4aca-81c4-bd1106e598d9"
+        "strID": "ab651b7a-fb4e-4391-8314-687e5dd0505f"
       },
       {
         "strName": "Compartment",
         "fX": -20.0,
         "fY": -21.0,
         "fRotation": 0.0,
-        "strID": "cc054a01-4179-4596-b17b-9d0973882b53"
+        "strID": "9fec9c23-9897-433a-ba31-93ccb0452b64"
       },
       {
         "strName": "Compartment",
         "fX": 1.0,
         "fY": -28.0,
         "fRotation": 0.0,
-        "strID": "ec8c46c1-68e4-44d5-8c9a-1e98427b41ab"
+        "strID": "6e887a0d-c86a-4907-be09-1441259a54db"
       },
       {
         "strName": "Compartment",
         "fX": 15.0,
         "fY": -29.0,
         "fRotation": 0.0,
-        "strID": "166c973e-894a-4035-826b-915cb785ed0c"
+        "strID": "c0ade965-6f1c-4809-bafc-e4ac6121d6da"
       },
       {
         "strName": "Compartment",
         "fX": -37.0,
         "fY": -30.0,
         "fRotation": 0.0,
-        "strID": "fce03603-32a8-4d22-a21d-b28ccf7ce64f"
+        "strID": "50931b52-f614-4892-aa37-56f761b352f1"
       },
       {
         "strName": "Compartment",
         "fX": -32.0,
         "fY": -30.0,
         "fRotation": 0.0,
-        "strID": "b28bf618-9e73-49bd-ae5f-4bc2fd2910ed"
+        "strID": "2d181edc-c4a2-4d1f-97dc-703e02e9a099"
       },
       {
         "strName": "Compartment",
         "fX": 26.0,
         "fY": -30.0,
         "fRotation": 0.0,
-        "strID": "71060ac8-1a3f-44aa-b9f8-f7f3263d7a54"
+        "strID": "3d08366b-0372-4af3-9846-136b20b921a3"
       },
       {
         "strName": "Compartment",
         "fX": 36.0,
         "fY": -30.0,
         "fRotation": 0.0,
-        "strID": "1c6402ee-f979-4581-ac86-874621b9b306"
+        "strID": "d3fbce2f-ade5-4237-859e-9c37a833108c"
       },
       {
         "strName": "Compartment",
         "fX": -30.0,
         "fY": -37.0,
         "fRotation": 0.0,
-        "strID": "da8e39b1-67c7-4c4a-98bc-fd57a2e227bb"
+        "strID": "e14e40aa-0274-4bc0-a118-099896740b6a"
       },
       {
         "strName": "Compartment",
         "fX": -15.0,
         "fY": -37.0,
         "fRotation": 0.0,
-        "strID": "138e02eb-0418-4046-a5c0-4da3fa6016e4"
+        "strID": "12f53cb8-fb61-424a-a859-53897fbe38fb"
       },
       {
         "strName": "Compartment",
         "fX": 20.0,
         "fY": -37.0,
         "fRotation": 0.0,
-        "strID": "c6131b11-8d3c-4cb2-994e-7c377660a4ec"
+        "strID": "6a4a8b24-46c3-43da-afcd-26c57feb1f2e"
       },
       {
         "strName": "Compartment",
         "fX": -6.0,
         "fY": -41.0,
         "fRotation": 0.0,
-        "strID": "300865c6-eb61-4419-a715-e38201d2f260"
+        "strID": "a29890f4-d927-4a04-b9e1-a322612ef479"
       },
       {
         "strName": "Compartment",
         "fX": -6.0,
         "fY": -46.0,
         "fRotation": 0.0,
-        "strID": "c74b69c0-ade1-47df-b9df-63d3dfb04169"
+        "strID": "d88f144f-9a4e-4ce3-9728-cd70d5d13b33"
       },
       {
         "strName": "Compartment",
         "fX": -1.0,
         "fY": -46.0,
         "fRotation": 0.0,
-        "strID": "4215230a-0180-444e-92c2-5315c93f7d2f"
+        "strID": "488f5492-f79e-432c-97ae-4381a190234b"
       },
       {
         "strName": "Compartment",
         "fX": -2.0,
         "fY": -53.0,
         "fRotation": 0.0,
-        "strID": "10aedcba-7504-4075-a93f-447e42a726f7"
+        "strID": "a206a7ce-e240-4b47-a2ff-d816b51a3520"
       }
     ],
     "aShallowPSpecs": [
@@ -68935,11 +68936,11 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
+      "vPosx": -1.2257116823047e-07,
       "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
+      "vVelX": -7.3542698746539e-07,
       "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
@@ -68955,10 +68956,10 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4108
+        65627498854.4298
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
         -1.78815523968264e-07
@@ -68979,12 +68980,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 1640,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "599b51e6-9c4d-4025-b7f2-37d39f138eeb",
+        "strID": "9f156e18-22a5-4c61-9656-9f5d9f25b949",
         "bVoid": true,
         "aTiles": [
           0,
@@ -71386,7 +71391,7 @@
         "roomValue": 30279.0
       },
       {
-        "strID": "b4466bf6-1ce3-440c-a428-db9a51f83e6e",
+        "strID": "faa40b92-2847-400b-90bb-eb5d27b6f61e",
         "bVoid": false,
         "aTiles": [
           490,
@@ -71781,7 +71786,7 @@
         "roomValue": 62449.2024815083
       },
       {
-        "strID": "033e25a9-9a2f-43ab-93ad-515def69d7da",
+        "strID": "bd984b2a-6f93-4409-b73a-889dfc063b51",
         "bVoid": false,
         "aTiles": [
           758,
@@ -72189,7 +72194,7 @@
         "roomValue": 83551.9985771179
       },
       {
-        "strID": "45623f31-12e0-4abc-b1a2-c9433ac4d046",
+        "strID": "661ce47f-281c-48cb-9393-682072cd7296",
         "bVoid": false,
         "aTiles": [
           785,
@@ -72562,7 +72567,7 @@
         "roomValue": 41501.0
       },
       {
-        "strID": "5f6c41fa-0c0c-49f7-a228-163403b37398",
+        "strID": "5c8c5841-68a5-4b33-a16f-42427d8a9a56",
         "bVoid": false,
         "aTiles": [
           2258,
@@ -72579,7 +72584,7 @@
         "roomValue": 141384.0
       },
       {
-        "strID": "886271d9-0188-4ba1-9af0-2419a5590f82",
+        "strID": "afde628b-9e36-4be3-8417-524c9a873905",
         "bVoid": false,
         "aTiles": [
           2396,
@@ -72647,7 +72652,7 @@
         "roomValue": 10190.0
       },
       {
-        "strID": "1dd102ca-a2b0-43fc-9bdb-4471f4f21c9a",
+        "strID": "ad53750a-ea5e-43b1-af47-1a5e01e53816",
         "bVoid": false,
         "aTiles": [
           2420,
@@ -72775,7 +72780,7 @@
         "roomValue": 60461.7989703417
       },
       {
-        "strID": "b839db8a-efa3-4602-bd15-d20bd58fb734",
+        "strID": "154a761b-62b4-4a1f-97d5-1612230dbe25",
         "bVoid": false,
         "aTiles": [
           2859,
@@ -73213,7 +73218,7 @@
         "roomValue": 997520.0
       },
       {
-        "strID": "6608a29b-f637-4358-987d-598036e2ca7b",
+        "strID": "efa4cc91-3e2d-4e8e-b6fc-8a966cd44360",
         "bVoid": false,
         "aTiles": [
           2919,
@@ -73258,7 +73263,7 @@
         "roomValue": 8069.0
       },
       {
-        "strID": "f2839752-ed8c-48a2-b688-4c4c81a4b899",
+        "strID": "ce5b9163-0dc8-4058-877c-4b6d079cb460",
         "bVoid": false,
         "aTiles": [
           2992,
@@ -73304,7 +73309,7 @@
         "roomValue": 10834.0
       },
       {
-        "strID": "806eabbf-2c46-4efe-955b-fb65755bbe02",
+        "strID": "72110130-0185-4859-84a2-dbcf09d37842",
         "bVoid": false,
         "aTiles": [
           3106,
@@ -73369,7 +73374,7 @@
         "roomValue": 78217.9986679554
       },
       {
-        "strID": "9eaf3db1-27b9-4aca-81c4-bd1106e598d9",
+        "strID": "ab651b7a-fb4e-4391-8314-687e5dd0505f",
         "bVoid": false,
         "aTiles": [
           3172,
@@ -73433,7 +73438,7 @@
         "roomValue": 74218.1987360716
       },
       {
-        "strID": "cc054a01-4179-4596-b17b-9d0973882b53",
+        "strID": "9fec9c23-9897-433a-ba31-93ccb0452b64",
         "bVoid": false,
         "aTiles": [
           3209,
@@ -73561,7 +73566,7 @@
         "roomValue": 99867.5982992649
       },
       {
-        "strID": "ec8c46c1-68e4-44d5-8c9a-1e98427b41ab",
+        "strID": "6e887a0d-c86a-4907-be09-1441259a54db",
         "bVoid": true,
         "aTiles": [
           3867
@@ -73570,7 +73575,7 @@
         "roomValue": 111.0
       },
       {
-        "strID": "166c973e-894a-4035-826b-915cb785ed0c",
+        "strID": "c0ade965-6f1c-4809-bafc-e4ac6121d6da",
         "bVoid": false,
         "aTiles": [
           3972,
@@ -73701,7 +73706,7 @@
         "roomValue": 72332.3987681866
       },
       {
-        "strID": "fce03603-32a8-4d22-a21d-b28ccf7ce64f",
+        "strID": "50931b52-f614-4892-aa37-56f761b352f1",
         "bVoid": false,
         "aTiles": [
           4011,
@@ -73747,7 +73752,7 @@
         "roomValue": 10834.0
       },
       {
-        "strID": "b28bf618-9e73-49bd-ae5f-4bc2fd2910ed",
+        "strID": "2d181edc-c4a2-4d1f-97dc-703e02e9a099",
         "bVoid": false,
         "aTiles": [
           4016,
@@ -73811,7 +73816,7 @@
         "roomValue": 74346.9987338781
       },
       {
-        "strID": "71060ac8-1a3f-44aa-b9f8-f7f3263d7a54",
+        "strID": "3d08366b-0372-4af3-9846-136b20b921a3",
         "bVoid": false,
         "aTiles": [
           4074,
@@ -73876,7 +73881,7 @@
         "roomValue": 78346.7986657619
       },
       {
-        "strID": "1c6402ee-f979-4581-ac86-874621b9b306",
+        "strID": "d3fbce2f-ade5-4237-859e-9c37a833108c",
         "bVoid": false,
         "aTiles": [
           4084,
@@ -73921,7 +73926,7 @@
         "roomValue": 8069.0
       },
       {
-        "strID": "da8e39b1-67c7-4c4a-98bc-fd57a2e227bb",
+        "strID": "e14e40aa-0274-4bc0-a118-099896740b6a",
         "bVoid": false,
         "aTiles": [
           4655,
@@ -74321,7 +74326,7 @@
         "roomValue": 46184.0
       },
       {
-        "strID": "138e02eb-0418-4046-a5c0-4da3fa6016e4",
+        "strID": "12f53cb8-fb61-424a-a859-53897fbe38fb",
         "bVoid": false,
         "aTiles": [
           4670,
@@ -74388,7 +74393,7 @@
         "roomValue": 7425.0
       },
       {
-        "strID": "c6131b11-8d3c-4cb2-994e-7c377660a4ec",
+        "strID": "6a4a8b24-46c3-43da-afcd-26c57feb1f2e",
         "bVoid": false,
         "aTiles": [
           4705,
@@ -74803,7 +74808,7 @@
         "roomValue": 79991.7986377478
       },
       {
-        "strID": "300865c6-eb61-4419-a715-e38201d2f260",
+        "strID": "a29890f4-d927-4a04-b9e1-a322612ef479",
         "bVoid": false,
         "aTiles": [
           5043,
@@ -74863,7 +74868,7 @@
         "roomValue": 8126.0
       },
       {
-        "strID": "c74b69c0-ade1-47df-b9df-63d3dfb04169",
+        "strID": "d88f144f-9a4e-4ce3-9728-cd70d5d13b33",
         "bVoid": false,
         "aTiles": [
           5498,
@@ -74954,7 +74959,7 @@
         "roomValue": 20269.2008054256
       },
       {
-        "strID": "4215230a-0180-444e-92c2-5315c93f7d2f",
+        "strID": "488f5492-f79e-432c-97ae-4381a190234b",
         "bVoid": false,
         "aTiles": [
           5503,
@@ -75019,7 +75024,7 @@
         "roomValue": 44705.0
       },
       {
-        "strID": "10aedcba-7504-4075-a93f-447e42a726f7",
+        "strID": "a206a7ce-e240-4b47-a2ff-d816b51a3520",
         "bVoid": false,
         "aTiles": [
           6139,
@@ -75168,6 +75173,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -75209,6 +75215,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 85,
-    "nCols": 91
+    "nCols": 91,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

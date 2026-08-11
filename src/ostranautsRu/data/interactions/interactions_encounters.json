@@ -54,7 +54,7 @@
   },
   {
     "strName": "ENCEmbassyServicesBCER",
-    "strTitle": "Select Desired Embassy Services",
+    "strTitle": "Select Desired Services (GalCon: Ceres and Ganymede)",
     "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
     "strColor": "Dialogue",
     "aInverse": [
@@ -377,7 +377,7 @@
   },
   {
     "strName": "ENCEmbassyServicesBCRS",
-    "strTitle": "Select Desired Embassy Services",
+    "strTitle": "Select Desired Services (CCRE/Ring Station, Ceres)",
     "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
     "strColor": "Dialogue",
     "aInverse": [
@@ -646,6 +646,682 @@
     "aSocialNew": []
   },
   {
+    "strName": "ENCEmbassyServicesMTRSKioskTut",
+    "strTitle": "Inquire about Xinhua Visas",
+    "strDesc": "",
+    "strTooltip": "Browse and purchase visa application materials for Tharsis Landing, Mars.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCEmbassyServicesMTRS,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCondsUs": "CONDPLOT_OKLGEmbassy_01Us",
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsReadyEmbassyTut",
+    "CTTestThem": "TIsEmbassyKioskMTRS",
+    "bRecheckThisPlot": true,
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ENCEmbassyServicesMTRSKiosk",
+    "strTitle": "Inquire about Xinhua Visas",
+    "strDesc": "",
+    "strTooltip": "Browse and purchase visa application materials for Tharsis Landing, Mars.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCEmbassyServicesMTRS,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCondsUs": null,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsPastEmbassyTut",
+    "CTTestThem": "TIsEmbassyKioskMTRS",
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ENCEmbassyServicesMTRS",
+    "strTitle": "Select Desired Services (Tharsis Landing, Mars)",
+    "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMTRSVisaInvestor,[us],[them]",
+      "ENCEmbassyServicesMTRSVisaCitAlready,[us],[them]",
+      "ENCEmbassyServicesMTRSVisaPRAlready,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsHumanAwake",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMTRSVisaInvestor",
+    "strTitle": "Info: Investor Visa: $10,000,000",
+    "strDesc": "Cost: $10,000,000\n\nXinhua's Favored Candidate Program (FCP) targets immigrant entrepreneurs with the skills and potential to build businesses in Xinhuan society that are innovative, can create jobs within the Xinhuan economy, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your virtue and ability to contribute to the advancement of Xinhuan civilization, you may be able to immigrate with this visa class.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMTRSVisaInvestorAccept,[us],[them]",
+      "ENCEmbassyServicesMTRS,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCTsUs": null,
+    "CTTestUs": "TIsMTRSStrataNotPermResCit",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMTRSVisaInvestorAccept",
+    "strTitle": "Pay for Investor Xinhua visa",
+    "strDesc": "After submitting your application fee, your information is vetted through an initial cursory background check. Xinhua Ministry of Immigration & Naturalization (XMIN) could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status in Tharsis Landing, Mars!\n\nGrow in virtue, contribute to harmony, and enjoy the trade discounts and private housing opportunities.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMTRS,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "bRecheckAllPlots": true,
+    "LootCondsUs": "CONDEmbassyServicesMTRSVisa",
+    "LootCTsUs": "CTPLOT_OKLGEmbassy_PayloadUs",
+    "strLedgerDef": "ENCEmbassyServicesMTRSVisaInvestor",
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMTRSVisaCitAlready",
+    "strTitle": "Info: Visas",
+    "strDesc": "Visa application services are only relevant to those who do not already have legal status in Xinhua society.\n\nAs a citizen of Xinhua, you do not need this service.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMTRS,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsMTRSStrataCitizen",
+    "LootCTsUs": null,
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMTRSVisaPRAlready",
+    "strTitle": "Info: Visas",
+    "strDesc": "Visa application services are only relevant to those who do not already have legal status in Xinhua society.\n\nAs a permanent resident of Xinhua, you do not need this service.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMTRS,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsMTRSStrataPermRes",
+    "LootCTsUs": null,
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMSUZKioskTut",
+    "strTitle": "Inquire about Suzhou Visas",
+    "strDesc": "",
+    "strTooltip": "Browse and purchase visa application materials for Suzhou Orbital.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCEmbassyServicesMSUZ,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCondsUs": "CONDPLOT_OKLGEmbassy_01Us",
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsReadyEmbassyTut",
+    "CTTestThem": "TIsEmbassyKioskMSUZ",
+    "bRecheckThisPlot": true,
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ENCEmbassyServicesMSUZKiosk",
+    "strTitle": "Inquire about Suzhou Visas",
+    "strDesc": "",
+    "strTooltip": "Browse and purchase visa application materials for Suzhou Orbital.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCEmbassyServicesMSUZ,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCondsUs": null,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsPastEmbassyTut",
+    "CTTestThem": "TIsEmbassyKioskMSUZ",
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ENCEmbassyServicesMSUZ",
+    "strTitle": "Select Desired Services (Suzhou Orbital)",
+    "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMSUZVisaInvestor,[us],[them]",
+      "ENCEmbassyServicesMSUZVisaCitAlready,[us],[them]",
+      "ENCEmbassyServicesMSUZVisaPRAlready,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsHumanAwake",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMSUZVisaInvestor",
+    "strTitle": "Info: Investor Visa: $5,000,000",
+    "strDesc": "Cost: $5,000,000\n\nSuzhou's Seed Capital Procurement Campaign (SCPC) targets immigrant entrepreneurs with the skills and potential to build businesses in Suzhou Orbital that are innovative, can create jobs, can build out unfinished parts of the Orbital, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your ability to contribute to the advancement of Suzhou Orbital, you may be able to immigrate with this visa class.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMSUZVisaInvestorAccept,[us],[them]",
+      "ENCEmbassyServicesMSUZ,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCTsUs": null,
+    "CTTestUs": "TIsMSUZStrataNotPermResCit",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMSUZVisaInvestorAccept",
+    "strTitle": "Pay for Investor Suzhou visa",
+    "strDesc": "After submitting your application fee, your information is vetted through an initial cursory background check. Suzhou's Bureau of Immigration & Naturalization Administration (BINA) could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of E2B Temporary Resident status in Suzhou Orbital!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMSUZ,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "bRecheckAllPlots": true,
+    "LootCondsUs": "CONDEmbassyServicesMSUZVisa",
+    "LootCTsUs": "CTPLOT_OKLGEmbassy_PayloadUs",
+    "strLedgerDef": "ENCEmbassyServicesMSUZVisaInvestor",
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMSUZVisaCitAlready",
+    "strTitle": "Info: Visas",
+    "strDesc": "Visa application services are only relevant to those who do not already have legal status in Suzhou Orbital.\n\nAs a citizen of Suzhou Orbital, you do not need this service.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMSUZ,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsMSUZStrataCitizen",
+    "LootCTsUs": null,
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMSUZVisaPRAlready",
+    "strTitle": "Info: Visas",
+    "strDesc": "Visa application services are only relevant to those who do not already have legal status in Suzhou Orbital.\n\nAs an existing E2B temporary resident of Suzhou Orbital, you do not need this service.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMSUZ,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsMSUZStrataPermRes",
+    "LootCTsUs": null,
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMVOLKioskTut",
+    "strTitle": "Inquire about Voltaire Visas",
+    "strDesc": "",
+    "strTooltip": "Browse and purchase visa application materials for Voltaire, Deimos.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCEmbassyServicesMVOL,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCondsUs": "CONDPLOT_OKLGEmbassy_01Us",
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsReadyEmbassyTut",
+    "CTTestThem": "TIsEmbassyKioskMVOL",
+    "bRecheckThisPlot": true,
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ENCEmbassyServicesMVOLKiosk",
+    "strTitle": "Inquire about Voltaire Visas",
+    "strDesc": "",
+    "strTooltip": "Browse and purchase visa application materials for Voltaire, Deimos.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCEmbassyServicesMVOL,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCondsUs": null,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsPastEmbassyTut",
+    "CTTestThem": "TIsEmbassyKioskMVOL",
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ENCEmbassyServicesMVOL",
+    "strTitle": "Select Desired Services (Voltaire, Deimos)",
+    "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMVOLVisaInvestor,[us],[them]",
+      "ENCEmbassyServicesMVOLVisaCitAlready,[us],[them]",
+      "ENCEmbassyServicesMVOLVisaPRAlready,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsHumanAwake",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMVOLVisaInvestor",
+    "strTitle": "Info: Investor Visa: $5,000,000",
+    "strDesc": "Cost: $5,000,000\n\nVoltaire's Promising Technocrat Candidate (PTC) targets immigrant entrepreneurs with the skills and potential to build businesses or conduct research in Voltaire that spurs innovation, creates jobs, and competes on a System-wide scale.\n\nDo you have an innovative research or business idea, and the means to foster your ambitions? If you can prove your ability to contribute to the advancement of Voltaire and it's University, you may be able to immigrate with this visa class.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMVOLVisaInvestorAccept,[us],[them]",
+      "ENCEmbassyServicesMVOL,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCTsUs": null,
+    "CTTestUs": "TIsMVOLStrataNotPermResCit",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMVOLVisaInvestorAccept",
+    "strTitle": "Pay for Investor Voltaire visa",
+    "strDesc": "After submitting your application fee, your information is vetted through an initial cursory background check. Voltaire's Institutional Committee of Admission, Grants, & Matriculation (ICAGM) could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of admittance and Permanent Resident status in the most advanced research university in the Solar System!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMVOL,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "bRecheckAllPlots": true,
+    "LootCondsUs": "CONDEmbassyServicesMVOLVisa",
+    "LootCTsUs": "CTPLOT_OKLGEmbassy_PayloadUs",
+    "strLedgerDef": "ENCEmbassyServicesMVOLVisaInvestor",
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMVOLVisaCitAlready",
+    "strTitle": "Info: Visas",
+    "strDesc": "Visa application services are only relevant to those who do not already have legal status in Voltaire.\n\nAs a fully tenured citizen of Voltaire Orbital, you do not need this service.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMVOL,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsMVOLStrataCitizen",
+    "LootCTsUs": null,
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesMVOLVisaPRAlready",
+    "strTitle": "Info: Visas",
+    "strDesc": "Visa application services are only relevant to those who do not already have legal status in Voltaire.\n\nAs an admitted permanent resident of Voltaire, you do not need this service.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesMVOL,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsMVOLStrataPermRes",
+    "LootCTsUs": null,
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesSVIRKioskTut",
+    "strTitle": "Inquire about Titan Visas",
+    "strDesc": "",
+    "strTooltip": "Browse and purchase visa application materials for Titan.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCEmbassyServicesSVIR,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCondsUs": "CONDPLOT_OKLGEmbassy_01Us",
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsReadyEmbassyTut",
+    "CTTestThem": "TIsEmbassyKioskSVIR",
+    "bRecheckThisPlot": true,
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ENCEmbassyServicesSVIRKiosk",
+    "strTitle": "Inquire about Titan Visas",
+    "strDesc": "",
+    "strTooltip": "Browse and purchase visa application materials for Titan.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCEmbassyServicesSVIR,[us],[them]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCondsUs": null,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsPastEmbassyTut",
+    "CTTestThem": "TIsEmbassyKioskSVIR",
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ENCEmbassyServicesSVIR",
+    "strTitle": "Select Desired Services (Titan, Saturn)",
+    "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesSVIRVisaInvestor,[us],[them]",
+      "ENCEmbassyServicesSVIRVisaCitAlready,[us],[them]",
+      "ENCEmbassyServicesSVIRVisaPRAlready,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsHumanAwake",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesSVIRVisaInvestor",
+    "strTitle": "Info: Investor Visa: $7,999,999",
+    "strDesc": "Cost: $7,999,999\n\nTitan's 'True Patriot' Candidate (TPC) track targets immigrant entrepreneurs with the skills and potential to build businesses in Titan (and broader Trans-Neptune space) that are innovative, create jobs, and can compete on a System-wide scale.\n\nDo you have an innovative business idea and the means to grow your business? If you can prove your ability to contribute to the advancement of Titan exceptionalism, you may be able to immigrate with this visa class.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesSVIRVisaInvestorAccept,[us],[them]",
+      "ENCEmbassyServicesSVIR,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCTsUs": null,
+    "CTTestUs": "TIsSVIRStrataNotPermResCit",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesSVIRVisaInvestorAccept",
+    "strTitle": "Pay for Investor Titan visa",
+    "strDesc": "After submitting your application fee, your information is vetted through an initial cursory background check. Titan's famously draconic Immigration & Customs Enforcement (ICE)—under the eagle-eyed scrutiny of both the Department of Patriotic Education and Titan Deep Space Command—could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status in Titan colonies!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesSVIR,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "bRecheckAllPlots": true,
+    "LootCondsUs": "CONDEmbassyServicesSVIRVisa",
+    "LootCTsUs": "CTPLOT_OKLGEmbassy_PayloadUs",
+    "strLedgerDef": "ENCEmbassyServicesSVIRVisaInvestor",
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesSVIRVisaCitAlready",
+    "strTitle": "Info: Visas",
+    "strDesc": "Visa application services are only relevant to those who do not already have legal status in Titan.\n\nAs a proud and patriotic American citizen of Titan, you do not need this service.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesSVIR,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsSVIRStrataCitizen",
+    "LootCTsUs": null,
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCEmbassyServicesSVIRVisaPRAlready",
+    "strTitle": "Info: Visas",
+    "strDesc": "Visa application services are only relevant to those who do not already have legal status in Titan.\n\nAs an existing permanent resident of Titan society, you do not need this service.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCEmbassyServicesSVIR,[us],[them]",
+      "ENCEmbassyServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsSVIRStrataPermRes",
+    "LootCTsUs": null,
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
     "strName": "ENCEmbassyServicesOKLGKioskTut",
     "strTitle": "Информация о визах для К-Лег, 1036-Ганимед",
     "strDesc": "[us] [inquires] about visas for K-Leg, 1036-Ganymed",
@@ -700,7 +1376,7 @@
   },
   {
     "strName": "ENCEmbassyServicesOKLGOnOKLG",
-    "strTitle": "Select Desired Embassy Services",
+    "strTitle": "Select Desired Services (K-Leg, 1036-Ganymed)",
     "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.\n\nNnamdi Azikiwe Station/K-Leg offers no legal citizenship, only corporate-sponsored Permanent Residence. Unlike many sovereignties, K-Leg immigration pathways conspicuously lack sponsorship programs (except perhaps to those favored by Harbourmaster Adeyemi personally).",
     "strColor": "Dialogue",
     "aInverse": [
@@ -800,7 +1476,7 @@
   },
   {
     "strName": "ENCEmbassyServicesOKLG",
-    "strTitle": "Select Desired Embassy Services",
+    "strTitle": "Select Desired Services (K-Leg, 1036-Ganymed)",
     "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.\n\nNnamdi Azikiwe Station/K-Leg offers no legal citizenship, only corporate-sponsored Permanent Residence. Unlike many sovereignties, K-Leg immigration pathways conspicuously lack sponsorship programs (except perhaps to those favored by Harbourmaster Adeyemi personally).",
     "strColor": "Dialogue",
     "aInverse": [
@@ -995,7 +1671,7 @@
   },
   {
     "strName": "ENCEmbassyServicesVENC",
-    "strTitle": "Select Desired Embassy Services",
+    "strTitle": "Select Desired Services (Encantado Aerostat, Venus)",
     "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
     "strColor": "Dialogue",
     "aInverse": [
@@ -1266,6 +1942,7 @@
     "strTitle": "Leave Embassy Kiosk",
     "strDesc": "You resume playing.",
     "strColor": "Dialogue",
+    "aInverse": [],
     "fDuration": 0.0,
     "strThemType": "Self",
     "nLogging": 0,
@@ -1330,7 +2007,7 @@
   },
   {
     "strName": "ENCEmbassyServicesVNCA",
-    "strTitle": "Select Desired Embassy Services",
+    "strTitle": "Select Desired Services (Newcal Aerostat, Venus)",
     "strDesc": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
     "strColor": "Dialogue",
     "aInverse": [
@@ -1851,7 +2528,7 @@
   {
     "strName": "ENCFerryPickupStart",
     "strTitle": "Ferry Pick Up",
-    "strDesc": "The Pacific Airlines Space Service shuttle is arriving...",
+    "strDesc": "The Pacific Airlines Space Service shuttle is arriving.\n\nNOTE: Using this shuttle will advance game time, anywhere from minutes to days into the future, depending on the destination and ETA. It is advised that users pay any outstanding ledger entries, check their gig expirations, and secure their ships to port before proceeding.\n\nYour installed Polaris NAV TIME/ZOOM module can be used to preview future positions of unmoored/undocked vessels at ferry arrival time.\n\nEstimated travel time: ",
     "strColor": "Dialogue",
     "aInverse": [
       "ENCFerryPickupDeny",
@@ -1966,7 +2643,6 @@
     "strTitle": "Continue",
     "strDesc": "You resume playing.",
     "strColor": "Dialogue",
-    "aInverse": [],
     "fDuration": 0.0,
     "strThemType": "Self",
     "nLogging": 0,
@@ -2076,7 +2752,8 @@
     "LootCondsUs": "CONDENCFirstDockFlotillaUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockFlotilla",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_FLOTILLA"
   },
   {
     "strName": "ENCTutorialBridge",
@@ -2134,7 +2811,8 @@
     "LootCondsUs": "CONDENCFirstDockVNCAUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockNewCal",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_VENUS"
   },
   {
     "strName": "ENCFirstDockVNCAContd",
@@ -2178,7 +2856,8 @@
     "LootCondsUs": "CONDACTTogglePowerGateVLA",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockVLA01",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_VENUS"
   },
   {
     "strName": "ENCFirstDockOKLG",
@@ -2295,10 +2974,10 @@
   {
     "strName": "ENCFirstDockBCER",
     "strTitle": "Calico City, Ceres",
-    "strDesc": "Calico City welcomes you, as long as you don't intend to linger.\n\nCeres persists on a careful diet of mining, independence, and vigilante justice. The population here is ambitious, clamoring, and uneasy.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "strDesc": "Coasting into Port Mojave reminds you of a cartoon you once saw of a worm burrowing into an apple. The port is in a deep hole in the face of Ceres, and dozens of ships cling to the bore surface like desperate insects. The blinding glare of the grey regolith disappears as you pass the lip, replaced with the dancing green-red-blue neon of drone advertisement swarms.\n\nDisembarked, you take the small intestine of passageways through the docks into the greater colon of passageways that is immigration control. It is all unnervingly tidy and clean. There is no rubbish, and once you start to look, you can’t see anyone littering. They don’t even indulge in habits that lead to litter, like smoking, or eating a hotdog in between gesturing with it for emphasis. Instead, everyone lines up and waits patiently to be processed. Weird.\n\nThe immigration agents are unusually attentive and polite. Faster than you would’ve ever guessed, you’re outside the terminal’s sliding doors and into more open space than you’ve ever seen in your life. Calico City was carved out of huge natural caves, which were themselves carved by aeons of cryovolcanic ice. Now they’re full of tall (or long?) spindly buildings, steel frames easily defying the vague insistence of gravity. Calico City <i>is</i> a city, perhaps the first you’ve visited to earn the label.",
     "strColor": "Dialogue",
     "aInverse": [
-      "ENCFinish"
+      "ENCFirstDockBCERCalico"
     ],
     "fDuration": 0.0003,
     "strThemType": "Self",
@@ -2308,20 +2987,21 @@
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
-    "strMusic": null,
-    "bForceMusic": false,
+    "strMusic": "StationUSA",
+    "bForceMusic": true,
     "LootCondsUs": "CONDENCFirstDockBCERUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockBCER",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_CERES"
   },
   {
     "strName": "ENCFirstDockBCRS",
-    "strTitle": "Quanzhan/Ring Station",
-    "strDesc": "Welcome to the Mint! But don't call it that on-board or you may find yourself inconvenienced by a nicked carotid artery. The CCRE claims the days of piracy are over, but it also absolves itself of responsibility for the manner in which residents or mercs may decide to preserve the station's dignity.\n\nThe 'Ring Station' runs on respect, offered and earned, while operating the most lucrative mining processing industry in the System. Belt colonies and corporations send ore, and the Ring Station spins it into gold. The population here is ambitious, clamoring, and uneasy.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "strTitle": "Quanzhan, Ring Station",
+    "strDesc": "Ring Station's main concourse is an unbroken tube running the edge of the toroid. Every segment was built with the psychoengineering principle of 'time to shop', optimising the interval between your arrival and your money's departure. Planck time, if not quicker.\n\nPiercing white LEDs strobe overhead. Humanoid advertisements loom over the crowds, heckling and entreating throngs of cashed up asteroid miners to enter the brothels, buy this weed or that amphetamine, or lose it all on penny stocks.\n\nIt’s no wonder the station’s travel risk assessment talks, backhanded and <i>sotto voce</i>, about a rising incidence of schizophrenia among frequent visitors.",
     "strColor": "Dialogue",
     "aInverse": [
-      "ENCFinish"
+      "ENCFirstDockBCRS1"
     ],
     "fDuration": 0.0003,
     "strThemType": "Self",
@@ -2331,12 +3011,13 @@
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
-    "strMusic": null,
-    "bForceMusic": false,
+    "strMusic": "StationXinhua",
+    "bForceMusic": true,
     "LootCondsUs": "CONDENCFirstDockBCRSUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockBCRS",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_CERES"
   },
   {
     "strName": "ENCFirstDockBWVN",
@@ -2359,12 +3040,36 @@
     "LootCondsUs": "CONDENCFirstDockBWVNUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockBWVN",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_WEAVERS_NEEDLE"
   },
   {
     "strName": "ENCFirstDockEJDR",
     "strTitle": "Jade Rabbit, Luna",
-    "strDesc": "Welcome to Jade Rabbit! First home of humanity's off-world endeavors, and Xinhua's stepping-stone to space supremacy. Now the crumbling art deco facades conceal a collapsed and possibly haunted tourism bubble that refuses to die.\n\nThe squatters who call Jade Rabbit home scrape an economy out of He-3 production, reliving long-past glory days, and specious claims of intermittent communications relayed from Old Earth. The population here is hungry, clamoring, and uneasy.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "strDesc": "Much of Luna's infrastructure was never finished, and was abandoned as business interests left for Mars and the Belt.\n\nWorkers walked off excavation sites mid-development, leaving wiring exposed, enormous mining drones idle or even actively digging, processed meals and card games lying in tableaux to gather dust, preserved by vacuum.\n\nLaunch facilities might feature two completed launchpads, but a grid of zoning beacons show where another seven were due. A maglev network between Jade Rabbit and prominent settlements was never finished, and major lines end abruptly in half-dug trenches waiting for supporting pylons.\n\nSettlements not connected by the maglev largely failed, leading to economic depression and ghost towns.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCFirstDockEJDRContd"
+    ],
+    "fDuration": 0.0003,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCFirstDockEJDR",
+    "nLogging": 0,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "strMusic": "StationXinhua",
+    "bForceMusic": true,
+    "LootCondsUs": "CONDENCFirstDockEJDRUs",
+    "LootCTsThem": null,
+    "CTTestUs": "TIsENCFirstDockEJDR",
+    "CTTestThem": null
+  },
+  {
+    "strName": "ENCFirstDockEJDRContd",
+    "strTitle": "He3 Mining",
+    "strDesc": "Luna's livelihood is in the Helium-3 mining and processing facilities at Jade Rabbit.\n\nJade Rabbit can't compete with the abundance of resources at Uranus, Saturn and Neptune, but it boasts the most mature extraction process in the system, the mining having begun in the infancy of space colonisation. The smaller overhead when shipping fuel to the Inner System allows it to remain competitive.\n\nLunar shipping companies put fuel barges into low energy transfer orbits, allowing these 'slowboats' to travel to Inner System destinations for a fraction of the cost of a regular burn, but over the course of weeks or months.",
     "strColor": "Dialogue",
     "aInverse": [
       "ENCFinish"
@@ -2373,15 +3078,15 @@
     "strThemType": "Self",
     "strRaiseUI": "SocialCombat",
     "strSubUI": "Landscape01",
-    "strImage": "encounters/ENCPlanetSunrise",
+    "strImage": "encounters/ENCFirstDockEJDR",
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
     "strMusic": null,
     "bForceMusic": false,
-    "LootCondsUs": "CONDENCFirstDockEJDRUs",
+    "LootCondsUs": null,
     "LootCTsThem": null,
-    "CTTestUs": "TIsENCFirstDockEJDR",
+    "CTTestUs": null,
     "CTTestThem": null
   },
   {
@@ -2442,7 +3147,7 @@
     "strThemType": "Self",
     "strRaiseUI": "SocialCombat",
     "strSubUI": "Landscape01",
-    "strImage": "encounters/ENCPlanetSunrise",
+    "strImage": "encounters/ENCFirstDockAtlantis",
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
@@ -2469,8 +3174,8 @@
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
-    "strMusic": null,
-    "bForceMusic": false,
+    "strMusic": "StationUSA",
+    "bForceMusic": true,
     "LootCondsUs": "CONDENCFirstDockJFTSUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockJFTS",
@@ -2502,7 +3207,7 @@
   {
     "strName": "ENCFirstDockMHNG",
     "strTitle": "Hangzhou Orbital",
-    "strDesc": "Welcome to Hanzhou! Humanities' finest and grandest achievement. Decades in the making. The first and likely the only Earth-like paradise among the stars.\n\nHanzhou Orbital offers health and leisure available nowhere else in the System, but as to be expected, immigration is therefore formidable and unflinching.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "strDesc": "Welcome to Hangzhou! Humanities' finest and grandest achievement. Decades in the making. The first and likely the only Earth-like paradise among the stars.\n\nHangzhou Orbital offers health and leisure available nowhere else in the System, but as to be expected, immigration is therefore formidable and unflinching.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
     "strColor": "Dialogue",
     "aInverse": [
       "ENCFinish"
@@ -2511,12 +3216,12 @@
     "strThemType": "Self",
     "strRaiseUI": "SocialCombat",
     "strSubUI": "Landscape01",
-    "strImage": "encounters/ENCPlanetSunrise",
+    "strImage": "encounters/ENCFirstDockMHNG",
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
-    "strMusic": null,
-    "bForceMusic": false,
+    "strMusic": "StationMHNG",
+    "bForceMusic": true,
     "LootCondsUs": "CONDENCFirstDockMHNGUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockMHNG",
@@ -2538,8 +3243,8 @@
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
-    "strMusic": null,
-    "bForceMusic": false,
+    "strMusic": "StationXinhua",
+    "bForceMusic": true,
     "LootCondsUs": "CONDENCFirstDockMLABUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockMLAB",
@@ -2561,8 +3266,8 @@
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
-    "strMusic": null,
-    "bForceMusic": false,
+    "strMusic": "StationMHNG",
+    "bForceMusic": true,
     "LootCondsUs": "CONDENCFirstDockMSUZUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockMSUZ",
@@ -2580,12 +3285,12 @@
     "strThemType": "Self",
     "strRaiseUI": "SocialCombat",
     "strSubUI": "Landscape01",
-    "strImage": "encounters/ENCPlanetSunrise",
+    "strImage": "encounters/ENCFirstDockTharsisLanding",
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
-    "strMusic": null,
-    "bForceMusic": false,
+    "strMusic": "StationXinhua",
+    "bForceMusic": true,
     "LootCondsUs": "CONDENCFirstDockMTRSUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockMTRS",
@@ -2607,8 +3312,8 @@
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
-    "strMusic": null,
-    "bForceMusic": false,
+    "strMusic": "StationXinhua",
+    "bForceMusic": true,
     "LootCondsUs": "CONDENCFirstDockMVOLUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockMVOL",
@@ -2626,7 +3331,7 @@
     "strThemType": "Self",
     "strRaiseUI": "SocialCombat",
     "strSubUI": "Landscape01",
-    "strImage": "encounters/ENCPlanetSunrise",
+    "strImage": "encounters/ENCFirstDockSVIR",
     "nLogging": 0,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
@@ -2658,7 +3363,8 @@
     "LootCondsUs": "CONDENCFirstDockVCBRUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockVCBR",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_VENUS"
   },
   {
     "strName": "ENCFirstDockVENC",
@@ -2681,7 +3387,8 @@
     "LootCondsUs": "CONDENCFirstDockVENCUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockVENC",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_VENUS"
   },
   {
     "strName": "ENCFirstDockVORB",
@@ -2704,7 +3411,8 @@
     "LootCondsUs": "CONDENCFirstDockVORBUs",
     "LootCTsThem": null,
     "CTTestUs": "TIsENCFirstDockVORB",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_VENUS"
   },
   {
     "strName": "ENCFirstInstallDerelict",
@@ -2823,7 +3531,8 @@
     "LootCTsUs": "CTENCFirstReturnOKLG",
     "LootCTsThem": null,
     "CTTestUs": "TNotTutorialNoDockedDerelictYet",
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_RETURN"
   },
   {
     "strName": "ENCFirstUndockFees",
@@ -3727,7 +4436,7 @@
   {
     "strName": "ENCMemoryDumb",
     "strTitle": "Clobbered by a Memory of the Dumbest Thing You've Ever Said",
-    "strDesc": "It arrives without warning: a memory from long ago so embarrassing, so superheated by shame, that it feels like molten metal poured down the center of your back. \n\nWhy did you say that? The question haunts you. You could have said anything, quite literally, and instead you said … that. You see their face, their eyes, their pained wince.\n\nYour rational mind assures you that they've forgotten by now. Surely they've lost track of that catastrophically stupid thing you said. But the soul is not rational, and memory is not fair, so here it sits: The Dumbest Thing You've Ever Said, the moment as fresh now, years later, as it has ever been.\n\nWow. It's going to take a couple hours to shake that one off.",
+    "strDesc": "It arrives without warning: a memory from long ago so embarrassing, so superheated by shame, that it feels like molten metal poured down the center of your back. \n\nWhy did you say that? The question haunts you. You could have said anything, quite literally, and instead you said ... that. You see their face, their eyes, their pained wince.\n\nYour rational mind assures you that they've forgotten by now. Surely they've lost track of that catastrophically stupid thing you said. But the soul is not rational, and memory is not fair, so here it sits: The Dumbest Thing You've Ever Said, the moment as fresh now, years later, as it has ever been.\n\nWow. It's going to take a couple hours to shake that one off.",
     "strColor": "Dialogue",
     "aInverse": [
       "ENCMemoryDumbDeeperClobber",
@@ -5696,6 +6405,7 @@
     "bPause": true,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
+    "bHardCode": true,
     "strTeleportRegID": "OKLG",
     "ShipTestUs": "AnyShip_OKLG",
     "aSocialNew": [
@@ -5847,6 +6557,7 @@
     "bPause": true,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
+    "bHardCode": true,
     "strTeleportRegID": "BCRS",
     "ShipTestUs": "AnyShip_BCRS",
     "aSocialNew": [
@@ -6039,6 +6750,7 @@
     "bPause": true,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
+    "bHardCode": true,
     "strTeleportRegID": "VNCA",
     "ShipTestUs": "AnyShip_Venus",
     "aSocialNew": [
@@ -6079,7 +6791,7 @@
     "strTargetPoint": "use",
     "fTargetPointRange": 1,
     "aInverse": [
-      "ENCOKLGMedServices,[us],[us]"
+      "ENCOKLGMedServicesStart,[us],[us]"
     ],
     "fDuration": 0.0,
     "strThemType": "Other",
@@ -6093,17 +6805,67 @@
     "CTTestUs": "TIsHumanAwake",
     "CTTestThem": "TIsHealthKiosk",
     "aLootItms": [],
-    "objLootModeSwitch": null
+    "objLootModeSwitch": null,
+    "strAchievementUnlock": "ACH_AID"
+  },
+  {
+    "strName": "ENCMedServicesKioskAdv",
+    "strTitle": "Medical Services",
+    "strDesc": "",
+    "strTooltip": "Pay for premium first aid or treatments that can remove chronic ailments.",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "aInverse": [
+      "ENCMedServicesAdvStart,[us],[us]"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "strRaiseUI": null,
+    "nLogging": 0,
+    "bOpener": true,
+    "bHumanOnly": false,
+    "bIgnoreFeelings": true,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsHumanAwake",
+    "CTTestThem": "TIsHealthKiosk",
+    "aLootItms": [],
+    "objLootModeSwitch": null,
+    "strAchievementUnlock": "ACH_AID"
+  },
+  {
+    "strName": "ENCOKLGMedServicesStart",
+    "strTitle": "Spacer Medical Services",
+    "strDesc": "You know all of this is more like a placebo or bandaid compared to the state-of-the-art treatments rich folks enjoy on Hangzhou or Mars.\n\nIt's painful, probably not sterile, and beyond the budgets of most spacers, but it's the only option around for helping your space-wracked body become a little less of a mess.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCOKLGMedServices"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCHandset",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsHumanAwake",
+    "strLedgerDef": null,
+    "aSocialNew": []
   },
   {
     "strName": "ENCOKLGMedServices",
     "strTitle": "Select Medical Services",
-    "strDesc": "You know this is more like a placebo or bandaid compared to the state-of-the-art treatments rich folks enjoy on Hangzhou or Mars.\n\nIt's painful, probably not sterile, and beyond the budgets of most spacers, but it's the only option around for helping your space-wracked body become a little less of a mess.",
+    "strDesc": "You see before you a selection of medical treatments available to those who can pay.",
     "strColor": "Dialogue",
     "aInverse": [
       "ENCOKLGMedServiceAntiMeat",
       "ENCOKLGMedServiceNanoFirstAid",
+      "ENCMedServiceNanoFirstAidAdv",
       "ENCOKLGMedServiceRemoveChronic",
+      "ENCMedServiceAntiHypoV",
       "ENCOKLGMedServicesLeave"
     ],
     "fDuration": 0.0,
@@ -6120,11 +6882,33 @@
     "aSocialNew": []
   },
   {
-    "strName": "ENCOKLGMedServiceNanoFirstAid",
-    "strTitle": "Nanorobotic First Aid",
-    "strDesc": "Cost: $2,500\n\nTreat injuries with a nanorobotic injection that stimulates wound healing and immune response to infection and some diseases for a handful of hours.\n\n(Only options you can afford are available)",
+    "strName": "ENCMedServicesAdvStart",
+    "strTitle": "Premium Medical Services",
+    "strDesc": "Unlike in most other parts of the Solar System, you can count on these state-of-the-art biomedical treatments to be sterile, well-researched (or at least well-marketed), and excessively priced: The best option around for helping your space-wracked body become more perfect, more desirable, more human.",
     "strColor": "Dialogue",
     "aInverse": [
+      "ENCOKLGMedServices"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCHandset",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsHumanAwake",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCOKLGMedServiceNanoFirstAid",
+    "strTitle": "Nanorobotic First Aid ($2.5k, 4hr)",
+    "strDesc": "Cost: $2,500 (4 hours)\n\nTreat injuries with a nanorobotic injection that stimulates wound healing and immune response to infection and some diseases for a handful of hours.\n\n(Only options you can afford are available)",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCOKLGMedServiceNanoFirstAidAlready",
       "ENCOKLGMedServiceNanoFirstAidAccept",
       "ENCOKLGMedServices",
       "ENCOKLGMedServicesLeave"
@@ -6160,9 +6944,148 @@
     "bPause": true,
     "bHumanOnly": true,
     "bIgnoreFeelings": true,
+    "CTTestUs": "TNotNanoFirstAid",
     "LootCTsUs": "CTOKLGMedServiceNanoFirstAid",
     "strLedgerDef": "ENCOKLGMedServiceNanoFirstAid",
     "aSocialNew": []
+  },
+  {
+    "strName": "ENCOKLGMedServiceNanoFirstAidAlready",
+    "strTitle": "Check Active Nanorobotic First Aid Status",
+    "strDesc": "You are already benefiting from a round of active nanorobotic first aid, and cannot recieve it again until it wears off.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCOKLGMedServices",
+      "ENCOKLGMedServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCHandset",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TNanoFirstAid",
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCMedServiceNanoFirstAidAdv",
+    "strTitle": "Nanorobotic First Aid ($25k, 24hr)",
+    "strDesc": "Cost: $25,000 (24 hours)\n\nTreat injuries with a nanorobotic injection that stimulates wound healing and immune response to infection and some diseases for 24 hours.\n\n(Only options you can afford are available)",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCMedServiceNanoFirstAidAdvAlready",
+      "ENCMedServiceNanoFirstAidAdvAccept",
+      "ENCOKLGMedServices",
+      "ENCOKLGMedServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCHandset",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCTsUs": null,
+    "ShipTestUs": "AnyStation_MedicalAdv",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCMedServiceNanoFirstAidAdvAccept",
+    "strTitle": "Pay for Nanorobotic First Aid",
+    "strDesc": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCOKLGMedServices",
+      "ENCOKLGMedServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCHandset",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TNotNanoFirstAid",
+    "LootCTsUs": "CTMedServiceNanoFirstAidAdv",
+    "strLedgerDef": "ENCMedServiceNanoFirstAidAdv",
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCMedServiceNanoFirstAidAdvAlready",
+    "strTitle": "Check Active Nanorobotic First Aid Status",
+    "strDesc": "You are already benefiting from a round of active nanorobotic first aid, and cannot recieve it again until it wears off.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCOKLGMedServices",
+      "ENCOKLGMedServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCHandset",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TNanoFirstAid",
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCMedServiceAntiHypoV",
+    "strTitle": "Buy Anti-Hypovolemia Dose ($1mil)",
+    "strDesc": "Cost: $1,000,000\n\n(Voltaire Legal Strata required)\n\nPurchase an injectable dose of experimental treatment that reverses micro-gravity hypovolemia, stimulating healthy blood production.\n\nFull Course: 5 doses (Each dose lasts 72 hours)\n\n(Only options you can afford and for which you qualify are available)",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCMedServiceAntiHypoVAccept",
+      "ENCOKLGMedServices",
+      "ENCOKLGMedServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCHandset",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "LootCTsUs": null,
+    "ShipTestUs": "AnyStation_MVOL",
+    "strLedgerDef": null,
+    "aSocialNew": []
+  },
+  {
+    "strName": "ENCMedServiceAntiHypoVAccept",
+    "strTitle": "Pay for Anti-Hypovolemia Dose",
+    "strDesc": "You sign away your right to hold the provider liable for both the exorbitant prices and any potential side effects, then take your precious injector. Guard it with your life.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCOKLGMedServices",
+      "ENCOKLGMedServicesLeave"
+    ],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCHandset",
+    "nLogging": 0,
+    "bPause": true,
+    "bHumanOnly": true,
+    "bIgnoreFeelings": true,
+    "CTTestUs": "TIsMVOLStrataLegal",
+    "strLedgerDef": "ENCMedServiceAntiHypoV",
+    "aLootItms": [
+      "addus,ItmAntiHypoVPen01"
+    ]
   },
   {
     "strName": "ENCOKLGMedServiceAntiMeat",
@@ -7380,5 +8303,20 @@
     "LootCTsThem": null,
     "CTTestUs": null,
     "CTTestThem": null
+  },
+  {
+    "strName": "ENCFirstDockBCRS1",
+    "strTitle": "Continue",
+    "strDesc": "There are living agents working the crowds, too. Attractive young men and women hover at the entrance of every outlet, desperate to rope a passerby into a personality-conversion sale. The commission is low, but the alternative is starvation, so they follow you as far as you’ll let them. \n\nOne follows you a full three minutes down the concourse, hoping desperately to spritz you with a perfume bottle. You threaten to call station security; they inform you hopefully about the group discount. Disgusted, you duck behind a loading trolley piled high with water bottles and condoms, and hitch a ride.\n\nYou hop off at a part of the concourse you don’t recognise, which is indistinguishable from all the parts you do.",
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCFirstDockBCRSInfo"
+    ],
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "bIgnoreFeelings": true,
+    "bHumanOnly": true
   }
 ]

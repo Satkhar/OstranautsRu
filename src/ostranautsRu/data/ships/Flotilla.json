@@ -1,13 +1,13 @@
 [
   {
     "strName": "Flotilla",
-    "strRegID": "O-6ZHW",
+    "strRegID": "E-SMG",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 123.3393,
+    "fTimeEngaged": 97.02979,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-O-6ZHW",
+      "strID": "CO-E-SMG",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "O-6ZHW",
+      "strCondID": "E-SMG",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -32,10 +32,12 @@
         "J-QDYC",
         "B-2GB",
         "J-44AZ",
-        "O-6ZHW"
+        "O-6ZHW",
+        "E-2QH",
+        "E-SMG"
       ],
-      "strFriendlyName": "CO-O-6ZHW",
-      "strRegIDLast": "O-6ZHW",
+      "strFriendlyName": "CO-E-SMG",
+      "strRegIDLast": "E-SMG",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -1174,7 +1176,7 @@
           {
             "CondName": "StatDamage",
             "Chance": 1.0,
-            "Amount": 0.00700056591435671,
+            "Amount": 0.00800056591435671,
             "NegativeValue": false
           }
         ]
@@ -4552,44 +4554,28 @@
         ]
       },
       {
-        "strName": "ItmTrencherKungPaoChicken",
+        "strName": "ItmConduit04Loose",
         "fX": -29.5,
         "fY": -6.5,
         "fRotation": 0.0,
-        "strID": "0a2d9e82-0c27-4927-a6ba-175111b3039b",
+        "strID": "9262c96a-94b3-4dfb-b1a4-764a65831662",
         "strParentID": "2e73809c-7be7-45e4-8cdb-171334d91541"
       },
       {
-        "strName": "ItmPartsScreen01",
+        "strName": "ItmToolCrowbar01",
         "fX": -29.5,
         "fY": -6.5,
         "fRotation": 0.0,
-        "strID": "5031999f-c0c6-4468-946e-3fc4862ad413",
+        "strID": "89465b2e-18a4-4fdc-b8b7-a50af3e2fcb3",
         "strParentID": "2e73809c-7be7-45e4-8cdb-171334d91541"
       },
       {
-        "strName": "ItmHeatSink01",
+        "strName": "ItmWeaponKnuckles01",
         "fX": -29.5,
         "fY": -6.5,
         "fRotation": 0.0,
-        "strID": "a6946058-7d90-434f-8773-bec3e1e98ee7",
+        "strID": "4bfe0e64-cf49-4773-8662-ed41159fc5a3",
         "strParentID": "2e73809c-7be7-45e4-8cdb-171334d91541"
-      },
-      {
-        "strName": "ItmCigUnicornDreamBox01",
-        "fX": -29.5,
-        "fY": -6.5,
-        "fRotation": 0.0,
-        "strID": "a67a248c-94af-426b-93c6-1c83abf5b3a0",
-        "strParentID": "2e73809c-7be7-45e4-8cdb-171334d91541"
-      },
-      {
-        "strName": "ItmCigUnicornDream01",
-        "fX": -29.5,
-        "fY": -6.5,
-        "fRotation": 0.0,
-        "strID": "72d69862-ffe6-44e6-823d-29ebcacc4349",
-        "strParentID": "a67a248c-94af-426b-93c6-1c83abf5b3a0"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -5083,24 +5069,24 @@
         "fX": -31.0,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "49b798be-be21-4432-8112-be4960b88021",
+        "strID": "d34d122e-e54a-4e6e-ac23-0adb636e8ef8",
         "strSlotParentID": "d34864b1-ed3a-4c2d-8306-a86966e3e153"
       },
       {
-        "strName": "DataSNDAudioWill",
+        "strName": "DataTXTMeat03",
         "fX": -31.0,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "3de1a109-25dd-4f51-94bc-6a09ed23dc76",
-        "strParentID": "49b798be-be21-4432-8112-be4960b88021"
+        "strID": "5113ce00-8056-45d0-bc31-b9b6f0292463",
+        "strParentID": "d34d122e-e54a-4e6e-ac23-0adb636e8ef8"
       },
       {
-        "strName": "DataVIDVlog05",
+        "strName": "DataVIDFilm03",
         "fX": -31.0,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "6e734fa6-318c-4aff-85db-b9b185b9177d",
-        "strParentID": "49b798be-be21-4432-8112-be4960b88021"
+        "strID": "3be4fbb8-a085-4046-ac1d-bd9908fc27ef",
+        "strParentID": "d34d122e-e54a-4e6e-ac23-0adb636e8ef8"
       },
       {
         "strName": "ItmStationNavDmg",
@@ -6679,7 +6665,7 @@
           {
             "CondName": "StatDamage",
             "Chance": 1.0,
-            "Amount": 0.00700037966372784,
+            "Amount": 0.00800037966372784,
             "NegativeValue": false
           }
         ]
@@ -13023,166 +13009,6 @@
         "strID": "88b7622c-8d12-43fb-9607-1762ab3b8ae4"
       },
       {
-        "strName": "ItmCargoPodSpec09Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "438f014d-6291-40d3-ad56-b286aa17e687",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodSpec08Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "7a00ac5a-3dcb-4503-abd4-f806d1b69a90",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodSpec03Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "5131b3b9-636e-44c8-889f-2880ccfa24ce",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodSpec04Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "9b4c4fa2-2e80-493f-89ad-5bf276a455be",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodSpec11Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "c389838a-afaf-4b2c-ae11-a68f1053f380",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodRad03Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "9bb3d249-5256-41b7-ab8a-7340b95c4dd1",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodRad03Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "aefc95ec-06d9-4a2a-900c-c25512d5b31d",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodRad10Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "94154da4-530b-4f44-9a4d-3a93ea33988f",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodRad03Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "dfec8ea4-b99e-4e70-a92a-1d7c8f3c0e07",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodRad01Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "66fd9a94-d035-4e9b-8fe1-788d705c41c9",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodClimate09Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "91599074-e1c0-4ee4-8eee-0d969fbb83a5",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodClimate08Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "605a0cc7-ff0c-49fd-94ad-dbf84044019e",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodClimate07Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "4ebb48e0-67da-489a-acaf-4efb20824464",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodClimate07Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "5d6eceb8-744e-42b6-8f0e-e95ec6b780f2",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPodClimate11Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "11b2fa83-294f-4cdc-89b0-513bab3e75ea",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPod03Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "0205b691-7531-4a78-9ee7-983967108fb3",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPod02Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "b40ff590-78f9-4775-9155-c3d7d5e286e7",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPod09Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "183cc23c-1ef3-47d9-9022-8889341181df",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPod04Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "deec81d9-9a15-4bd1-9e82-fe4a6c2f143e",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
-        "strName": "ItmCargoPod08Loose",
-        "fX": -45.5,
-        "fY": -5.0,
-        "fRotation": 0.0,
-        "strID": "6fa81463-4866-45fa-8771-207a65550efe",
-        "strParentID": "90b2ecab-2957-4aec-9549-fe652651016b"
-      },
-      {
         "strName": "ItmKioskCargo01OFLT",
         "fX": -45.5,
         "fY": -5.0,
@@ -16494,7 +16320,7 @@
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "609b606e-dc58-48a7-a20d-6cbce62fbfed",
+        "strID": "b4bd6992-692e-4428-9957-7685d20ac50e",
         "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
       },
       {
@@ -16502,15 +16328,15 @@
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "34fb9f73-41e7-4c26-8017-b8c0e66d37d9",
-        "strParentID": "609b606e-dc58-48a7-a20d-6cbce62fbfed"
+        "strID": "2eeeeac5-407d-4448-a910-5ee4ae1b9afb",
+        "strParentID": "b4bd6992-692e-4428-9957-7685d20ac50e"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "1770e9bc-ec83-4d5a-ad77-7bbc98f087b9",
+        "strID": "f624e105-517c-422a-bb27-04cc25c50f37",
         "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
       },
       {
@@ -16518,15 +16344,15 @@
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "89e56d8d-dfac-4249-a7e8-a93d1f2a588d",
-        "strParentID": "1770e9bc-ec83-4d5a-ad77-7bbc98f087b9"
+        "strID": "5a2aaf31-c409-46d3-a5f6-4a660124b65b",
+        "strParentID": "f624e105-517c-422a-bb27-04cc25c50f37"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "013fa823-fa4c-4fd2-b5c5-bbb0794938f3",
+        "strID": "f5b3d56b-22b5-489e-9ddc-9a825897f9a2",
         "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
       },
       {
@@ -16534,15 +16360,15 @@
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "d968ccb0-7492-44d9-bc14-6982cd4001e3",
-        "strParentID": "013fa823-fa4c-4fd2-b5c5-bbb0794938f3"
+        "strID": "e140d204-876c-43df-9c32-4b186128e6e8",
+        "strParentID": "f5b3d56b-22b5-489e-9ddc-9a825897f9a2"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "97574754-46b8-4aa9-95e7-3b86e2e9fceb",
+        "strID": "7ec69270-c5ba-4081-98a4-aa05c46c49e0",
         "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
       },
       {
@@ -16550,15 +16376,15 @@
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "7fe4ef88-220f-45c7-ac32-b31ec8e6295d",
-        "strParentID": "97574754-46b8-4aa9-95e7-3b86e2e9fceb"
+        "strID": "b8df7f9a-1c6b-494c-b473-3cc826608ef4",
+        "strParentID": "7ec69270-c5ba-4081-98a4-aa05c46c49e0"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "656779e3-ccc4-4995-ba00-f6b215f5c35f",
+        "strID": "d9636aee-4aa8-43d7-8b8c-deaf063951b2",
         "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
       },
       {
@@ -16566,15 +16392,15 @@
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "ac047f42-b9f4-41f6-a856-9791704795d3",
-        "strParentID": "656779e3-ccc4-4995-ba00-f6b215f5c35f"
+        "strID": "f72ce851-0198-4a54-9a1e-81b13d9aa8d3",
+        "strParentID": "d9636aee-4aa8-43d7-8b8c-deaf063951b2"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "52fea626-a308-4f7e-8694-6fad08ffe6de",
+        "strID": "2101b986-671b-417e-8937-2e40d41ca5cb",
         "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
       },
       {
@@ -16582,15 +16408,15 @@
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "f968633d-065e-4e99-8679-b78b02995412",
-        "strParentID": "52fea626-a308-4f7e-8694-6fad08ffe6de"
+        "strID": "4cbca0cd-21dc-41d2-be17-201bef608e45",
+        "strParentID": "2101b986-671b-417e-8937-2e40d41ca5cb"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "cea95127-2bf8-40d8-b8f2-c5b63c82c2fc",
+        "strID": "879c7b9e-6777-49ae-bdbc-0e06eab184af",
         "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
       },
       {
@@ -16598,95 +16424,74 @@
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "cabe74f7-c980-48da-a477-341e080c2c07",
-        "strParentID": "cea95127-2bf8-40d8-b8f2-c5b63c82c2fc"
-      },
-      {
-        "strName": "ItmDrinkPouch01",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "f01a971b-61a1-403c-88ad-52505d9c0230",
-        "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
-      },
-      {
-        "strName": "LiquidCoffee",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "93d15104-0f1d-4c32-ab86-cedafa013789",
-        "strParentID": "f01a971b-61a1-403c-88ad-52505d9c0230"
-      },
-      {
-        "strName": "ItmDrinkPouch01",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "ba77468d-9a0a-4f50-8893-109725d0ce02",
-        "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
-      },
-      {
-        "strName": "LiquidCoffee",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "b25e4606-8d3d-409f-bc15-f31e73b24ca8",
-        "strParentID": "ba77468d-9a0a-4f50-8893-109725d0ce02"
-      },
-      {
-        "strName": "ItmDrinkPouch01",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "a85bd5c7-2391-43b2-80df-6b962f7aa258",
-        "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
-      },
-      {
-        "strName": "LiquidCoffee",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "7d282351-5279-46a7-8b57-cdf8a2e17cbf",
-        "strParentID": "a85bd5c7-2391-43b2-80df-6b962f7aa258"
-      },
-      {
-        "strName": "ItmDrinkPouch01",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "681405dc-6700-4c65-a475-e6f9e49c1c83",
-        "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
-      },
-      {
-        "strName": "LiquidCoffee",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "110ada44-8efd-47d5-932e-ba1bbe5f3c08",
-        "strParentID": "681405dc-6700-4c65-a475-e6f9e49c1c83"
-      },
-      {
-        "strName": "ItmDrinkPouch01",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "02d8e21f-6474-48df-817c-a52859829288",
-        "strParentID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
-      },
-      {
-        "strName": "LiquidCoffee",
-        "fX": -7.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "8c1c29b2-ebca-4b11-bf67-e08c64c6d69b",
-        "strParentID": "02d8e21f-6474-48df-817c-a52859829288"
+        "strID": "a8702557-3941-4182-ba3e-dc4d4af01393",
+        "strParentID": "879c7b9e-6777-49ae-bdbc-0e06eab184af"
       },
       {
         "strName": "ItmVendingMachineCoffee",
         "fX": -7.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67"
+        "strID": "a04518a4-bf3a-40f5-995c-a84f2f4c1a67",
+        "aGPMSettings": [
+          {
+            "strName": "Panel A",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUITrade/GUITrade",
+              "strFriendlyName",
+              "Trading Interface",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
+          },
+          {
+            "strName": "Trade",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUITrade/GUITrade",
+              "strFriendlyName",
+              "Trading Interface",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
+          },
+          {
+            "strName": "Trader",
+            "dictGUIPropMap": [
+              "strLoot",
+              "ItmVendingMachineCoffeeRestock",
+              "strRestockCond",
+              "IsReadyRestock",
+              "strTicker",
+              "RestockNPCTrader",
+              "strLootBuyDiscount",
+              "CONDTraderDiscountBuyKiosk",
+              "strLootSellDiscount",
+              "CONDTraderDiscountSellKioskScrap",
+              "strLootCTsBuy",
+              "TraderCTsBuyFoodKiosk",
+              "strLootCTsSell",
+              "TraderCTsSellFoodKiosk",
+              "strCTBuyLast",
+              "TNever",
+              "strCTSellLast",
+              "TIsBarterOKLGFoodKioskSell"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmBed02",
@@ -25069,1692 +24874,6 @@
         "fY": 7.5,
         "fRotation": 270.0,
         "strID": "1306386f-dc7f-4d2c-b809-6992f3bdf6b9"
-      },
-      {
-        "strName": "ItmAirPump01DmgLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f7a22dd3-f970-4e54-90ad-2cf87a012e34",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e",
-        "aGPMSettings": [
-          {
-            "strName": "Panel A",
-            "dictGUIPropMap": [
-              "strGUIPrefab",
-              "GUIAirPump",
-              "strFriendlyName",
-              "Air Pump",
-              "strGUIPrefabRight",
-              null,
-              "strGUIPrefabLeft",
-              null,
-              "strGUIPrefabUp",
-              null,
-              "strGUIPrefabDown",
-              null,
-              "strTitle",
-              "Unscrew for Pressure Sensor Input Signal",
-              "strValidCOTrigger01",
-              "TIsAlarm2",
-              "strCondMonitor01",
-              "IsReadyPumpAir",
-              "strInput01",
-              ""
-            ]
-          }
-        ]
-      },
-      {
-        "strName": "ItmRCSCluster01DmgLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "16327977-853d-4243-acc4-239474739406",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmChair02DmgLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "5a98737f-6cec-48b7-b2e2-1114ddde3106",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmAirPump01DmgLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "99e320ca-374b-43c5-8f5e-db4b2e4de808",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e",
-        "aGPMSettings": [
-          {
-            "strName": "Panel A",
-            "dictGUIPropMap": [
-              "strGUIPrefab",
-              "GUIAirPump",
-              "strFriendlyName",
-              "Air Pump",
-              "strGUIPrefabRight",
-              null,
-              "strGUIPrefabLeft",
-              null,
-              "strGUIPrefabUp",
-              null,
-              "strGUIPrefabDown",
-              null,
-              "strTitle",
-              "Unscrew for Pressure Sensor Input Signal",
-              "strValidCOTrigger01",
-              "TIsAlarm2",
-              "strCondMonitor01",
-              "IsReadyPumpAir",
-              "strInput01",
-              ""
-            ]
-          }
-        ]
-      },
-      {
-        "strName": "ItmStationNavDmgLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "0bfdff02-3532-44fd-bc3b-2e0f9786b05e",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "DataStore",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3819500b-cf86-4aed-b5b8-808760b5c714",
-        "strSlotParentID": "0bfdff02-3532-44fd-bc3b-2e0f9786b05e"
-      },
-      {
-        "strName": "DataSNDRoar",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b5922312-543b-495c-98f2-7ec7a69c7810",
-        "strParentID": "3819500b-cf86-4aed-b5b8-808760b5c714"
-      },
-      {
-        "strName": "DataSNDRoar",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b9b83f0f-6926-4fc0-92f2-5e39f3461317",
-        "strParentID": "3819500b-cf86-4aed-b5b8-808760b5c714"
-      },
-      {
-        "strName": "ItmChair02DmgLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "133dc640-4598-4ced-afae-19b64a0d73d9",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmChairStrap01DmgLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a1d4ad20-86b6-4488-9faa-4211bfd8a25c",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmDoor01ClosedDmgLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b3dd6ea7-8011-4658-825f-a92568fae18f",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "50e88350-a8bc-48de-87cf-5a66f6ba98bb",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "63dc314b-5343-47c6-8d01-507f4582356a",
-        "strParentID": "50e88350-a8bc-48de-87cf-5a66f6ba98bb"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "855802b6-2ced-4db7-8c28-a1aac799d71e",
-        "strParentID": "50e88350-a8bc-48de-87cf-5a66f6ba98bb"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "d9756b9d-c2dd-4672-b3b9-bb88fb3015c2",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "277a246a-558c-44d5-87b3-17373fea6bc0",
-        "strParentID": "d9756b9d-c2dd-4672-b3b9-bb88fb3015c2"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "8387acde-9e3e-4883-91dc-f6ab507dbe93",
-        "strParentID": "d9756b9d-c2dd-4672-b3b9-bb88fb3015c2"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "7bae044c-72a9-4c70-a6bb-fe1a465a071a",
-        "strParentID": "d9756b9d-c2dd-4672-b3b9-bb88fb3015c2"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "25531add-9d95-4240-8611-15c65a2ee345",
-        "strParentID": "d9756b9d-c2dd-4672-b3b9-bb88fb3015c2"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "50afb6fa-f94e-40bd-b559-6bee4e91bac4",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "fd234736-dda9-4df0-87ef-a314a66e1c97",
-        "strParentID": "50afb6fa-f94e-40bd-b559-6bee4e91bac4"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "edd4e1f7-d8b3-4863-b239-faf5bb0bfeb3",
-        "strParentID": "50afb6fa-f94e-40bd-b559-6bee4e91bac4"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "6e63b179-8a96-4431-a029-c385686e2e1b",
-        "strParentID": "50afb6fa-f94e-40bd-b559-6bee4e91bac4"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "ab4ea5c1-df91-4ab3-b6bd-fdbd9fd5f000",
-        "strParentID": "50afb6fa-f94e-40bd-b559-6bee4e91bac4"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b9ff42da-eb15-41d3-91c9-e5460cfc9928",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f1239052-bcf6-4af6-9344-4ba2b7d8d2a0",
-        "strParentID": "b9ff42da-eb15-41d3-91c9-e5460cfc9928"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "7d86d4ee-ec06-4315-a106-854aa8c59d05",
-        "strParentID": "b9ff42da-eb15-41d3-91c9-e5460cfc9928"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "78c2aa50-78ed-4896-b7c8-cc57122e6ff3",
-        "strParentID": "b9ff42da-eb15-41d3-91c9-e5460cfc9928"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "97049384-2bac-4615-9d59-100257141e3f",
-        "strParentID": "b9ff42da-eb15-41d3-91c9-e5460cfc9928"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3a9e2621-7cfd-474c-8cd0-b690df1af915",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "45f1116c-df18-4490-8195-ec9d3960d295",
-        "strParentID": "3a9e2621-7cfd-474c-8cd0-b690df1af915"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "4dd8ed8e-e25b-4f57-82e9-7589ee5aeb69",
-        "strParentID": "3a9e2621-7cfd-474c-8cd0-b690df1af915"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "21e4f806-c4cf-4f4a-b8ef-df43842be8bc",
-        "strParentID": "3a9e2621-7cfd-474c-8cd0-b690df1af915"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "5c349215-4ca9-4f21-a454-8366fdab8dc6",
-        "strParentID": "3a9e2621-7cfd-474c-8cd0-b690df1af915"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b72461b6-7c99-454c-b876-c8ea721bc70f",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "6879ff46-b505-4aa6-ac36-3183bb38dca5",
-        "strParentID": "b72461b6-7c99-454c-b876-c8ea721bc70f"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "d09f66db-7de7-4be8-8138-87277f55f318",
-        "strParentID": "b72461b6-7c99-454c-b876-c8ea721bc70f"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f4868bc4-d39e-4cf5-a739-24b13a298e75",
-        "strParentID": "b72461b6-7c99-454c-b876-c8ea721bc70f"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "9a3928c1-2711-4491-9a18-a4d2a2ba1e2b",
-        "strParentID": "b72461b6-7c99-454c-b876-c8ea721bc70f"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "89aae83a-f120-4a59-86f9-a01349f1599a",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "8f833815-56a2-496b-9d7a-85c9866712d0",
-        "strParentID": "89aae83a-f120-4a59-86f9-a01349f1599a"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3bd2be31-503d-4f96-b6af-19c75bee1c0c",
-        "strParentID": "89aae83a-f120-4a59-86f9-a01349f1599a"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "88d801f1-b735-424a-9948-0195edd3e5d6",
-        "strParentID": "89aae83a-f120-4a59-86f9-a01349f1599a"
-      },
-      {
-        "strName": "ItmConduit04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "148ca4d5-6fe2-4517-b1f1-e4913ceb88d9",
-        "strParentID": "89aae83a-f120-4a59-86f9-a01349f1599a"
-      },
-      {
-        "strName": "ItmConduit01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "810f872a-a2e9-4e09-8194-833a314349d3",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "008e03eb-868c-49e0-bc75-ad33fdf96e23",
-        "strParentID": "810f872a-a2e9-4e09-8194-833a314349d3"
-      },
-      {
-        "strName": "ItmConduit01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a07d54ec-1e12-490d-bdf5-6288be60bdbf",
-        "strParentID": "810f872a-a2e9-4e09-8194-833a314349d3"
-      },
-      {
-        "strName": "ItmConduit01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e14e4f2a-c88f-4822-85cb-ec49c41abdb7",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmConduit01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e1a4b0f4-af39-425c-8f04-377b07a55dbd",
-        "strParentID": "e14e4f2a-c88f-4822-85cb-ec49c41abdb7"
-      },
-      {
-        "strName": "ItmConduit01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "8f183bc3-1513-4147-884a-f67f90303214",
-        "strParentID": "e14e4f2a-c88f-4822-85cb-ec49c41abdb7"
-      },
-      {
-        "strName": "ItmConduit01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "474b246d-8c43-4444-ab45-285dff711171",
-        "strParentID": "e14e4f2a-c88f-4822-85cb-ec49c41abdb7"
-      },
-      {
-        "strName": "ItmConduit01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a881151e-de4c-401c-a919-13972c799bb7",
-        "strParentID": "e14e4f2a-c88f-4822-85cb-ec49c41abdb7"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "47597c85-6dfa-41e3-82a8-b8f3bafa9d9c",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "6c486306-3d02-485d-afc7-0ba1bbeb64d5",
-        "strParentID": "47597c85-6dfa-41e3-82a8-b8f3bafa9d9c"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e3652a15-09d2-4f69-9fd7-1dc5b8019cc8",
-        "strParentID": "47597c85-6dfa-41e3-82a8-b8f3bafa9d9c"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b6dafaf1-82fc-4f8e-a7d9-4ccbcb85cd88",
-        "strParentID": "47597c85-6dfa-41e3-82a8-b8f3bafa9d9c"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "350c5a96-b55a-40b5-8877-2fbf946912f8",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "d8ccec7b-e74f-4ae4-99c9-f62ac6a30f46",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "17d76fb0-d572-468b-81e2-a0fd0fece062",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "883e1c76-66fc-4597-a8de-7e276bc1a182",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "1f108ce7-91c9-4ed5-a3ab-cffe7f67f149",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "1fbaf2d1-8682-4e51-880d-415293d26997",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "92d1088e-041b-44f0-9c4a-cc4cdd218d32",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "dbda5abe-4d52-47e7-9d18-ec343788c309",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "662d5e49-b07b-4213-af66-b9e3b265aaba",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsElecSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3034ed00-a96d-4513-b82f-adbd6bdd1d68",
-        "strParentID": "350c5a96-b55a-40b5-8877-2fbf946912f8"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "9493f1d2-a93d-4ec1-b048-a93502e4503c",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "cb708ef2-996b-46bc-999e-8a1e1792e577",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "4475f658-5d5e-4f03-91ab-306fd3f4eb20",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f2223a24-ae6f-4cb0-a3b4-de36504a20b3",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a95f7b22-5627-4ef9-a41e-bf2c63e93db9",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "ef2369e8-cd6a-4c03-8880-9e3b156c4ff9",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "c06aa041-fcf7-4cb7-83a2-bac5af9d43ff",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "5d78515d-4c99-4801-87b5-00a32483ef72",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b7d6d1ed-6b96-458b-99c5-99f5fbd8d0cf",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "1a526a59-491c-455f-b954-dfd313b8d2b1",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "2ffd42e4-20fc-41af-8084-d6922341e9f2",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "647ec9ce-5919-44bf-8ab5-b444cd44abd8",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "fd410bb7-eaca-4c84-a03e-023706dfcf15",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "20000b31-aa8d-48e9-b1a7-e93abfe6830c",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmPartsMechSmall01",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "aca9ee66-0c9d-4f54-9bc9-21a1e7686a34",
-        "strParentID": "9493f1d2-a93d-4ec1-b048-a93502e4503c"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "9aa97797-c646-49a7-b536-e896ba5997e6",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a1ace4cd-5e54-4857-b684-596f26c2e7d0",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "fe0cdc0f-cc07-4a5e-8f6b-378b4f8fe9f4",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "ad7b02f4-2bcc-4b64-8e07-8db630eab34b",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "32fe34d2-a776-4b5f-b5a6-df8c228c69a3",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "1b1234be-694b-44b5-a4e2-642ada516f5b",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "fff93830-5ec8-444e-9d7a-bee210537c06",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "38fcb3c7-1ba3-4c0b-b8cc-cf2786ec008c",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "0028eb6e-af4a-4c91-bdfe-37cafa4cc635",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "8cd07170-9675-480a-8ed8-ac00c916a77e",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "7302bcbc-2592-4bdf-85d4-e8a16947e885",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapCarbonFiber",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "0a518177-5b90-43ef-a2ee-c1f1f5b2bd06",
-        "strParentID": "9aa97797-c646-49a7-b536-e896ba5997e6"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "ddd1ed1a-c267-411e-8caf-4ed5f393c61e",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "53fefe16-6207-4c9d-86e9-7dce6b0f9606",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "63ccc8ba-6c8b-4759-a658-e963e304b9b1",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "cd84cf55-0e47-459a-aa10-7c045c679092",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "ca9fd31f-ad25-482d-bf59-a98a505dab65",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "8ec99ff4-9f5e-4dd8-a358-532bbca047d9",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "4935aa8b-ca35-40dc-bac1-f6dd1afa7307",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "bab4a0a9-6d1a-467b-b4e5-676b2df81a7b",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e90aef0b-8f82-48c1-9f98-f728f405e56c",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "004f95d0-cd2e-40bc-8aee-59b315e626b3",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapSteel",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "89383f58-f1c3-4e3f-b608-f8d0da91286b",
-        "strParentID": "f5a051ac-b930-4e5a-bc50-5939e8fa571d"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3c51b57c-235c-4caf-a7e0-15f3b85d47e1",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "9330b2e9-abae-4ff6-bc4d-8790554d20a0",
-        "strParentID": "3c51b57c-235c-4caf-a7e0-15f3b85d47e1"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "d812d15f-a893-438d-9a30-6436c1df2d76",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b1c5b41e-d192-4074-a02f-b2e2fc12141e",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3961662c-6460-4ca1-bde8-572072c0ce44",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "7ccb4608-ed5e-4c56-aefd-c15964d05a66",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "7c7dc4fa-21b0-4266-8417-1cb4deb22943",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "929e6b98-4ee4-43dd-b7c6-b8578dcfbc4e",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "89a981c3-e635-49e0-b21d-2b132ec98eff",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "bab41d42-dd2a-40ef-a5b2-79f9b9dabd14",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "da20a559-9a4f-4d49-a324-f09a177a5f05",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "95c9d049-d9ac-41a1-bf76-2320a58e13d1",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b82a5380-06f6-4431-b6ff-13208435dc45",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b8ab1928-53b3-4679-be09-40ad0813e275",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "c1184278-2ca1-4b08-8ca8-33907d5d84ce",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "90764e7d-34da-4240-9e20-b66777f404f5",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmScrapAluminum",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e4f3bf9c-354a-4c94-b54e-ca006e7dcbc7",
-        "strParentID": "d812d15f-a893-438d-9a30-6436c1df2d76"
-      },
-      {
-        "strName": "ItmWallTSDO01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "5e9d14b4-141f-434b-97e9-86e3090a813d",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallMSSLFWhiteLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "35f126f3-4c6f-4138-bb89-7a0dc88f97eb",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallRYOB02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b94f97dc-aa8a-4114-8b3a-9be995551593",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallTSDO44Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b5963c68-3cbf-43f4-a320-8fc70919fb37",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallRYOB01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a0287578-6d3c-4864-8043-c797171ccf36",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallTSDO01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "64a6ad51-c036-4848-a667-9dc5f80bfd12",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallMSSLFWhiteLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "50a3623a-8c12-4607-a4da-4ede5f54e179",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallTSDO44Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a7ddbdaa-a0c9-43c4-aa5d-7bcdb429469b",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallVHRBLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "bbca6a43-eb36-404a-b6a5-3fe69a0879a9",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallMSSLFWhiteLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "c92132b7-bac5-4cee-b62d-549ecfbbb423",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallTSDO01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "951b6b6e-5735-4f4d-9aa8-99cc574b254e",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallVHRBLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "281b0b9e-b307-4879-b3b2-4ca3a1991801",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallVHRBLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e2610ce5-a50f-4d6e-9ad3-bbd695edaadb",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallRYOB02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3cc12313-3691-465d-8a9c-99a19b48f757",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallTSDO44Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "26b15216-1340-45fa-9671-c2751a80bc84",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallMSSLFWhiteLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "55888479-8047-4f48-8952-7ff3c26a543f",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallVHRBLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "2bc6deae-f7b9-4851-90de-d75e698633ef",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallMSSLFWhiteLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "6611e442-ec14-47df-a057-8a17e8043af3",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallRYOB02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "18dd9e62-c6ba-4172-8a84-b518fbc19578",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallVHRBLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "6ee2d030-579b-4415-82f6-a9ec28301601",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallMSSLFWhiteLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "d4d42f9a-4206-4b44-8307-eb6fd19dad0d",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallRYOB02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "dfaeed00-ecfe-4d08-a6e8-ed6a49e15de4",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmWallVHRBLoose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f1edb006-ee62-4ad5-9b48-1984b9d30f2d",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorMSSLFWhite05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "8d93b6dd-5b82-4653-8fa6-b05b6575164e",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorMSSLFWhite05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "0a196ac2-0ec4-436c-97d8-0fb90eaa2aec",
-        "strParentID": "8d93b6dd-5b82-4653-8fa6-b05b6575164e"
-      },
-      {
-        "strName": "ItmFloorMSSLFWhite03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "13318f36-d8a7-44ef-8ce1-1757c3416df0",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorMSSLFWhite01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "6b759ddf-a60d-4a82-8fdf-a571756f330b",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorMSSLFWhite01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "d0d9c615-10fe-49e2-b180-c289ad399a51",
-        "strParentID": "6b759ddf-a60d-4a82-8fdf-a571756f330b"
-      },
-      {
-        "strName": "ItmFloorMSSLFWhite02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "5958971e-4dc9-4c14-85d7-4843ed199279",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "1e3b8e66-9a28-4b07-ab96-7f8d33013c2a",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "ba42fbec-b759-431e-94c8-adcf9a325ae5",
-        "strParentID": "1e3b8e66-9a28-4b07-ab96-7f8d33013c2a"
-      },
-      {
-        "strName": "ItmFloorTSDO01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "1bcc3c1f-ec54-47de-96c4-d4279117b2a3",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "02abccc0-d7f2-42a7-839f-ee305c605414",
-        "strParentID": "1bcc3c1f-ec54-47de-96c4-d4279117b2a3"
-      },
-      {
-        "strName": "ItmFloorTSDO01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a66f81f5-c259-455f-a3d8-e8c2ef9f1e2a",
-        "strParentID": "1bcc3c1f-ec54-47de-96c4-d4279117b2a3"
-      },
-      {
-        "strName": "ItmFloorTSDO01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b5c354de-18dd-4401-be95-09a55604d818",
-        "strParentID": "1bcc3c1f-ec54-47de-96c4-d4279117b2a3"
-      },
-      {
-        "strName": "ItmFloorTSDO01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f5fb9afe-9bb9-4083-9057-b7275b66e6b8",
-        "strParentID": "1bcc3c1f-ec54-47de-96c4-d4279117b2a3"
-      },
-      {
-        "strName": "ItmFloorTSDO05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "41eacc5c-2c43-4456-a7df-591a964641b6",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "421dc72b-429e-4269-b705-ddf2f98eaa5d",
-        "strParentID": "41eacc5c-2c43-4456-a7df-591a964641b6"
-      },
-      {
-        "strName": "ItmFloorTSDO05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f97302d1-7bf8-422c-a8a4-d3c6f627e599",
-        "strParentID": "41eacc5c-2c43-4456-a7df-591a964641b6"
-      },
-      {
-        "strName": "ItmFloorTSDO05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a66a1b6d-0a5f-465f-964c-153f7ca96fcc",
-        "strParentID": "41eacc5c-2c43-4456-a7df-591a964641b6"
-      },
-      {
-        "strName": "ItmFloorTSDO05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "165286d3-0b09-42b2-be21-77ca8a798a4e",
-        "strParentID": "41eacc5c-2c43-4456-a7df-591a964641b6"
-      },
-      {
-        "strName": "ItmFloorTSDO02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "fe438d3a-edd9-48cf-ac6b-f50e130171e1",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "5d41db03-e03d-445c-815f-ff86ad05ee23",
-        "strParentID": "fe438d3a-edd9-48cf-ac6b-f50e130171e1"
-      },
-      {
-        "strName": "ItmFloorTSDO02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "c289ebbd-338b-4be7-ba3f-d39ffc1838d0",
-        "strParentID": "fe438d3a-edd9-48cf-ac6b-f50e130171e1"
-      },
-      {
-        "strName": "ItmFloorTSDO02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "ab1e7c85-4841-46d9-9c7c-8b3f22522d68",
-        "strParentID": "fe438d3a-edd9-48cf-ac6b-f50e130171e1"
-      },
-      {
-        "strName": "ItmFloorTSDO04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3f17d69d-69da-4141-8d85-c1304b004bb2",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "81204738-5b39-4f2d-b52a-ea1a0c483ff4",
-        "strParentID": "3f17d69d-69da-4141-8d85-c1304b004bb2"
-      },
-      {
-        "strName": "ItmFloorTSDO04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "203f5196-310b-4c17-9cb8-338492ae48ad",
-        "strParentID": "3f17d69d-69da-4141-8d85-c1304b004bb2"
-      },
-      {
-        "strName": "ItmFloorTSDO04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e17c8ee7-4c71-4b34-a00d-05387e72a3ea",
-        "strParentID": "3f17d69d-69da-4141-8d85-c1304b004bb2"
-      },
-      {
-        "strName": "ItmFloorTSDO46_01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "1a5ed631-eaa7-4894-8651-af1ebb1fd3ac",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO46_01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3ef533cf-a34f-401d-a0ba-c1456a5667c1",
-        "strParentID": "1a5ed631-eaa7-4894-8651-af1ebb1fd3ac"
-      },
-      {
-        "strName": "ItmFloorTSDO46_01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "176b744d-4e18-47d4-bc8a-af0739b07f4a",
-        "strParentID": "1a5ed631-eaa7-4894-8651-af1ebb1fd3ac"
-      },
-      {
-        "strName": "ItmFloorTSDO46_01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "0c56eddf-7b7b-46fb-9c3c-b5f0c4447f9f",
-        "strParentID": "1a5ed631-eaa7-4894-8651-af1ebb1fd3ac"
-      },
-      {
-        "strName": "ItmFloorTSDO46_04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "13a3bcaa-9bc0-46fb-b792-b85173004d58",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO46_04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "04df681d-e4a8-4584-81e3-6c76cf9e7945",
-        "strParentID": "13a3bcaa-9bc0-46fb-b792-b85173004d58"
-      },
-      {
-        "strName": "ItmFloorTSDO46_04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "410e4f99-24d6-4b68-a7b5-f03b8c292f04",
-        "strParentID": "13a3bcaa-9bc0-46fb-b792-b85173004d58"
-      },
-      {
-        "strName": "ItmFloorTSDO46_04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "5186ebb0-00b4-4bc8-81d0-38eb50368a71",
-        "strParentID": "13a3bcaa-9bc0-46fb-b792-b85173004d58"
-      },
-      {
-        "strName": "ItmFloorTSDO46_05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f7b4e736-3933-4b16-a149-a8eca67ef1ac",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO46_05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "2ec537e0-033e-4cfd-afe8-fe9e78574409",
-        "strParentID": "f7b4e736-3933-4b16-a149-a8eca67ef1ac"
-      },
-      {
-        "strName": "ItmFloorTSDO46_05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "9c2119e6-10d3-4d9e-b6ad-030b662c6d54",
-        "strParentID": "f7b4e736-3933-4b16-a149-a8eca67ef1ac"
-      },
-      {
-        "strName": "ItmFloorTSDO46_05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "6995ba9d-cab6-485f-990d-ce45e58dc54c",
-        "strParentID": "f7b4e736-3933-4b16-a149-a8eca67ef1ac"
-      },
-      {
-        "strName": "ItmFloorTSDO46_05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "c0d68dbc-a37a-45f0-b131-d9ef3900bf77",
-        "strParentID": "f7b4e736-3933-4b16-a149-a8eca67ef1ac"
-      },
-      {
-        "strName": "ItmFloorTSDO46_03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "4589a5c1-26a7-44bc-8192-520a3bd67f8a",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorTSDO46_03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "a6f35066-3708-4cb8-bdf6-1f53676f86ca",
-        "strParentID": "4589a5c1-26a7-44bc-8192-520a3bd67f8a"
-      },
-      {
-        "strName": "ItmFloorTSDO46_03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "53bd3fa6-1db6-40ef-95ec-a1a2247ae2d7",
-        "strParentID": "4589a5c1-26a7-44bc-8192-520a3bd67f8a"
-      },
-      {
-        "strName": "ItmFloorTSDO46_02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b90566f2-92d2-46d4-9ea3-b06f685d1cd5",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorRYOF01Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "941644eb-a479-46ee-a9ca-b6af38ea8753",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorRYOF04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "dc4cc763-ef4a-4b50-a585-4ed5a0b0c8c8",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorRYOF04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e3fa9aeb-d4c0-4a10-a030-a68400bb69ca",
-        "strParentID": "dc4cc763-ef4a-4b50-a585-4ed5a0b0c8c8"
-      },
-      {
-        "strName": "ItmFloorRYOF05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "bd02effa-95bf-4df4-a0bb-b395140d3cc3",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorRYOF05Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b563f10a-89fe-472a-be1b-a1e963b3ab83",
-        "strParentID": "bd02effa-95bf-4df4-a0bb-b395140d3cc3"
-      },
-      {
-        "strName": "ItmFloorRYOF03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "fcac8b7b-e849-483a-b115-f4dc55102f6c",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorRYOF03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "f339aade-db56-4dbc-a713-551d68594ae8",
-        "strParentID": "fcac8b7b-e849-483a-b115-f4dc55102f6c"
-      },
-      {
-        "strName": "ItmFloorRYOF03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "e57d1c4b-e914-412f-80c6-f033e5b9cc09",
-        "strParentID": "fcac8b7b-e849-483a-b115-f4dc55102f6c"
-      },
-      {
-        "strName": "ItmFloorRYOF03Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "3d4e3496-3da8-49ac-9f77-5a73ef1efda0",
-        "strParentID": "fcac8b7b-e849-483a-b115-f4dc55102f6c"
-      },
-      {
-        "strName": "ItmFloorRYOF04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "7cdf27f6-07ef-4144-b8ae-ed5bda2027e2",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorRYOF04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "324c5914-dae3-41de-ab20-e150f0ac2a5b",
-        "strParentID": "7cdf27f6-07ef-4144-b8ae-ed5bda2027e2"
-      },
-      {
-        "strName": "ItmFloorRYOF04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "1b5ead27-ff29-4287-a978-d777f010a568",
-        "strParentID": "7cdf27f6-07ef-4144-b8ae-ed5bda2027e2"
-      },
-      {
-        "strName": "ItmFloorRYOF04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "061fdf7b-56f2-4a6a-ba96-91c00ed58984",
-        "strParentID": "7cdf27f6-07ef-4144-b8ae-ed5bda2027e2"
-      },
-      {
-        "strName": "ItmFloorRYOF04Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "7b01b9ca-c1e8-484b-ac6d-256ad40fb160",
-        "strParentID": "7cdf27f6-07ef-4144-b8ae-ed5bda2027e2"
-      },
-      {
-        "strName": "ItmFloorRYOF02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "b151146b-3bc4-4fd8-a816-66855328c1b1",
-        "strParentID": "d371afbb-c8e9-4295-baf0-bb217301e70e"
-      },
-      {
-        "strName": "ItmFloorRYOF02Loose",
-        "fX": -52.0,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "78a83711-3e1d-4140-8ad1-6d74b822c296",
-        "strParentID": "b151146b-3bc4-4fd8-a816-66855328c1b1"
       },
       {
         "strName": "ItmKioskFlotillaScrap01",
@@ -40540,161 +38659,161 @@
         "fX": -60.0,
         "fY": 19.0,
         "fRotation": 0.0,
-        "strID": "30d7c238-64fa-4b3e-b422-408b96ede361"
+        "strID": "8fe3aa0a-65b2-4cda-aa8e-5736e5a2b797"
       },
       {
         "strName": "Compartment",
         "fX": -49.0,
         "fY": 17.0,
         "fRotation": 0.0,
-        "strID": "bb54afc6-b3f3-4621-9200-30d1ac84218a"
+        "strID": "d12648cf-889b-4489-b6a4-4e0fd455d802"
       },
       {
         "strName": "Compartment",
         "fX": -28.0,
         "fY": 14.0,
         "fRotation": 0.0,
-        "strID": "a071a642-b7d0-48eb-8e13-160863477786"
+        "strID": "4de9920a-946d-4d8f-a8da-e7ef1650fd5a"
       },
       {
         "strName": "Compartment",
         "fX": -3.0,
         "fY": 14.0,
         "fRotation": 0.0,
-        "strID": "8800d585-7963-4bc3-8cf0-ef25a6b3dba2"
+        "strID": "909aff4d-24a1-4723-ac14-f04e18b7c7b1"
       },
       {
         "strName": "Compartment",
         "fX": -51.0,
         "fY": 13.0,
         "fRotation": 0.0,
-        "strID": "84b1ce83-0a8e-4482-a407-5e3afc89256c"
+        "strID": "b20e1c66-597b-4a49-8253-f75c2cc25625"
       },
       {
         "strName": "Compartment",
         "fX": -29.0,
         "fY": 12.0,
         "fRotation": 0.0,
-        "strID": "b769090a-fa4b-43dd-bced-dbe94f3a0aa3"
+        "strID": "939337c8-f5bb-4366-90fe-847a651903c9"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": 9.0,
         "fRotation": 0.0,
-        "strID": "ffa31af2-b9f1-4ce6-9611-2fbc9bb0b241"
+        "strID": "eacf3004-86dc-4349-903a-c0e7770c53d3"
       },
       {
         "strName": "Compartment",
         "fX": -24.0,
         "fY": 0.0,
         "fRotation": 0.0,
-        "strID": "22403cd7-4dfb-47ee-8ec6-2ccdfac1fb53"
+        "strID": "9bcbd50d-f69f-43a9-8c0b-6b1ae2b67cb5"
       },
       {
         "strName": "Compartment",
         "fX": -32.0,
         "fY": -2.0,
         "fRotation": 0.0,
-        "strID": "61007b71-2e4e-407f-808a-68108c3409ea"
+        "strID": "bb8ec084-4d19-472b-8f5e-be219773b6d3"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": -2.0,
         "fRotation": 0.0,
-        "strID": "696e25d4-009c-45ad-beae-7a443c68815a"
+        "strID": "8141a586-d380-4586-a60f-9cb4a631baff"
       },
       {
         "strName": "Compartment",
         "fX": -54.0,
         "fY": -5.0,
         "fRotation": 0.0,
-        "strID": "51ea3968-148c-47ee-b610-f40437fb0c2d"
+        "strID": "995fd319-664e-48c1-bb2c-5f20d0912de5"
       },
       {
         "strName": "Compartment",
         "fX": 3.0,
         "fY": -8.0,
         "fRotation": 0.0,
-        "strID": "00f3d18c-a9b0-45ec-abe8-9c33ed1160da"
+        "strID": "b5c21105-57ee-4a24-aed1-5ce5beb0dfb5"
       },
       {
         "strName": "Compartment",
         "fX": -24.0,
         "fY": -19.0,
         "fRotation": 0.0,
-        "strID": "519ebe32-555d-457f-8673-c0df838b19de"
+        "strID": "95856094-c74a-4942-9997-60b4037241fb"
       },
       {
         "strName": "Compartment",
         "fX": -32.0,
         "fY": -20.0,
         "fRotation": 0.0,
-        "strID": "b1426f92-f31c-4d75-b918-54dce68593c1"
+        "strID": "0ac428c2-1269-4b69-8e61-c24df4c3ec44"
       },
       {
         "strName": "Compartment",
         "fX": 6.0,
         "fY": -23.0,
         "fRotation": 0.0,
-        "strID": "58b6b0bc-cf0f-4b78-befc-16cf12b57174"
+        "strID": "2b69983c-9fcd-4fe9-b95f-9a45f00ad384"
       },
       {
         "strName": "Compartment",
         "fX": -11.0,
         "fY": -24.0,
         "fRotation": 0.0,
-        "strID": "916eec66-85f5-403f-871f-448b28196987"
+        "strID": "9113cdf6-9eac-479c-b0db-882936af20db"
       },
       {
         "strName": "Compartment",
         "fX": -55.0,
         "fY": -25.0,
         "fRotation": 0.0,
-        "strID": "b9c61a57-2584-4da5-ab87-4c9dd643caef"
+        "strID": "42be2ab4-b8c6-48f7-a396-022d75fd2fc6"
       },
       {
         "strName": "Compartment",
         "fX": -52.0,
         "fY": -29.0,
         "fRotation": 0.0,
-        "strID": "763bb4d7-b9dd-412d-8058-f0809fa0ae70"
+        "strID": "b1e0aef6-4fa5-482c-a8e3-447d62560866"
       },
       {
         "strName": "Compartment",
         "fX": 1.0,
         "fY": -31.0,
         "fRotation": 0.0,
-        "strID": "abb2c1b9-35bc-4c36-84a8-41f45e41eb4c"
+        "strID": "50cbe3b1-2135-4dd9-a100-4329ac74f8e0"
       },
       {
         "strName": "Compartment",
         "fX": -36.0,
         "fY": -32.0,
         "fRotation": 0.0,
-        "strID": "143fa241-1b18-43f4-b2f8-953892a2c4fc"
+        "strID": "fee97806-a789-4212-8194-c256edbcd172"
       },
       {
         "strName": "Compartment",
         "fX": -25.0,
         "fY": -32.0,
         "fRotation": 0.0,
-        "strID": "cbc34cde-c808-4b03-b20f-9f1c28e1e488"
+        "strID": "983b0454-1544-42ae-845c-06575911ce88"
       },
       {
         "strName": "Compartment",
         "fX": -45.0,
         "fY": -34.0,
         "fRotation": 0.0,
-        "strID": "5d5d6c81-b681-46f0-88a2-b745314a8f28"
+        "strID": "a0835e1a-1697-4156-a7b0-752b0d922982"
       },
       {
         "strName": "Compartment",
         "fX": -42.0,
         "fY": -34.0,
         "fRotation": 0.0,
-        "strID": "af2d58df-1847-4dcb-a1ef-7953e5c1ea13"
+        "strID": "48d9571f-c248-4aa3-88e6-37ef10ddbe2a"
       }
     ],
     "aShallowPSpecs": [
@@ -40723,7 +38842,7 @@
               "strType",
               "Pspec",
               "strLoot",
-              "RandomAdult",
+              "OKLGRandomAdult",
               "strRange",
               "0",
               "strCount",
@@ -40763,7 +38882,7 @@
               "strType",
               "Pspec",
               "strLoot",
-              "RandomAdult",
+              "OKLGRandomAdult",
               "strRange",
               "1",
               "strCount",
@@ -40843,7 +38962,7 @@
               "strType",
               "Pspec",
               "strLoot",
-              "RandomAdult",
+              "OKLGRandomAdult",
               "strRange",
               "0",
               "strCount",
@@ -41103,12 +39222,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -0.0321039065236798,
-      "vPosy": -0.0468365142008541,
+      "vPosx": -0.0253131900749519,
+      "vPosy": -0.036929746344511,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -0.000272303080203483,
-      "vVelY": -0.000397264038258461,
+      "vVelX": -0.000276353973747795,
+      "vVelY": -0.000403176476068893,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -41123,70 +39242,70 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498977.3015,
-        65627498975.2967,
-        65627498973.2932,
-        65627498971.2898,
-        65627498969.2783,
-        65627498967.2777,
-        65627498965.2602,
-        65627498963.2543,
-        65627498961.2338,
-        65627498959.2301,
-        65627498957.2209,
-        65627498955.1983,
-        65627498953.1838,
-        65627498951.1815,
-        65627498949.1761,
-        65627498947.1502,
-        65627498945.1289,
-        65627498943.1273,
-        65627498941.1044,
-        65627498939.0959
+        65627498950.7996,
+        65627498948.7987,
+        65627498946.7824,
+        65627498944.779,
+        65627498942.7754,
+        65627498940.7728,
+        65627498938.7716,
+        65627498936.7614,
+        65627498934.7482,
+        65627498932.7424,
+        65627498930.7371,
+        65627498928.7336,
+        65627498926.7292,
+        65627498924.7162,
+        65627498922.7033,
+        65627498920.7032,
+        65627498918.6933,
+        65627498916.6882,
+        65627498914.6653,
+        65627498912.6609
       ],
       "aPathRecentX": [
-        -0.0320575578710421,
-        -0.0315116512561691,
-        -0.0309660819966677,
-        -0.0304205343027527,
-        -0.0298728196702309,
-        -0.029328054073148,
-        -0.0287786810515137,
-        -0.0282324603920285,
-        -0.027682276213063,
-        -0.0271366619262654,
-        -0.0265895619953165,
-        -0.0260388013180091,
-        -0.0254902311128251,
-        -0.0249450215229264,
-        -0.0243989507799278,
-        -0.0238472913716075,
-        -0.0232968785438856,
-        -0.0227518235610128,
-        -0.0222009899443356,
-        -0.0216540716641672
+        -0.0252284403807742,
+        -0.0246754974763519,
+        -0.0241182731644567,
+        -0.0235646393356612,
+        -0.0230109150311112,
+        -0.0224574900200417,
+        -0.0219044598891282,
+        -0.0213489281697101,
+        -0.0207925703884698,
+        -0.0202382625943256,
+        -0.0196840987688318,
+        -0.0191304144514386,
+        -0.0185765125938326,
+        -0.0180201982738854,
+        -0.0174639379758512,
+        -0.0169111896075647,
+        -0.0163557541956557,
+        -0.0158016334063773,
+        -0.0152425933118371,
+        -0.0146886701834829
       ],
       "aPathRecentY": [
-        -0.046768895968622,
-        -0.0459724706539528,
-        -0.0451765375083666,
-        -0.0443806358248993,
-        -0.0435815727861476,
-        -0.042786812106835,
-        -0.0419853296376629,
-        -0.0411884461620695,
-        -0.040385780292266,
-        -0.0395897814561795,
-        -0.0387916152079782,
-        -0.0379881082824686,
-        -0.0371877970453838,
-        -0.0363923886232004,
-        -0.035595723861361,
-        -0.0347909057736303,
-        -0.0339879063272535,
-        -0.0331927234618703,
-        -0.0323891101248263,
-        -0.0315912088876655
+        -0.0368061038921044,
+        -0.0359994081581912,
+        -0.035186466222155,
+        -0.034378762489514,
+        -0.0335709267605951,
+        -0.032763527674903,
+        -0.0319567046851055,
+        -0.0311462320946737,
+        -0.0303345543516981,
+        -0.0295258673620747,
+        -0.0287173904102241,
+        -0.0279096130190984,
+        -0.0271015182556724,
+        -0.0262899039189535,
+        -0.0254783683955197,
+        -0.0246719564729543,
+        -0.0238616243868244,
+        -0.0230532102210791,
+        -0.0222376192156695,
+        -0.0214294934200671
       ],
       "vAccLift": {
         "x": 0.0,
@@ -41206,11 +39325,14 @@
       "bIsNoFees": true,
       "bGrounded": false,
       "size": 1380,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "30d7c238-64fa-4b3e-b422-408b96ede361",
+        "strID": "8fe3aa0a-65b2-4cda-aa8e-5736e5a2b797",
         "bVoid": true,
         "aTiles": [
           0,
@@ -43205,7 +41327,7 @@
         "roomValue": 4202.0
       },
       {
-        "strID": "bb54afc6-b3f3-4621-9200-30d1ac84218a",
+        "strID": "d12648cf-889b-4489-b6a4-4e0fd455d802",
         "bVoid": false,
         "aTiles": [
           155,
@@ -43226,7 +41348,7 @@
         "roomValue": 132045.815185547
       },
       {
-        "strID": "a071a642-b7d0-48eb-8e13-160863477786",
+        "strID": "4de9920a-946d-4d8f-a8da-e7ef1650fd5a",
         "bVoid": false,
         "aTiles": [
           392,
@@ -43306,7 +41428,7 @@
         "roomValue": 4550.0
       },
       {
-        "strID": "8800d585-7963-4bc3-8cf0-ef25a6b3dba2",
+        "strID": "909aff4d-24a1-4723-ac14-f04e18b7c7b1",
         "bVoid": false,
         "aTiles": [
           417,
@@ -43371,7 +41493,7 @@
         "roomValue": 1170.0
       },
       {
-        "strID": "84b1ce83-0a8e-4482-a407-5e3afc89256c",
+        "strID": "b20e1c66-597b-4a49-8253-f75c2cc25625",
         "bVoid": false,
         "aTiles": [
           441,
@@ -43702,10 +41824,10 @@
           2045
         ],
         "roomSpec": "Engineering",
-        "roomValue": 53865.5661828243
+        "roomValue": 50381.0363105248
       },
       {
-        "strID": "b769090a-fa4b-43dd-bced-dbe94f3a0aa3",
+        "strID": "939337c8-f5bb-4366-90fe-847a651903c9",
         "bVoid": true,
         "aTiles": [
           535
@@ -43714,7 +41836,7 @@
         "roomValue": 80.0
       },
       {
-        "strID": "ffa31af2-b9f1-4ce6-9611-2fbc9bb0b241",
+        "strID": "eacf3004-86dc-4349-903a-c0e7770c53d3",
         "bVoid": false,
         "aTiles": [
           773,
@@ -43800,7 +41922,7 @@
         "roomValue": 44020.2600901832
       },
       {
-        "strID": "22403cd7-4dfb-47ee-8ec6-2ccdfac1fb53",
+        "strID": "9bcbd50d-f69f-43a9-8c0b-6b1ae2b67cb5",
         "bVoid": false,
         "aTiles": [
           1404,
@@ -43819,7 +41941,7 @@
         "roomValue": 23417.9212808827
       },
       {
-        "strID": "61007b71-2e4e-407f-808a-68108c3409ea",
+        "strID": "bb8ec084-4d19-472b-8f5e-be219773b6d3",
         "bVoid": false,
         "aTiles": [
           1540,
@@ -44038,7 +42160,7 @@
         "roomValue": 478517.313861271
       },
       {
-        "strID": "696e25d4-009c-45ad-beae-7a443c68815a",
+        "strID": "8141a586-d380-4586-a60f-9cb4a631baff",
         "bVoid": false,
         "aTiles": [
           1565,
@@ -44260,7 +42382,7 @@
         "roomValue": 31268.299467504
       },
       {
-        "strID": "51ea3968-148c-47ee-b610-f40437fb0c2d",
+        "strID": "995fd319-664e-48c1-bb2c-5f20d0912de5",
         "bVoid": false,
         "aTiles": [
           1734,
@@ -44311,7 +42433,7 @@
         "roomValue": 6969.0
       },
       {
-        "strID": "00f3d18c-a9b0-45ec-abe8-9c33ed1160da",
+        "strID": "b5c21105-57ee-4a24-aed1-5ce5beb0dfb5",
         "bVoid": false,
         "aTiles": [
           2007,
@@ -44340,7 +42462,7 @@
         "roomValue": 3212.0
       },
       {
-        "strID": "519ebe32-555d-457f-8673-c0df838b19de",
+        "strID": "95856094-c74a-4942-9997-60b4037241fb",
         "bVoid": false,
         "aTiles": [
           2772,
@@ -44400,7 +42522,7 @@
         "roomValue": 7490.69987243414
       },
       {
-        "strID": "b1426f92-f31c-4d75-b918-54dce68593c1",
+        "strID": "0ac428c2-1269-4b69-8e61-c24df4c3ec44",
         "bVoid": false,
         "aTiles": [
           2836,
@@ -44468,7 +42590,7 @@
         "roomValue": 89322.1593186964
       },
       {
-        "strID": "58b6b0bc-cf0f-4b78-befc-16cf12b57174",
+        "strID": "2b69983c-9fcd-4fe9-b95f-9a45f00ad384",
         "bVoid": false,
         "aTiles": [
           3090,
@@ -44576,7 +42698,7 @@
         "roomValue": 1580.0
       },
       {
-        "strID": "916eec66-85f5-403f-871f-448b28196987",
+        "strID": "9113cdf6-9eac-479c-b0db-882936af20db",
         "bVoid": false,
         "aTiles": [
           3145,
@@ -44632,7 +42754,7 @@
         "roomValue": 10987.0
       },
       {
-        "strID": "b9c61a57-2584-4da5-ab87-4c9dd643caef",
+        "strID": "42be2ab4-b8c6-48f7-a396-022d75fd2fc6",
         "bVoid": false,
         "aTiles": [
           3173,
@@ -44678,7 +42800,7 @@
         "roomValue": 12608.0
       },
       {
-        "strID": "763bb4d7-b9dd-412d-8058-f0809fa0ae70",
+        "strID": "b1e0aef6-4fa5-482c-a8e3-447d62560866",
         "bVoid": true,
         "aTiles": [
           3464,
@@ -44691,7 +42813,7 @@
         "roomValue": 0.0
       },
       {
-        "strID": "abb2c1b9-35bc-4c36-84a8-41f45e41eb4c",
+        "strID": "50cbe3b1-2135-4dd9-a100-4329ac74f8e0",
         "bVoid": true,
         "aTiles": [
           3661,
@@ -44707,7 +42829,7 @@
         "roomValue": 0.0
       },
       {
-        "strID": "143fa241-1b18-43f4-b2f8-953892a2c4fc",
+        "strID": "fee97806-a789-4212-8194-c256edbcd172",
         "bVoid": false,
         "aTiles": [
           3696,
@@ -44768,7 +42890,7 @@
         "roomValue": 922.0
       },
       {
-        "strID": "cbc34cde-c808-4b03-b20f-9f1c28e1e488",
+        "strID": "983b0454-1544-42ae-845c-06575911ce88",
         "bVoid": false,
         "aTiles": [
           3707,
@@ -44813,7 +42935,7 @@
         "roomValue": 5810.0
       },
       {
-        "strID": "5d5d6c81-b681-46f0-88a2-b745314a8f28",
+        "strID": "a0835e1a-1697-4156-a7b0-752b0d922982",
         "bVoid": false,
         "aTiles": [
           3831,
@@ -44825,7 +42947,7 @@
         "roomValue": 55752.0
       },
       {
-        "strID": "af2d58df-1847-4dcb-a1ef-7953e5c1ea13",
+        "strID": "48d9571f-c248-4aa3-88e6-37ef10ddbe2a",
         "bVoid": false,
         "aTiles": [
           3834,
@@ -44840,7 +42962,7 @@
     "aZones": [
       {
         "strName": "barterflotillabroker",
-        "strRegID": "O-6ZHW",
+        "strRegID": "E-SMG",
         "bTriggerOnOwner": false,
         "aTiles": [
           3831,
@@ -44862,7 +42984,7 @@
       },
       {
         "strName": "barterflotillaorganizer",
-        "strRegID": "O-6ZHW",
+        "strRegID": "E-SMG",
         "bTriggerOnOwner": false,
         "aTiles": [
           3834,
@@ -44884,7 +43006,7 @@
       },
       {
         "strName": "firstdockflotilla",
-        "strRegID": "O-6ZHW",
+        "strRegID": "E-SMG",
         "bTriggerOnOwner": true,
         "aTiles": [
           155,
@@ -44924,6 +43046,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "----",
     "model": "----",
     "year": "----",
@@ -44932,10 +43055,12 @@
     "designation": "----",
     "publicName": "The Flotilla",
     "dimensions": "23.04m x 20.16m",
+    "fOverrideDerelictSpawnChance": 0.0,
+    "fOverrideShipBrokerSpawnChance": 0.0,
     "aMarketConfigs": {
       "90b2ecab-2957-4aec-9549-fe652651016b": "OFLTCargoKiosk"
     },
-    "fShallowMass": 63738.9237800633,
+    "fShallowMass": 61436.8803519352,
     "fShallowRCSRemass": 0.0,
     "fShallowRCSRemassMax": 0.0,
     "fShallowFusionRemain": 9e+99,

@@ -1,13 +1,13 @@
 [
   {
     "strName": "_Chromastronauts",
-    "strRegID": "B-ZPRD",
+    "strRegID": "J-GPL",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 0.3333333,
+    "fTimeEngaged": 8.598768,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-B-EM4P",
+      "strID": "CO-J-GPL",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "B-EM4P",
+      "strCondID": "J-GPL",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,12 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "B-EM4P",
-        "B-ZPRD"
+        "B-ZPRD",
+        "M-7XL",
+        "J-GPL"
       ],
-      "strFriendlyName": "CO-B-EM4P",
-      "strRegIDLast": "B-ZPRD",
+      "strFriendlyName": "CO-J-GPL",
+      "strRegIDLast": "J-GPL",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -4277,14 +4279,60 @@
         "fX": 10.0,
         "fY": -5.0,
         "fRotation": 0.0,
-        "strID": "df8f2a7c-ee79-4a62-98fe-c23e07bd9578"
+        "strID": "df8f2a7c-ee79-4a62-98fe-c23e07bd9578",
+        "aGPMSettings": [
+          {
+            "strName": "Electrical",
+            "dictGUIPropMap": [
+              "status",
+              "true",
+              "inputConnections",
+              "",
+              "outputConnections",
+              "",
+              "signalQueue",
+              "",
+              "sendQueue",
+              "",
+              "override",
+              "true",
+              "delay",
+              "0.0",
+              "gate",
+              "0"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmLitWall1x0OrangeCustom",
         "fX": 12.0,
         "fY": -5.0,
         "fRotation": 0.0,
-        "strID": "35cfd30a-2d5f-4d8b-9e10-e966cf47cf93"
+        "strID": "35cfd30a-2d5f-4d8b-9e10-e966cf47cf93",
+        "aGPMSettings": [
+          {
+            "strName": "Electrical",
+            "dictGUIPropMap": [
+              "status",
+              "true",
+              "inputConnections",
+              "",
+              "outputConnections",
+              "",
+              "signalQueue",
+              "",
+              "sendQueue",
+              "",
+              "override",
+              "true",
+              "delay",
+              "0.0",
+              "gate",
+              "0"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmBedMedical01",
@@ -4351,7 +4399,7 @@
             "strName": "Data",
             "dictGUIPropMap": [
               "strRegID",
-              "B-ZPRD"
+              "J-GPL"
             ]
           },
           {
@@ -6646,7 +6694,7 @@
         "strID": "14b40154-03bf-4d2f-8157-dc4a14ad85c1"
       },
       {
-        "strName": "ItmAlarmTempOnB",
+        "strName": "ItmAlarmTempOnW",
         "fX": 14.0,
         "fY": -10.0,
         "fRotation": 180.0,
@@ -6725,7 +6773,7 @@
         ]
       },
       {
-        "strName": "ItmArcadeGame01",
+        "strName": "ItmArcadeGame01Off",
         "fX": 21.0,
         "fY": -6.5,
         "fRotation": 270.0,
@@ -6943,24 +6991,24 @@
         "fX": 20.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "35aee148-9857-4a8c-89ca-1334cc2abe17",
+        "strID": "31965733-3e0c-407d-aff5-18e64c1a6c8f",
         "strSlotParentID": "35c445d6-54c6-4f7a-8f85-fdf9dfa0fb20"
       },
       {
-        "strName": "DataSNDVoiceMemo",
+        "strName": "DataSNDMundane01",
         "fX": 20.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "c5784ebe-6472-42aa-b55b-58edf4293eaa",
-        "strParentID": "35aee148-9857-4a8c-89ca-1334cc2abe17"
+        "strID": "8e1d1d81-f7e1-4970-977a-6c8cd90115c9",
+        "strParentID": "31965733-3e0c-407d-aff5-18e64c1a6c8f"
       },
       {
         "strName": "DataSNDAttack02",
         "fX": 20.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "3d6facb8-9f92-4347-a44d-7074ddc84413",
-        "strParentID": "35aee148-9857-4a8c-89ca-1334cc2abe17"
+        "strID": "626e1aa8-0c24-4513-8039-e8efba94cd41",
+        "strParentID": "31965733-3e0c-407d-aff5-18e64c1a6c8f"
       },
       {
         "strName": "ItmStationNav",
@@ -7028,7 +7076,11 @@
               "NavModWarnings",
               "0.75|0.8|1|1",
               "NavModWeaponsMFD",
-              "0|0|0.25|0.4"
+              "0|0|0.25|0.4",
+              "NavModFire3x3",
+              "0.65|0.4|0.75|0.8",
+              "NavModFire2x2",
+              "0.8|0.5|0.9|0.7"
             ]
           },
           {
@@ -8092,28 +8144,120 @@
         "fX": 0.0,
         "fY": -19.0,
         "fRotation": 180.0,
-        "strID": "030053ab-56d6-4ede-a1be-ecd8bb203cdc"
+        "strID": "030053ab-56d6-4ede-a1be-ecd8bb203cdc",
+        "aGPMSettings": [
+          {
+            "strName": "Electrical",
+            "dictGUIPropMap": [
+              "status",
+              "true",
+              "inputConnections",
+              "",
+              "outputConnections",
+              "",
+              "signalQueue",
+              "",
+              "sendQueue",
+              "",
+              "override",
+              "true",
+              "delay",
+              "0.0",
+              "gate",
+              "0"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmLitWall1x0OrangeCustom",
         "fX": 5.0,
         "fY": -19.0,
         "fRotation": 180.0,
-        "strID": "8286cf4d-9541-4fc5-a886-a89ea600bbb0"
+        "strID": "8286cf4d-9541-4fc5-a886-a89ea600bbb0",
+        "aGPMSettings": [
+          {
+            "strName": "Electrical",
+            "dictGUIPropMap": [
+              "status",
+              "true",
+              "inputConnections",
+              "",
+              "outputConnections",
+              "",
+              "signalQueue",
+              "",
+              "sendQueue",
+              "",
+              "override",
+              "true",
+              "delay",
+              "0.0",
+              "gate",
+              "0"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmLitWall1x0Custom",
         "fX": 1.0,
         "fY": -19.0,
         "fRotation": 180.0,
-        "strID": "f565e36b-f3a3-4f4b-9b49-6f460b282267"
+        "strID": "f565e36b-f3a3-4f4b-9b49-6f460b282267",
+        "aGPMSettings": [
+          {
+            "strName": "Electrical",
+            "dictGUIPropMap": [
+              "status",
+              "true",
+              "inputConnections",
+              "",
+              "outputConnections",
+              "",
+              "signalQueue",
+              "",
+              "sendQueue",
+              "",
+              "override",
+              "true",
+              "delay",
+              "0.0",
+              "gate",
+              "0"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmLitWall1x0Custom",
         "fX": 4.0,
         "fY": -19.0,
         "fRotation": 180.0,
-        "strID": "08994650-0325-436b-9b7a-628e7263d79a"
+        "strID": "08994650-0325-436b-9b7a-628e7263d79a",
+        "aGPMSettings": [
+          {
+            "strName": "Electrical",
+            "dictGUIPropMap": [
+              "status",
+              "true",
+              "inputConnections",
+              "",
+              "outputConnections",
+              "",
+              "signalQueue",
+              "",
+              "sendQueue",
+              "",
+              "override",
+              "true",
+              "delay",
+              "0.0",
+              "gate",
+              "0"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmConduit01",
@@ -8362,7 +8506,30 @@
         "fX": 0.0,
         "fY": -12.0,
         "fRotation": 0.0,
-        "strID": "862088c6-f922-4e08-a09b-c8527a27817b"
+        "strID": "862088c6-f922-4e08-a09b-c8527a27817b",
+        "aGPMSettings": [
+          {
+            "strName": "Electrical",
+            "dictGUIPropMap": [
+              "status",
+              "true",
+              "inputConnections",
+              "",
+              "outputConnections",
+              "",
+              "signalQueue",
+              "",
+              "sendQueue",
+              "",
+              "override",
+              "true",
+              "delay",
+              "0.0",
+              "gate",
+              "0"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmChairStrap01",
@@ -8580,7 +8747,7 @@
             "strName": "Data",
             "dictGUIPropMap": [
               "strRegID",
-              "B-ZPRD"
+              "J-GPL"
             ]
           },
           {
@@ -8681,35 +8848,35 @@
         "fX": -4.0,
         "fY": 8.0,
         "fRotation": 0.0,
-        "strID": "9eb922ae-656e-484a-a9d6-57a6532cf962"
+        "strID": "a4b4878f-0ba2-44b0-b2c0-1fcd333768bf"
       },
       {
         "strName": "Compartment",
         "fX": -1.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "75f08e36-c5a8-4bb6-af0d-9870f7bead5a"
+        "strID": "234bd6d5-40d3-4823-8cff-8327dbdece69"
       },
       {
         "strName": "Compartment",
         "fX": 6.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "6d4c91c1-625b-4b0f-a056-f340217e0dd7"
+        "strID": "36c2e9c3-b339-461c-80dd-281cc7ce496f"
       },
       {
         "strName": "Compartment",
         "fX": -1.0,
         "fY": -5.0,
         "fRotation": 0.0,
-        "strID": "6eccf1fa-0bab-44b5-9927-0b8db32c13ef"
+        "strID": "5a7079ec-6efb-43c8-b18b-c0b0cfe1ed9f"
       },
       {
         "strName": "Compartment",
         "fX": -1.0,
         "fY": -12.0,
         "fRotation": 0.0,
-        "strID": "95ebfbe5-3da6-406f-b1d4-6dd9e8080602"
+        "strID": "833bd75a-a989-4e13-83b5-f29fe6bd3186"
       }
     ],
     "vShipPos": {
@@ -8718,12 +8885,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
-      "vPosy": -1.78815523968264e-07,
+      "vPosx": -0.000598976929172416,
+      "vPosy": -0.000873844875063424,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
-      "vVelY": -1.07289311183488e-06,
+      "vVelX": -0.00018301716005691,
+      "vVelY": -0.000267003370967725,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -8738,12 +8905,24 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4163
+        65627498862.4605,
+        65627498860.442,
+        65627498858.4413,
+        65627498856.4248,
+        65627498854.407
       ],
       "aPathRecentX": [
+        -0.000560199014798611,
+        -0.000190634578973835,
+        -2.47539033098644e-05,
+        -6.33023634748539e-06,
         -1.22571180862342e-07
       ],
       "aPathRecentY": [
+        -0.000817271852874363,
+        -0.000278115032183904,
+        -3.61127724575002e-05,
+        -9.23499957882053e-06,
         -1.78815523968264e-07
       ],
       "vAccLift": {
@@ -8762,12 +8941,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 540,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "9eb922ae-656e-484a-a9d6-57a6532cf962",
+        "strID": "a4b4878f-0ba2-44b0-b2c0-1fcd333768bf",
         "bVoid": true,
         "aTiles": [
           0,
@@ -9165,10 +9348,10 @@
           899
         ],
         "roomSpec": "Blank",
-        "roomValue": 147886.0
+        "roomValue": 181777.260742188
       },
       {
-        "strID": "75f08e36-c5a8-4bb6-af0d-9870f7bead5a",
+        "strID": "234bd6d5-40d3-4823-8cff-8327dbdece69",
         "bVoid": false,
         "aTiles": [
           153,
@@ -9219,7 +9402,7 @@
         "roomValue": 9029.0
       },
       {
-        "strID": "6d4c91c1-625b-4b0f-a056-f340217e0dd7",
+        "strID": "36c2e9c3-b339-461c-80dd-281cc7ce496f",
         "bVoid": false,
         "aTiles": [
           160,
@@ -9348,7 +9531,7 @@
         "roomValue": 39306.0
       },
       {
-        "strID": "6eccf1fa-0bab-44b5-9927-0b8db32c13ef",
+        "strID": "5a7079ec-6efb-43c8-b18b-c0b0cfe1ed9f",
         "bVoid": false,
         "aTiles": [
           393,
@@ -9493,10 +9676,10 @@
           566
         ],
         "roomSpec": "Engineering",
-        "roomValue": 177745.368973014
+        "roomValue": 187803.666750941
       },
       {
-        "strID": "95ebfbe5-3da6-406f-b1d4-6dd9e8080602",
+        "strID": "833bd75a-a989-4e13-83b5-f29fe6bd3186",
         "bVoid": false,
         "aTiles": [
           603,
@@ -9579,6 +9762,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -9594,14 +9778,14 @@
     "fFusionThrustMax": 0.0,
     "fFusionPelletMax": 0.0,
     "fLastQuotedPrice": 0.0,
-    "fEpochNextGrav": 65627498855.496,
+    "fEpochNextGrav": 65627498863.4691,
     "fBreakInMultiplier": 0.0,
     "nRCSCount": 1.0,
     "fShallowRotorStrength": 0.0,
     "nRCSDistroCount": 2,
     "fAeroCoefficient": 0.0,
     "bFusionTorch": false,
-    "strXPDR": "B-ZPRD",
+    "strXPDR": "J-GPL",
     "bXPDRAntenna": true,
     "bShipHidden": false,
     "bIsUnderConstruction": false,
@@ -9615,6 +9799,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 30,
-    "nCols": 30
+    "nCols": 30,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

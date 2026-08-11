@@ -1,13 +1,13 @@
 [
   {
     "strName": "Hand Of God",
-    "strRegID": "H-HGJZ",
+    "strRegID": "J-Y6GE",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 894.5276,
+    "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-H-T75L",
+      "strID": "CO-J-Y6GE",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "H-T75L",
+      "strCondID": "J-Y6GE",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -27,10 +27,11 @@
         "J-MBBK",
         "E-BNXV",
         "H-4B67",
-        "H-HGJZ"
+        "H-HGJZ",
+        "J-Y6GE"
       ],
-      "strFriendlyName": "CO-H-T75L",
-      "strRegIDLast": "H-HGJZ",
+      "strFriendlyName": "CO-J-Y6GE",
+      "strRegIDLast": "J-Y6GE",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -267,7 +268,7 @@
             "strName": "Data",
             "dictGUIPropMap": [
               "strRegID",
-              "H-HGJZ"
+              "J-Y6GE"
             ]
           },
           {
@@ -963,24 +964,24 @@
         "fX": 1.0,
         "fY": 0.0,
         "fRotation": 0.0,
-        "strID": "1e6d5b80-76e0-466b-82ca-b7fdcbd833d6",
+        "strID": "02679fe1-8903-4fc8-a3fb-4445b6f7f5b6",
         "strSlotParentID": "62d3972c-61b7-460f-a28c-ad72d9f83bc0"
       },
       {
-        "strName": "DataBINMergaSuspiciousGaps",
+        "strName": "DataVIDVlog06",
         "fX": 1.0,
         "fY": 0.0,
         "fRotation": 0.0,
-        "strID": "894e91e6-8fd3-4eae-9819-c0e17c7729c9",
-        "strParentID": "1e6d5b80-76e0-466b-82ca-b7fdcbd833d6"
+        "strID": "c17e25a0-f145-49fe-b0e1-a0a7f74e6e38",
+        "strParentID": "02679fe1-8903-4fc8-a3fb-4445b6f7f5b6"
       },
       {
-        "strName": "DataBINCryptoSmall",
+        "strName": "DataSNDPercussion",
         "fX": 1.0,
         "fY": 0.0,
         "fRotation": 0.0,
-        "strID": "8c57cec9-80ff-4ac5-b030-47ec710e4feb",
-        "strParentID": "1e6d5b80-76e0-466b-82ca-b7fdcbd833d6"
+        "strID": "d43ec7ee-f37e-4113-9b85-3027fd71e264",
+        "strParentID": "02679fe1-8903-4fc8-a3fb-4445b6f7f5b6"
       },
       {
         "strName": "ItmStationNav",
@@ -1048,7 +1049,11 @@
               "NavModWarnings",
               "0.75|0.8|1|1",
               "NavModWeaponsMFD",
-              "0|0|0.25|0.4"
+              "0|0|0.25|0.4",
+              "NavModFire3x3",
+              "0.65|0.4|0.75|0.8",
+              "NavModFire2x2",
+              "0.8|0.5|0.9|0.7"
             ]
           },
           {
@@ -3615,14 +3620,14 @@
         "fX": -27.0,
         "fY": 6.0,
         "fRotation": 0.0,
-        "strID": "41c92ac1-2777-412f-928d-6354ccb6cdbb"
+        "strID": "ea30ca3f-d949-4a29-8f1f-1c5d269b5374"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "2481404a-8ed3-4918-8ee2-abbda64bb046"
+        "strID": "8fbeac59-47df-4b4c-aaef-1c8b4cccb626"
       }
     ],
     "aShallowPSpecs": [
@@ -3753,12 +3758,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": 0.188864256212674,
-      "vPosy": 0.275563860333279,
+      "vPosx": -1.22571180862342e-07,
+      "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": 0.000212595160885638,
-      "vVelY": 0.000310188609681979,
+      "vVelX": -7.35427063256617e-07,
+      "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -3773,70 +3778,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627499748.1365,
-        65627499746.131,
-        65627499744.1265,
-        65627499742.1125,
-        65627499740.1046,
-        65627499738.0973,
-        65627499736.0918,
-        65627499733.9986,
-        65627499731.9881,
-        65627499729.9866,
-        65627499727.9762,
-        65627499725.968,
-        65627499723.9618,
-        65627499721.8706,
-        65627499719.8603,
-        65627499717.8441,
-        65627499715.8345,
-        65627499713.8227,
-        65627499711.8165,
-        65627499709.7212
+        65627498854.4122
       ],
       "aPathRecentX": [
-        0.188733346043141,
-        0.188306989764552,
-        0.187880843209832,
-        0.187452670789044,
-        0.187025794903294,
-        0.186599048995285,
-        0.186172671410608,
-        0.18572767582408,
-        0.185300235260347,
-        0.18487473550177,
-        0.184447310245721,
-        0.184020389689147,
-        0.183593849741257,
-        0.183149261584118,
-        0.182721870611404,
-        0.182293226371517,
-        0.181866003242922,
-        0.181438314872499,
-        0.181011804893868,
-        0.180566325175146
+        -1.22571180862342e-07
       ],
       "aPathRecentY": [
-        0.275372854840438,
-        0.274750776422783,
-        0.274129004004359,
-        0.273504275730417,
-        0.272881439175924,
-        0.272258792266459,
-        0.271636682761993,
-        0.270987408518287,
-        0.270363748066028,
-        0.269742919360505,
-        0.269119281243041,
-        0.268496379511239,
-        0.267874033109474,
-        0.267225353328761,
-        0.266601765232661,
-        0.265976348547423,
-        0.265353005345579,
-        0.264728983329057,
-        0.264106680654171,
-        0.263456700033651
+        -1.78815523968264e-07
       ],
       "vAccLift": {
         "x": 0.0,
@@ -3854,12 +3802,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 1080,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "41c92ac1-2777-412f-928d-6354ccb6cdbb",
+        "strID": "ea30ca3f-d949-4a29-8f1f-1c5d269b5374",
         "bVoid": true,
         "aTiles": [
           0,
@@ -4512,7 +4464,7 @@
         "roomValue": 1598915.0
       },
       {
-        "strID": "2481404a-8ed3-4918-8ee2-abbda64bb046",
+        "strID": "8fbeac59-47df-4b4c-aaef-1c8b4cccb626",
         "bVoid": false,
         "aTiles": [
           198,
@@ -4564,6 +4516,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "Custom",
     "model": "Hand of God",
     "year": "2068",
@@ -4589,7 +4542,7 @@
       "202dfa19-53a7-46a0-8ebb-2a7472477779"
     ],
     "bFusionTorch": false,
-    "strXPDR": "H-HGJZ",
+    "strXPDR": "J-Y6GE",
     "bXPDRAntenna": true,
     "bShipHidden": false,
     "bIsUnderConstruction": false,
@@ -4604,6 +4557,7 @@
     "nInitConstructionProgress": 0,
     "nRows": 13,
     "nCols": 57,
-    "nGridRotation": 0
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

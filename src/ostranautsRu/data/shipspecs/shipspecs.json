@@ -37,7 +37,12 @@
     "nMultiplePortsAvailable": 1,
     "nMultiplePortsTotal": 1,
     "nCanDockAnyWhere": 1,
-    "nCanDockSelectedPort": 1
+    "nCanDockSelectedPort": 1,
+    "strCTTest": "TIsNotTutorialDerelict"
+  },
+  {
+    "strName": "IsBlockader",
+    "strCTTest": "TIsBlockader"
   },
   {
     "strName": "IsInCombatWithOther",
@@ -160,6 +165,16 @@
     "nIsStation": 1
   },
   {
+    "strName": "MVOL",
+    "strLootRegIDs": "TXTMVOL",
+    "nIsStationOrHidden": 1
+  },
+  {
+    "strName": "AnyStation_MVOL",
+    "strLootATCRegions": "TXTMVOL",
+    "nIsStationOrHidden": 1
+  },
+  {
     "strName": "OKLG_BIZ",
     "strLootRegIDs": "TXTOKLG_BIZ"
   },
@@ -257,6 +272,11 @@
     "nIsStationOrHidden": 1
   },
   {
+    "strName": "AnyStation_MedicalAdv",
+    "strLootATCRegions": "TXTStationsMedicalAdv",
+    "nIsStationOrHidden": 1
+  },
+  {
     "strName": "AnyStation_OKLG",
     "strLootATCRegions": "TXTOKLG",
     "nIsStationOrHidden": 1
@@ -290,6 +310,42 @@
   {
     "strName": "AnyShip_BCRS",
     "strLootRegIDs": "TXTBCRSMainStations"
+  },
+  {
+    "strName": "AnyShip_EJDR",
+    "strLootRegIDs": "TXTEJDRMainStations"
+  },
+  {
+    "strName": "AnyShip_HQCH",
+    "strLootRegIDs": "TXTHQCHMainStations"
+  },
+  {
+    "strName": "AnyShip_JATL",
+    "strLootRegIDs": "TXTJATLMainStations"
+  },
+  {
+    "strName": "AnyShip_JFTS",
+    "strLootRegIDs": "TXTJFTSMainStations"
+  },
+  {
+    "strName": "AnyShip_MHNG",
+    "strLootRegIDs": "TXTMHNGMainStations"
+  },
+  {
+    "strName": "AnyShip_MTRS",
+    "strLootRegIDs": "TXTMTRSMainStations"
+  },
+  {
+    "strName": "AnyShip_MSUZ",
+    "strLootRegIDs": "TXTMSUZMainStations"
+  },
+  {
+    "strName": "AnyShip_MVOL",
+    "strLootRegIDs": "TXTMVOLMainStations"
+  },
+  {
+    "strName": "AnyShip_SVIR",
+    "strLootRegIDs": "TXTSVIRMainStations"
   },
   {
     "strName": "AnyShip_OKLG",
@@ -338,5 +394,55 @@
     "aFactions": [
       "[us]"
     ]
+  },
+  {
+    "strName": "EJDR",
+    "strLootRegIDs": "TXTEJDR",
+    "nIsStation": 1
+  },
+  {
+    "strName": "HQCH",
+    "strLootRegIDs": "TXTHQCH",
+    "nIsStation": 1
+  },
+  {
+    "strName": "JFTS",
+    "strLootRegIDs": "TXTJFTS",
+    "nIsStation": 1
+  },
+  {
+    "strName": "JPTN",
+    "strLootRegIDs": "TXTJPTN",
+    "nIsStation": 1
+  },
+  {
+    "strName": "MHNG",
+    "strLootRegIDs": "TXTMHNG",
+    "nIsStation": 1
+  },
+  {
+    "strName": "MLAB",
+    "strLootRegIDs": "TXTMLAB",
+    "nIsStation": 1
+  },
+  {
+    "strName": "MSUZ",
+    "strLootRegIDs": "TXTMSUZ",
+    "nIsStation": 1
+  },
+  {
+    "strName": "MTRS",
+    "strLootRegIDs": "TXTMTRS",
+    "nIsStation": 1
+  },
+  {
+    "strName": "MVOL",
+    "strLootRegIDs": "TXTMVOL",
+    "nIsStation": 1
+  },
+  {
+    "strName": "BPAL",
+    "strLootRegIDs": "TXTBPAL",
+    "nIsStation": 1
   }
 ]

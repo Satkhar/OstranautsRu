@@ -1,13 +1,13 @@
 [
   {
     "strName": "Venus Club",
-    "strRegID": "E-37PE",
+    "strRegID": "E-RCE2",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 153.5553,
+    "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-E-37PE",
+      "strID": "CO-E-RCE2",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "E-37PE",
+      "strCondID": "E-RCE2",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -27,10 +27,11 @@
         "H-BMF",
         "H-F14M",
         "M-NSM3",
-        "E-37PE"
+        "E-37PE",
+        "E-RCE2"
       ],
-      "strFriendlyName": "CO-E-37PE",
-      "strRegIDLast": "E-37PE",
+      "strFriendlyName": "CO-E-RCE2",
+      "strRegIDLast": "E-RCE2",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -15999,7 +16000,7 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "f942566a-7fca-4777-944d-a437c7d09613",
+        "strID": "174bf0f2-2508-418a-8008-35ff4c961680",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16007,15 +16008,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "6489427c-1760-4b6e-9552-d13f32a1e35e",
-        "strParentID": "f942566a-7fca-4777-944d-a437c7d09613"
+        "strID": "bcf93eeb-2a38-42a1-8699-daa754b478f2",
+        "strParentID": "174bf0f2-2508-418a-8008-35ff4c961680"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "ef44cbb5-29ef-423a-b72d-622d48992599",
+        "strID": "985ebba6-7bc2-4d33-8709-78ac4f2ded61",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16023,15 +16024,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "1d7fee93-e08c-4711-89bf-755017f26178",
-        "strParentID": "ef44cbb5-29ef-423a-b72d-622d48992599"
+        "strID": "1bb00a0e-f0ce-4f68-aeb0-4a5fa36cd3a4",
+        "strParentID": "985ebba6-7bc2-4d33-8709-78ac4f2ded61"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "acfd15e4-90aa-497a-9f17-e74f9a0361dc",
+        "strID": "4e1fad3a-dbdd-4568-94fc-a8767405f516",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16039,15 +16040,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "182d9030-d6da-49b7-87a7-5c96c97cffde",
-        "strParentID": "acfd15e4-90aa-497a-9f17-e74f9a0361dc"
+        "strID": "464220ab-49d7-4587-87eb-d8d63678cd99",
+        "strParentID": "4e1fad3a-dbdd-4568-94fc-a8767405f516"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "9b873dd2-d21f-4768-afff-1fc621022ce2",
+        "strID": "b2c5b4f4-b93c-42b6-a504-b6fab5d5b4df",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16055,15 +16056,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "e71e8373-c37f-4147-b638-390e1bf01541",
-        "strParentID": "9b873dd2-d21f-4768-afff-1fc621022ce2"
+        "strID": "13bc672a-fff9-4751-89ae-b647ed46e090",
+        "strParentID": "b2c5b4f4-b93c-42b6-a504-b6fab5d5b4df"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "4ae74e3c-f4da-4e35-9a84-4e79eae5564d",
+        "strID": "ac40787f-df1c-40e8-ac09-ebbfc0e983e1",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16071,15 +16072,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "063b117f-53cc-4840-9f1f-cad2f9f73a28",
-        "strParentID": "4ae74e3c-f4da-4e35-9a84-4e79eae5564d"
+        "strID": "720faadf-d301-4036-b62e-9d08b75cda61",
+        "strParentID": "ac40787f-df1c-40e8-ac09-ebbfc0e983e1"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "932e1af6-2149-4901-87c7-4529a031d42d",
+        "strID": "aef77ddc-5dd1-4d0d-9db7-d3b45749e4ef",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16087,15 +16088,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "48df6456-be62-486e-9334-3e9ef893f3c0",
-        "strParentID": "932e1af6-2149-4901-87c7-4529a031d42d"
+        "strID": "2b72c0c4-c47c-417f-92ba-2906d4dc7932",
+        "strParentID": "aef77ddc-5dd1-4d0d-9db7-d3b45749e4ef"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "72037185-4da2-44fd-b745-c95ef173e65c",
+        "strID": "0b5ca160-d6e6-45e7-96dc-6e3cf8fcaea3",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16103,15 +16104,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "2639818d-f0bf-45ae-aa38-5b659a74ecbe",
-        "strParentID": "72037185-4da2-44fd-b745-c95ef173e65c"
+        "strID": "d00bcc5a-f504-4d20-97dc-218157ecab0d",
+        "strParentID": "0b5ca160-d6e6-45e7-96dc-6e3cf8fcaea3"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "22a17629-6423-4231-b858-e8a70549e631",
+        "strID": "0c4b278a-d301-4d6d-9fc5-4bffdce6fc8d",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16119,15 +16120,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "68fd8d60-060b-47e9-9f5a-b9bdabd89df5",
-        "strParentID": "22a17629-6423-4231-b858-e8a70549e631"
+        "strID": "2d2663fb-32d2-4da4-8c50-fe01df1faae7",
+        "strParentID": "0c4b278a-d301-4d6d-9fc5-4bffdce6fc8d"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "b25e9bfa-b211-4cee-ad60-e75a90cec3cc",
+        "strID": "85f72ce5-aadd-430a-a0a5-09a1814e2d17",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16135,15 +16136,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "7264d466-5504-4618-bb8a-08abb815b845",
-        "strParentID": "b25e9bfa-b211-4cee-ad60-e75a90cec3cc"
+        "strID": "8a5d577c-1c65-4126-8db0-8ed37a203f77",
+        "strParentID": "85f72ce5-aadd-430a-a0a5-09a1814e2d17"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "105b0e42-69ce-4855-90a2-b32dc0834bab",
+        "strID": "1ad3c07f-9e8d-41aa-91d2-7c7a651e8b2f",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16151,15 +16152,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "2dfa81ed-9741-43b1-8762-db830630aae7",
-        "strParentID": "105b0e42-69ce-4855-90a2-b32dc0834bab"
+        "strID": "746a7f31-c9f1-405d-9367-486504c10f62",
+        "strParentID": "1ad3c07f-9e8d-41aa-91d2-7c7a651e8b2f"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "1e088ad4-124b-4bb6-b11f-fb8ed147d53b",
+        "strID": "9e15dd68-e626-4d76-a8fb-95406f8c9d38",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16167,15 +16168,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "429a4a99-6e52-45c1-9ec2-9e8a15ff11f5",
-        "strParentID": "1e088ad4-124b-4bb6-b11f-fb8ed147d53b"
+        "strID": "7f2fb9a8-d861-49b3-93b1-0c455269bb2f",
+        "strParentID": "9e15dd68-e626-4d76-a8fb-95406f8c9d38"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "88e00fc6-541b-4996-9c4f-906fbd7da40c",
+        "strID": "bca3ae24-5340-4c29-9ffe-2622f615882c",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16183,15 +16184,15 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "830a991e-5486-4744-bb58-8735a611129f",
-        "strParentID": "88e00fc6-541b-4996-9c4f-906fbd7da40c"
+        "strID": "76fe0a88-4e01-4bfa-8406-77697b2387bd",
+        "strParentID": "bca3ae24-5340-4c29-9ffe-2622f615882c"
       },
       {
         "strName": "ItmDrinkPouch01",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "0046e21a-5800-48c6-8136-9d85ceb40750",
+        "strID": "df56d9d3-ad91-4ee5-a7b0-8634fe88a6c0",
         "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
       },
       {
@@ -16199,15 +16200,106 @@
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 0.0,
-        "strID": "9a4066ef-e55b-48ab-966b-c3e8630d99b0",
-        "strParentID": "0046e21a-5800-48c6-8136-9d85ceb40750"
+        "strID": "bd8b2b9b-b5cd-421b-8e21-f62a8d716374",
+        "strParentID": "df56d9d3-ad91-4ee5-a7b0-8634fe88a6c0"
+      },
+      {
+        "strName": "ItmDrinkPouch01",
+        "fX": 0.5000002,
+        "fY": -15.5,
+        "fRotation": 0.0,
+        "strID": "c6f82391-3bde-402d-86f5-97895bc13cc2",
+        "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
+      },
+      {
+        "strName": "LiquidCoffee",
+        "fX": 0.5000002,
+        "fY": -15.5,
+        "fRotation": 0.0,
+        "strID": "5e967b03-41c6-4268-8cfa-91b02557b86e",
+        "strParentID": "c6f82391-3bde-402d-86f5-97895bc13cc2"
+      },
+      {
+        "strName": "ItmDrinkPouch01",
+        "fX": 0.5000002,
+        "fY": -15.5,
+        "fRotation": 0.0,
+        "strID": "a228eb3c-da06-4977-9b4a-f0824a536755",
+        "strParentID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
+      },
+      {
+        "strName": "LiquidCoffee",
+        "fX": 0.5000002,
+        "fY": -15.5,
+        "fRotation": 0.0,
+        "strID": "5b07b249-f473-4e6b-a0cf-4600be041678",
+        "strParentID": "a228eb3c-da06-4977-9b4a-f0824a536755"
       },
       {
         "strName": "ItmVendingMachineCoffee",
         "fX": 0.5000002,
         "fY": -15.5,
         "fRotation": 90.0,
-        "strID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9"
+        "strID": "a18e7fec-fd29-4876-b7ab-b8cb1045a4b9",
+        "aGPMSettings": [
+          {
+            "strName": "Panel A",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUITrade/GUITrade",
+              "strFriendlyName",
+              "Trading Interface",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
+          },
+          {
+            "strName": "Trade",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUITrade/GUITrade",
+              "strFriendlyName",
+              "Trading Interface",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
+          },
+          {
+            "strName": "Trader",
+            "dictGUIPropMap": [
+              "strLoot",
+              "ItmVendingMachineCoffeeRestock",
+              "strRestockCond",
+              "IsReadyRestock",
+              "strTicker",
+              "RestockNPCTrader",
+              "strLootBuyDiscount",
+              "CONDTraderDiscountBuyKiosk",
+              "strLootSellDiscount",
+              "CONDTraderDiscountSellKioskScrap",
+              "strLootCTsBuy",
+              "TraderCTsBuyFoodKiosk",
+              "strLootCTsSell",
+              "TraderCTsSellFoodKiosk",
+              "strCTBuyLast",
+              "TNever",
+              "strCTSellLast",
+              "TIsBarterOKLGFoodKioskSell"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmFloorWood01",
@@ -18141,38 +18233,6 @@
         "strID": "b439b27d-28ba-4311-80c2-4d6aa922c0d3"
       },
       {
-        "strName": "LiquidWater",
-        "fX": 3.0,
-        "fY": -21.5,
-        "fRotation": 0.0,
-        "strID": "1d2d2a41-c40d-4a27-8848-117bfce64139",
-        "strParentID": "caf9b7b0-1e57-44cf-b05f-8b967420cd40"
-      },
-      {
-        "strName": "LiquidWater",
-        "fX": 3.0,
-        "fY": -21.5,
-        "fRotation": 0.0,
-        "strID": "1052996b-aa1a-4826-9ace-2436529283c6",
-        "strParentID": "1d2d2a41-c40d-4a27-8848-117bfce64139"
-      },
-      {
-        "strName": "LiquidWater",
-        "fX": 3.0,
-        "fY": -21.5,
-        "fRotation": 0.0,
-        "strID": "677745bb-0b01-4e24-ba30-4686e2373218",
-        "strParentID": "caf9b7b0-1e57-44cf-b05f-8b967420cd40"
-      },
-      {
-        "strName": "LiquidWater",
-        "fX": 3.0,
-        "fY": -21.5,
-        "fRotation": 0.0,
-        "strID": "d4f196cc-a4bc-4651-945a-cb813dcb8ee6",
-        "strParentID": "677745bb-0b01-4e24-ba30-4686e2373218"
-      },
-      {
         "strName": "ItmSink01Station",
         "fX": 3.0,
         "fY": -21.5,
@@ -19831,6 +19891,23 @@
               null,
               "strGUIPrefabLeft",
               null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
+          },
+          {
+            "strName": "Panel Right",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIJobs/GUIBounties",
+              "strFriendlyName",
+              "Bounty Board",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              "Panel A",
               "strGUIPrefabUp",
               null,
               "strGUIPrefabDown",
@@ -25726,30 +25803,6 @@
         "fY": -9.0,
         "fRotation": 0.0,
         "strID": "17629585-dcd9-47cd-84c2-1fe554e20a88"
-      },
-      {
-        "strName": "LiquidWater",
-        "fX": 1.788139e-07,
-        "fY": -0.5000002,
-        "fRotation": 0.0,
-        "strID": "54fc2254-b726-4dba-8dd2-76c8733b7a31",
-        "strParentID": "fc0268b1-81a1-4d04-82f2-63c4fd151312"
-      },
-      {
-        "strName": "LiquidWater",
-        "fX": 1.788139e-07,
-        "fY": -0.5000002,
-        "fRotation": 0.0,
-        "strID": "4b977e66-2e36-4d2e-9220-8abf2b6db0d9",
-        "strParentID": "fc0268b1-81a1-4d04-82f2-63c4fd151312"
-      },
-      {
-        "strName": "LiquidWater",
-        "fX": 1.788139e-07,
-        "fY": -0.5000002,
-        "fRotation": 0.0,
-        "strID": "6ee1cc60-b651-4611-a055-ffedab05bf7a",
-        "strParentID": "4b977e66-2e36-4d2e-9220-8abf2b6db0d9"
       },
       {
         "strName": "ItmSink01Station",
@@ -31711,63 +31764,63 @@
         "fX": -42.0,
         "fY": 35.0,
         "fRotation": 0.0,
-        "strID": "c798b1cc-004f-4f3d-b588-5bc7ab2ee589"
+        "strID": "dc12945f-eb8a-4c7a-a30a-384e0e5d2828"
       },
       {
         "strName": "Compartment",
         "fX": 5.0,
         "fY": 33.0,
         "fRotation": 0.0,
-        "strID": "e9a69b39-77b7-40b8-9211-8af2168bdfe7"
+        "strID": "f6f6bd9b-643a-44dd-bbbe-7110b29b70b8"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 31.0,
         "fRotation": 0.0,
-        "strID": "7d6ed6f6-112a-4b60-99c8-b0c27dca641f"
+        "strID": "608ee134-af57-48c1-8894-36617582ec08"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 27.0,
         "fRotation": 0.0,
-        "strID": "b35950ce-4b8c-49aa-b055-0a2b643d3033"
+        "strID": "93951dfd-19ba-4230-82cd-f1cbd1850523"
       },
       {
         "strName": "Compartment",
         "fX": 16.0,
         "fY": 22.0,
         "fRotation": 0.0,
-        "strID": "d7eab934-09ce-4d92-84de-375d2df14d32"
+        "strID": "5b167903-5cea-4f38-bd26-c887d08d13ca"
       },
       {
         "strName": "Compartment",
         "fX": -27.0,
         "fY": 20.0,
         "fRotation": 0.0,
-        "strID": "8b7fd7e8-26f1-4dec-8c20-bb119e64d0cd"
+        "strID": "1d5d7645-fbaf-4d79-b85a-a667db676ec9"
       },
       {
         "strName": "Compartment",
         "fX": 3.0,
         "fY": -16.0,
         "fRotation": 0.0,
-        "strID": "9899b9e4-d41a-4790-acf4-43eb3bc09cdd"
+        "strID": "4f098aa6-7af7-4eee-b89e-2e6ffd02bf69"
       },
       {
         "strName": "Compartment",
         "fX": -5.0,
         "fY": -18.0,
         "fRotation": 0.0,
-        "strID": "5ba25188-2e32-4cf6-91a7-294e605e3970"
+        "strID": "d1994ebe-8940-4242-a479-486142127788"
       },
       {
         "strName": "Compartment",
         "fX": -5.0,
         "fY": -25.0,
         "fRotation": 0.0,
-        "strID": "daf67237-4efb-4efa-b286-a0c422ccc90e"
+        "strID": "910ffb31-b6f7-4abd-9669-6e6213092d37"
       }
     ],
     "aShallowPSpecs": [
@@ -32128,12 +32181,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -0.817091682296226,
-      "vPosy": -1.19674212652197,
+      "vPosx": -1.2257116823047e-07,
+      "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -0.00552945155183454,
-      "vVelY": -0.00809863761918765,
+      "vVelX": -7.3542698746539e-07,
+      "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -32148,70 +32201,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627499007.4133,
-        65627499005.3956,
-        65627499003.3948,
-        65627499001.3855,
-        65627498999.3782,
-        65627498997.3698,
-        65627498995.3692,
-        65627498993.3655,
-        65627498991.3474,
-        65627498989.3273,
-        65627498987.3161,
-        65627498985.3021,
-        65627498983.2732,
-        65627498981.2712,
-        65627498979.2543,
-        65627498977.2529,
-        65627498975.2402,
-        65627498973.2275,
-        65627498971.2171,
-        65627498969.182
+        65627498854.4198
       ],
       "aPathRecentX": [
-        -0.815629745630187,
-        -0.80447301822138,
-        -0.793409765688739,
-        -0.782299404990826,
-        -0.771199863149525,
-        -0.760094449029686,
-        -0.749032394688568,
-        -0.73795315810567,
-        -0.726794289202813,
-        -0.715624121892595,
-        -0.704503071631264,
-        -0.693367105085036,
-        -0.682148170261798,
-        -0.671078311679204,
-        -0.659925818221673,
-        -0.648858595462964,
-        -0.637730177804333,
-        -0.626601011934976,
-        -0.61548467551047,
-        -0.604231195397218
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
-        -1.19460092044222,
-        -1.17826036813735,
-        -1.16205672256572,
-        -1.14578408064683,
-        -1.12952728442228,
-        -1.11326188744313,
-        -1.09705999678676,
-        -1.08083294038867,
-        -1.06448925157305,
-        -1.04812901469546,
-        -1.03184071644978,
-        -1.01553057126597,
-        -0.999098907699523,
-        -0.982885586664758,
-        -0.966551235560273,
-        -0.950341775049877,
-        -0.934042686243805,
-        -0.917742501580852,
-        -0.901461107393542,
-        -0.884978847527873
+        -1.78815523968264e-07
       ],
       "vAccLift": {
         "x": 0.0,
@@ -32229,12 +32225,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 1280,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "c798b1cc-004f-4f3d-b588-5bc7ab2ee589",
+        "strID": "dc12945f-eb8a-4c7a-a30a-384e0e5d2828",
         "bVoid": true,
         "aTiles": [
           0,
@@ -33987,7 +33987,7 @@
         "roomValue": 552.0
       },
       {
-        "strID": "e9a69b39-77b7-40b8-9211-8af2168bdfe7",
+        "strID": "f6f6bd9b-643a-44dd-bbbe-7110b29b70b8",
         "bVoid": false,
         "aTiles": [
           181,
@@ -35795,10 +35795,10 @@
           4137
         ],
         "roomSpec": "Engineering",
-        "roomValue": 1000502.98376252
+        "roomValue": 1000502.98296154
       },
       {
-        "strID": "7d6ed6f6-112a-4b60-99c8-b0c27dca641f",
+        "strID": "608ee134-af57-48c1-8894-36617582ec08",
         "bVoid": false,
         "aTiles": [
           310,
@@ -35815,7 +35815,7 @@
         "roomValue": 144255.0
       },
       {
-        "strID": "b35950ce-4b8c-49aa-b055-0a2b643d3033",
+        "strID": "93951dfd-19ba-4230-82cd-f1cbd1850523",
         "bVoid": false,
         "aTiles": [
           578,
@@ -35838,7 +35838,7 @@
         "roomValue": 1505.0
       },
       {
-        "strID": "d7eab934-09ce-4d92-84de-375d2df14d32",
+        "strID": "5b167903-5cea-4f38-bd26-c887d08d13ca",
         "bVoid": false,
         "aTiles": [
           929,
@@ -35875,10 +35875,10 @@
           1397
         ],
         "roomSpec": "Engineering",
-        "roomValue": 52142.2970612407
+        "roomValue": 42083.9992833138
       },
       {
-        "strID": "8b7fd7e8-26f1-4dec-8c20-bb119e64d0cd",
+        "strID": "1d5d7645-fbaf-4d79-b85a-a667db676ec9",
         "bVoid": false,
         "aTiles": [
           1020,
@@ -35962,7 +35962,7 @@
         "roomValue": 7220.0
       },
       {
-        "strID": "9899b9e4-d41a-4790-acf4-43eb3bc09cdd",
+        "strID": "4f098aa6-7af7-4eee-b89e-2e6ffd02bf69",
         "bVoid": false,
         "aTiles": [
           3462,
@@ -36015,10 +36015,10 @@
           3991
         ],
         "roomSpec": "Engineering",
-        "roomValue": 43966.3600911011
+        "roomValue": 36058.3993859291
       },
       {
-        "strID": "5ba25188-2e32-4cf6-91a7-294e605e3970",
+        "strID": "d1994ebe-8940-4242-a479-486142127788",
         "bVoid": false,
         "aTiles": [
           3588,
@@ -36037,7 +36037,7 @@
         "roomValue": 5424.0
       },
       {
-        "strID": "daf67237-4efb-4efa-b286-a0c422ccc90e",
+        "strID": "910ffb31-b6f7-4abd-9669-6e6213092d37",
         "bVoid": false,
         "aTiles": [
           4057,
@@ -36066,6 +36066,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -36074,7 +36075,7 @@
     "designation": "Night Club",
     "publicName": "Sol Vermelho Lounge",
     "dimensions": "21.44m x 20.48m",
-    "fShallowMass": 27788.567,
+    "fShallowMass": 27788.005,
     "fShallowRCSRemass": 0.0,
     "fShallowRCSRemassMax": 0.0,
     "fShallowFusionRemain": 0.0,

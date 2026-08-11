@@ -1,13 +1,13 @@
 [
   {
     "strName": "Kiosk Room",
-    "strRegID": "O-K0MK",
+    "strRegID": "B-63H",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-H-F2U",
+      "strID": "CO-B-63H",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "H-F2U",
+      "strCondID": "B-63H",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,11 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "M-XKLVL",
-        "O-K0MK"
+        "O-K0MK",
+        "B-63H"
       ],
-      "strFriendlyName": "CO-H-F2U",
-      "strRegIDLast": "O-K0MK",
+      "strFriendlyName": "CO-B-63H",
+      "strRegIDLast": "B-63H",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -3704,6 +3705,23 @@
               "strGUIPrefabDown",
               null
             ]
+          },
+          {
+            "strName": "Panel Right",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIJobs/GUIBounties",
+              "strFriendlyName",
+              "Bounty Board",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              "Panel A",
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
           }
         ]
       },
@@ -5064,14 +5082,14 @@
         "fX": -12.0,
         "fY": 10.0,
         "fRotation": 0.0,
-        "strID": "cd64cb9e-4543-410b-98fb-d05f4db3d5ea"
+        "strID": "3a66f7cc-480c-4686-a82d-f4cc2efc1824"
       },
       {
         "strName": "Compartment",
         "fX": -10.0,
         "fY": 8.0,
         "fRotation": 0.0,
-        "strID": "41157b33-913e-4be7-af60-c91676f01698"
+        "strID": "3d73e41f-b948-4d3c-b4a4-7c0d03c6592e"
       }
     ],
     "vShipPos": {
@@ -5100,7 +5118,7 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4126
+        65627498854.412
       ],
       "aPathRecentX": [
         -1.22571180862342e-07
@@ -5124,12 +5142,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 540,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "cd64cb9e-4543-410b-98fb-d05f4db3d5ea",
+        "strID": "3a66f7cc-480c-4686-a82d-f4cc2efc1824",
         "bVoid": true,
         "aTiles": [
           0,
@@ -5231,7 +5253,7 @@
         "roomValue": 0.0
       },
       {
-        "strID": "41157b33-913e-4be7-af60-c91676f01698",
+        "strID": "3d73e41f-b948-4d3c-b4a4-7c0d03c6592e",
         "bVoid": false,
         "aTiles": [
           62,
@@ -5640,6 +5662,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -5651,7 +5674,7 @@
     "aMarketConfigs": {
       "f39d5886-3f7b-44d3-8450-303aa9fafb5c": "BCERCargoKiosk"
     },
-    "fShallowMass": 12863.7240689345,
+    "fShallowMass": 9085.35088215566,
     "fShallowRCSRemass": 0.0,
     "fShallowRCSRemassMax": 0.0,
     "fShallowFusionRemain": 0.0,
@@ -5678,6 +5701,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 19,
-    "nCols": 30
+    "nCols": 30,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
     "strName": "Tutorial Light Ferry",
-    "strRegID": "V-SCL",
+    "strRegID": "O-43PA",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-O-2J6",
+      "strID": "CO-O-43PA",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -18,7 +18,7 @@
         "IsTutorialDerelictHidden=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "O-2J6",
+      "strCondID": "O-43PA",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -52,10 +52,11 @@
         "M-KRR2",
         "H-M0L",
         "H-Z27D",
-        "V-SCL"
+        "V-SCL",
+        "O-43PA"
       ],
-      "strFriendlyName": "CO-O-2J6",
-      "strRegIDLast": "V-SCL",
+      "strFriendlyName": "CO-O-43PA",
+      "strRegIDLast": "O-43PA",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -977,24 +978,24 @@
         "fX": -6.0,
         "fY": 24.0,
         "fRotation": 0.0,
-        "strID": "5273c490-df1b-48c8-9c77-0604982f8497",
+        "strID": "41e0dbb7-cdb5-4fbd-83d2-12e00c27de7c",
         "strSlotParentID": "7a0d7241-895c-430c-a9e7-a4474a4921c2"
       },
       {
-        "strName": "DataVIDMundane02",
+        "strName": "DataBINPersonalAddressesJadeRabbit",
         "fX": -6.0,
         "fY": 24.0,
         "fRotation": 0.0,
-        "strID": "0aa5e400-3599-485b-a4cc-01b18a77527f",
-        "strParentID": "5273c490-df1b-48c8-9c77-0604982f8497"
+        "strID": "4ad73b76-1aa9-4603-a5d6-7ef677fb8b6e",
+        "strParentID": "41e0dbb7-cdb5-4fbd-83d2-12e00c27de7c"
       },
       {
-        "strName": "DataVIDMundane05",
+        "strName": "DataSNDPoetry",
         "fX": -6.0,
         "fY": 24.0,
         "fRotation": 0.0,
-        "strID": "f0e90100-cf0a-4458-9585-7b4851250204",
-        "strParentID": "5273c490-df1b-48c8-9c77-0604982f8497"
+        "strID": "323ad0db-0706-4807-b67f-0f715c0924ad",
+        "strParentID": "41e0dbb7-cdb5-4fbd-83d2-12e00c27de7c"
       },
       {
         "strName": "ItmStationNavDmg",
@@ -4616,35 +4617,35 @@
         "fX": -12.0,
         "fY": 28.0,
         "fRotation": 0.0,
-        "strID": "7e6cb4da-cb50-4424-b51f-fb162e0d2f5e"
+        "strID": "22f1b1e0-19c9-4cc6-aef3-1c383ba6d274"
       },
       {
         "strName": "Compartment",
         "fX": -4.0,
         "fY": 26.0,
         "fRotation": 0.0,
-        "strID": "8f77f62b-1cb1-469d-a21f-81a07371923e"
+        "strID": "a0aa98b1-f9f6-4b88-a888-96a18702f648"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": 19.0,
         "fRotation": 0.0,
-        "strID": "5159fd7b-d0a8-4c2a-8693-4dc99628c7d2"
+        "strID": "4196c7b3-7db8-4f0f-b4da-112617c3ee88"
       },
       {
         "strName": "Compartment",
         "fX": -5.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "c2c7ebda-99eb-441a-9d1d-0c35eba7509d"
+        "strID": "f4530ac0-be59-42df-b052-fb9cf3fcc84e"
       },
       {
         "strName": "Compartment",
         "fX": 1.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "2d95eead-b99a-47d4-bff2-0ba1d8377ece"
+        "strID": "b8b2548d-48df-40d7-80be-2bf149342d69"
       }
     ],
     "vShipPos": {
@@ -4653,11 +4654,11 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
+      "vPosx": -1.2257116823047e-07,
       "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
+      "vVelX": -7.3542698746539e-07,
       "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
@@ -4673,10 +4674,10 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.413
+        65627498854.4272
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
         -1.78815523968264e-07
@@ -4697,12 +4698,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 320,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "7e6cb4da-cb50-4424-b51f-fb162e0d2f5e",
+        "strID": "22f1b1e0-19c9-4cc6-aef3-1c383ba6d274",
         "bVoid": true,
         "aTiles": [
           0,
@@ -5111,7 +5116,7 @@
         "roomValue": 2487.0
       },
       {
-        "strID": "8f77f62b-1cb1-469d-a21f-81a07371923e",
+        "strID": "a0aa98b1-f9f6-4b88-a888-96a18702f648",
         "bVoid": false,
         "aTiles": [
           46,
@@ -5189,7 +5194,7 @@
         "roomValue": 14364.6997553706
       },
       {
-        "strID": "5159fd7b-d0a8-4c2a-8693-4dc99628c7d2",
+        "strID": "4196c7b3-7db8-4f0f-b4da-112617c3ee88",
         "bVoid": false,
         "aTiles": [
           176,
@@ -5206,7 +5211,7 @@
         "roomValue": 2276.0
       },
       {
-        "strID": "c2c7ebda-99eb-441a-9d1d-0c35eba7509d",
+        "strID": "f4530ac0-be59-42df-b052-fb9cf3fcc84e",
         "bVoid": false,
         "aTiles": [
           501,
@@ -5245,7 +5250,7 @@
         "roomValue": 128295.0
       },
       {
-        "strID": "2d95eead-b99a-47d4-bff2-0ba1d8377ece",
+        "strID": "b8b2548d-48df-40d7-80be-2bf149342d69",
         "bVoid": false,
         "aTiles": [
           507,
@@ -5276,7 +5281,7 @@
     "aZones": [
       {
         "strName": "triggerzone 1",
-        "strRegID": "V-SCL",
+        "strRegID": "O-43PA",
         "bTriggerOnOwner": false,
         "aTiles": [
           141,
@@ -5310,6 +5315,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "Testudo",
     "model": "Ferry Mk. IX",
     "year": "2062",
@@ -5349,6 +5355,7 @@
     "nInitConstructionProgress": 0,
     "nRows": 34,
     "nCols": 19,
+    "nGridRotation": 0,
     "aUniques": [
       {
         "strCOID": "4fcb50f3-3a7c-4079-923b-959ff0269d58",
@@ -5446,6 +5453,7 @@
           "TutorialLoot7"
         ]
       }
-    ]
+    ],
+    "bRemove": false
   }
 ]

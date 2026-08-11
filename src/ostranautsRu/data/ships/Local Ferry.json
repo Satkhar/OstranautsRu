@@ -1,13 +1,13 @@
 [
   {
     "strName": "Local Ferry",
-    "strRegID": "B-4Q8",
+    "strRegID": "B-BS31",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-M-4WF",
+      "strID": "CO-B-BS31",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "M-4WF",
+      "strCondID": "B-BS31",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -26,10 +26,11 @@
       "aMyShips": [
         "M-4WF",
         "J-NHY2",
-        "B-4Q8"
+        "B-4Q8",
+        "B-BS31"
       ],
-      "strFriendlyName": "CO-M-4WF",
-      "strRegIDLast": "B-4Q8",
+      "strFriendlyName": "CO-B-BS31",
+      "strRegIDLast": "B-BS31",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -110,7 +111,7 @@
             "strName": "Data",
             "dictGUIPropMap": [
               "strRegID",
-              "B-4Q8"
+              "B-BS31"
             ]
           },
           {
@@ -1437,24 +1438,24 @@
         "fX": 25.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "fdc61a2d-b251-4ad3-8e4a-08bfb1335c4a",
+        "strID": "b235bb21-a9f4-4384-a67a-9e751bb89a5c",
         "strSlotParentID": "9703d23d-bccd-49d8-8c4c-df5c643fd1ae"
       },
       {
-        "strName": "DataBINPersonalAddressesRingStation",
+        "strName": "DataBINCryptoSmall",
         "fX": 25.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "b5133e4e-50d0-4fb5-a732-8c4c332cba3f",
-        "strParentID": "fdc61a2d-b251-4ad3-8e4a-08bfb1335c4a"
+        "strID": "17b83394-bc6c-4cec-8ee7-13732bfae08b",
+        "strParentID": "b235bb21-a9f4-4384-a67a-9e751bb89a5c"
       },
       {
-        "strName": "DataBINRoster_PMC",
+        "strName": "DataTXTFanfic03",
         "fX": 25.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "1b61be71-a209-487a-a682-e0933c838e62",
-        "strParentID": "fdc61a2d-b251-4ad3-8e4a-08bfb1335c4a"
+        "strID": "bb7318f3-f701-4820-a973-3a6f0aa4db52",
+        "strParentID": "b235bb21-a9f4-4384-a67a-9e751bb89a5c"
       },
       {
         "strName": "ItmStationNav",
@@ -1522,7 +1523,11 @@
               "NavModWarnings",
               "0.75|0.8|1|1",
               "NavModWeaponsMFD",
-              "0|0|0.25|0.4"
+              "0|0|0.25|0.4",
+              "NavModFire3x3",
+              "0.65|0.4|0.75|0.8",
+              "NavModFire2x2",
+              "0.8|0.5|0.9|0.7"
             ]
           },
           {
@@ -8417,56 +8422,56 @@
         "fX": -5.0,
         "fY": 13.0,
         "fRotation": 0.0,
-        "strID": "30cb5271-c9c2-42e5-a172-23a3e59254b3"
+        "strID": "8b0f71f4-bba9-4457-aa55-96fa277ed4fa"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 10.0,
         "fRotation": 0.0,
-        "strID": "bc888455-cb3f-40aa-86e5-4ecaffa1269b"
+        "strID": "6d224271-5aae-4932-bf20-8af0ad7248c6"
       },
       {
         "strName": "Compartment",
         "fX": 21.0,
         "fY": 10.0,
         "fRotation": 0.0,
-        "strID": "bbb30205-d838-43b4-b7b5-3f9a51642013"
+        "strID": "0d5c5844-e887-41b1-8b51-0947e13ba710"
       },
       {
         "strName": "Compartment",
         "fX": 4.0,
         "fY": 7.0,
         "fRotation": 0.0,
-        "strID": "f478e095-92c1-4955-bba5-160f4e6152b2"
+        "strID": "d741e94d-3cb4-4d41-9277-74a3969568f5"
       },
       {
         "strName": "Compartment",
         "fX": 14.0,
         "fY": 7.0,
         "fRotation": 0.0,
-        "strID": "4d56c50a-c27e-4327-b974-7d61832e4d10"
+        "strID": "b9632d90-21db-40f4-91fd-765e73b66e8a"
       },
       {
         "strName": "Compartment",
         "fX": -2.0,
         "fY": 5.0,
         "fRotation": 0.0,
-        "strID": "29fb2741-0aa6-47de-9ddd-23c167f80650"
+        "strID": "7ab512e8-1cf4-40b9-bfef-9e5522218a2c"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 5.0,
         "fRotation": 0.0,
-        "strID": "9569a346-46ca-458b-841b-d7fb1ba0b458"
+        "strID": "ad88ae71-acf0-45b0-b3c7-94228021a791"
       },
       {
         "strName": "Compartment",
         "fX": -2.0,
         "fY": -1.0,
         "fRotation": 0.0,
-        "strID": "99232ef9-4cd2-4ee5-ae5d-421d4f05b568"
+        "strID": "5c97c470-547d-4d8c-9785-046be19d6d61"
       }
     ],
     "aShallowPSpecs": [
@@ -8597,11 +8602,11 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
+      "vPosx": -1.2257116823047e-07,
       "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
+      "vVelX": -7.3542698746539e-07,
       "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
@@ -8617,10 +8622,10 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4111
+        65627498854.4251
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
         -1.78815523968264e-07
@@ -8641,12 +8646,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 620,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "30cb5271-c9c2-42e5-a172-23a3e59254b3",
+        "strID": "8b0f71f4-bba9-4457-aa55-96fa277ed4fa",
         "bVoid": true,
         "aTiles": [
           0,
@@ -8975,7 +8984,7 @@
         "roomValue": 7104.0
       },
       {
-        "strID": "bc888455-cb3f-40aa-86e5-4ecaffa1269b",
+        "strID": "6d224271-5aae-4932-bf20-8af0ad7248c6",
         "bVoid": false,
         "aTiles": [
           110,
@@ -8998,7 +9007,7 @@
         "roomValue": 9643.19983577728
       },
       {
-        "strID": "bbb30205-d838-43b4-b7b5-3f9a51642013",
+        "strID": "0d5c5844-e887-41b1-8b51-0947e13ba710",
         "bVoid": false,
         "aTiles": [
           131,
@@ -9077,7 +9086,7 @@
         "roomValue": 92725.9415988326
       },
       {
-        "strID": "f478e095-92c1-4955-bba5-160f4e6152b2",
+        "strID": "d741e94d-3cb4-4d41-9277-74a3969568f5",
         "bVoid": false,
         "aTiles": [
           219,
@@ -9209,7 +9218,7 @@
         "roomValue": 32553.84048509
       },
       {
-        "strID": "4d56c50a-c27e-4327-b974-7d61832e4d10",
+        "strID": "b9632d90-21db-40f4-91fd-765e73b66e8a",
         "bVoid": false,
         "aTiles": [
           229,
@@ -9230,7 +9239,7 @@
         "roomValue": 8494.19977498055
       },
       {
-        "strID": "29fb2741-0aa6-47de-9ddd-23c167f80650",
+        "strID": "7ab512e8-1cf4-40b9-bfef-9e5522218a2c",
         "bVoid": false,
         "aTiles": [
           283,
@@ -9248,7 +9257,7 @@
         "roomValue": 122940.0
       },
       {
-        "strID": "9569a346-46ca-458b-841b-d7fb1ba0b458",
+        "strID": "ad88ae71-acf0-45b0-b3c7-94228021a791",
         "bVoid": false,
         "aTiles": [
           285,
@@ -9271,7 +9280,7 @@
         "roomValue": 454.15
       },
       {
-        "strID": "99232ef9-4cd2-4ee5-ae5d-421d4f05b568",
+        "strID": "5c97c470-547d-4d8c-9785-046be19d6d61",
         "bVoid": false,
         "aTiles": [
           493,
@@ -9305,6 +9314,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "Testudo",
     "model": "Ferry Mk. IX",
     "year": "2062",
@@ -9330,7 +9340,7 @@
       "53dba509-2cea-445c-a5fd-44666feef937"
     ],
     "bFusionTorch": false,
-    "strXPDR": "B-4Q8",
+    "strXPDR": "B-BS31",
     "bXPDRAntenna": true,
     "bShipHidden": false,
     "bIsUnderConstruction": false,
@@ -9344,6 +9354,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 21,
-    "nCols": 35
+    "nCols": 35,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

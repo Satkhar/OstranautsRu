@@ -1,13 +1,13 @@
 [
   {
     "strName": "_StorageAll",
-    "strRegID": "O-ZT7",
+    "strRegID": "V-Y4LF",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 0.3333333,
+    "fTimeEngaged": 1.980976,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-E-A2XH",
+      "strID": "CO-V-Y4LF",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "E-A2XH",
+      "strCondID": "V-Y4LF",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -27,10 +27,11 @@
         "E-A2XH",
         "B-NEZBN",
         "E-SH38",
-        "O-ZT7"
+        "O-ZT7",
+        "V-Y4LF"
       ],
-      "strFriendlyName": "CO-E-A2XH",
-      "strRegIDLast": "O-ZT7",
+      "strFriendlyName": "CO-V-Y4LF",
+      "strRegIDLast": "V-Y4LF",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -123,32 +124,24 @@
         "fX": 1.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "341dc76b-eca7-4308-bc45-8cdd8aef6b43",
+        "strID": "62c22e86-e5c1-4496-aa0c-aa51b6e4fa0d",
         "strSlotParentID": "643d413d-facc-42df-96e6-3ed15f4ae899"
       },
       {
-        "strName": "DataSNDSilversmythAlbum",
+        "strName": "DataSNDRoar",
         "fX": 1.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "f947cdf6-48e1-44dd-bd11-44a349535766",
-        "strParentID": "341dc76b-eca7-4308-bc45-8cdd8aef6b43"
+        "strID": "13cd690f-be69-4c58-9357-2017544b8ace",
+        "strParentID": "62c22e86-e5c1-4496-aa0c-aa51b6e4fa0d"
       },
       {
-        "strName": "DataSNDConfession",
+        "strName": "DataTXTMeat04",
         "fX": 1.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "bce99e9f-f6df-4e18-9492-53755d928be8",
-        "strParentID": "341dc76b-eca7-4308-bc45-8cdd8aef6b43"
-      },
-      {
-        "strName": "DataTXTFusionManual03",
-        "fX": 1.0,
-        "fY": 3.0,
-        "fRotation": 0.0,
-        "strID": "757c93a1-90a3-4ebd-a2f1-69a0dd51b6ff",
-        "strParentID": "341dc76b-eca7-4308-bc45-8cdd8aef6b43"
+        "strID": "1ef7f282-54fa-4fa9-9e71-8a8ceccc85f7",
+        "strParentID": "62c22e86-e5c1-4496-aa0c-aa51b6e4fa0d"
       },
       {
         "strName": "ItmStationNav",
@@ -216,7 +209,11 @@
               "NavModWarnings",
               "0.75|0.8|1|1",
               "NavModWeaponsMFD",
-              "0|0|0.25|0.4"
+              "0|0|0.25|0.4",
+              "NavModFire3x3",
+              "0.65|0.4|0.75|0.8",
+              "NavModFire2x2",
+              "0.8|0.5|0.9|0.7"
             ]
           },
           {
@@ -22131,27 +22128,11 @@
         "strID": "0aec4893-3530-4302-9b0e-4711728e9c77"
       },
       {
-        "strName": "PocketEVAO201",
-        "fX": -7.5,
-        "fY": -6.0,
-        "fRotation": 0.0,
-        "strID": "b48cd935-1d9a-46b8-a376-759c374392dc",
-        "strSlotParentID": "fac83285-774e-4792-9739-daffc17e2acb"
-      },
-      {
-        "strName": "PocketEVACO201",
-        "fX": -7.5,
-        "fY": -6.0,
-        "fRotation": 0.0,
-        "strID": "0e7b9716-3e57-4467-bac2-327e8f9be64c",
-        "strSlotParentID": "fac83285-774e-4792-9739-daffc17e2acb"
-      },
-      {
         "strName": "PocketClipPoint01",
         "fX": -7.5,
         "fY": -6.0,
         "fRotation": 0.0,
-        "strID": "7b5156d5-022c-497b-967a-676f062235d3",
+        "strID": "85221a45-543d-47ca-96c6-1358e85ec958",
         "strSlotParentID": "fac83285-774e-4792-9739-daffc17e2acb"
       },
       {
@@ -22159,7 +22140,23 @@
         "fX": -7.5,
         "fY": -6.0,
         "fRotation": 0.0,
-        "strID": "61456412-d998-4f72-8f7a-24cc52a8446f",
+        "strID": "05c0ce6c-bf42-4db1-9353-b1109b9222a6",
+        "strSlotParentID": "fac83285-774e-4792-9739-daffc17e2acb"
+      },
+      {
+        "strName": "PocketEVAO201",
+        "fX": -7.5,
+        "fY": -6.0,
+        "fRotation": 0.0,
+        "strID": "983095d8-06f1-4f1b-92ec-efe34bafb4f1",
+        "strSlotParentID": "fac83285-774e-4792-9739-daffc17e2acb"
+      },
+      {
+        "strName": "PocketEVACO201",
+        "fX": -7.5,
+        "fY": -6.0,
+        "fRotation": 0.0,
+        "strID": "f91738de-e154-4d52-8fc4-3e62aa93ecd1",
         "strSlotParentID": "fac83285-774e-4792-9739-daffc17e2acb"
       },
       {
@@ -22292,7 +22289,7 @@
         "fX": -14.0,
         "fY": -9.0,
         "fRotation": 0.0,
-        "strID": "3bb65cbc-f319-4366-b630-a73b6e7b8cee",
+        "strID": "f2c4b459-3971-4f89-84be-49b0595c889c",
         "strSlotParentID": "5630df50-5474-4924-92d3-b49ab9090b29"
       },
       {
@@ -22591,70 +22588,70 @@
         "fX": -19.0,
         "fY": 16.0,
         "fRotation": 0.0,
-        "strID": "e1426625-622d-4c46-91c3-a6ff45cc78db"
+        "strID": "43e0b538-d947-4bc3-a0da-f5de3ff991d1"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": 13.0,
         "fRotation": 0.0,
-        "strID": "4e4e83b7-0f9b-4a36-ba45-d7a735bd0222"
+        "strID": "44645459-863b-4666-8a1a-bcd8368c04ce"
       },
       {
         "strName": "Compartment",
         "fX": 5.0,
         "fY": 13.0,
         "fRotation": 0.0,
-        "strID": "7eef706a-3884-41ee-9fd0-9c4d1913050b"
+        "strID": "2adca56d-5c97-43c1-ab60-7370cd792df6"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 6.0,
         "fRotation": 0.0,
-        "strID": "7515d4dd-ef4a-4140-b156-e79e3dc2ee36"
+        "strID": "6e3a3ea6-be9b-4112-99a9-97cb4b212e47"
       },
       {
         "strName": "Compartment",
         "fX": -11.0,
         "fY": -2.0,
         "fRotation": 0.0,
-        "strID": "2763ec2c-c956-4d7f-a2b7-6c1dfab77559"
+        "strID": "625a9925-3e96-4bf7-8bd1-6b97737b76f6"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": -2.0,
         "fRotation": 0.0,
-        "strID": "f757dad0-10a7-486f-a5f6-322028215126"
+        "strID": "476d3f3c-222e-40f6-8549-c5691f8a48eb"
       },
       {
         "strName": "Compartment",
         "fX": 10.0,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "ed8a00b4-0109-4f2f-97f7-c2b8ee86fc5f"
+        "strID": "d89a0bfa-c04a-40ce-b745-7fb976a5f3d2"
       },
       {
         "strName": "Compartment",
         "fX": -15.0,
         "fY": -5.0,
         "fRotation": 0.0,
-        "strID": "b61741e8-860a-4bf6-b2b9-caf1bbbb0a70"
+        "strID": "cdedafa5-1793-4a7a-8163-b1ed4348701f"
       },
       {
         "strName": "Compartment",
         "fX": -11.0,
         "fY": -11.0,
         "fRotation": 0.0,
-        "strID": "6e1eebfc-850b-46a6-92c2-4c5bc7e524ec"
+        "strID": "5a843f67-5fd2-4d77-a13d-712295e6783c"
       },
       {
         "strName": "Compartment",
         "fX": -5.0,
         "fY": -17.0,
         "fRotation": 0.0,
-        "strID": "d38028ea-4337-49c2-bfc7-cf800dcbf4f0"
+        "strID": "77e275d1-14ce-415c-84fd-cc0a38761b74"
       }
     ],
     "aShallowPSpecs": [
@@ -22739,12 +22736,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
-      "vPosy": -1.78815523968264e-07,
+      "vPosx": -4.44198858002023e-06,
+      "vPosy": -6.48028913304682e-06,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
-      "vVelY": -1.07289311183488e-06,
+      "vVelX": -4.60966265996848e-06,
+      "vVelY": -6.72490490003999e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -22759,10 +22756,10 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4108
+        65627498854.4165
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
         -1.78815523968264e-07
@@ -22783,12 +22780,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 720,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "e1426625-622d-4c46-91c3-a6ff45cc78db",
+        "strID": "43e0b538-d947-4bc3-a0da-f5de3ff991d1",
         "bVoid": true,
         "aTiles": [
           0,
@@ -23675,7 +23676,7 @@
         "roomValue": 830.0
       },
       {
-        "strID": "4e4e83b7-0f9b-4a36-ba45-d7a735bd0222",
+        "strID": "44645459-863b-4666-8a1a-bcd8368c04ce",
         "bVoid": false,
         "aTiles": [
           132,
@@ -23785,7 +23786,7 @@
         "roomValue": 9822.0
       },
       {
-        "strID": "7eef706a-3884-41ee-9fd0-9c4d1913050b",
+        "strID": "2adca56d-5c97-43c1-ab60-7370cd792df6",
         "bVoid": false,
         "aTiles": [
           144,
@@ -23899,7 +23900,7 @@
         "roomValue": 8102.0
       },
       {
-        "strID": "7515d4dd-ef4a-4140-b156-e79e3dc2ee36",
+        "strID": "6e3a3ea6-be9b-4112-99a9-97cb4b212e47",
         "bVoid": false,
         "aTiles": [
           419,
@@ -23941,7 +23942,7 @@
         "roomValue": 30870.0
       },
       {
-        "strID": "2763ec2c-c956-4d7f-a2b7-6c1dfab77559",
+        "strID": "625a9925-3e96-4bf7-8bd1-6b97737b76f6",
         "bVoid": false,
         "aTiles": [
           728,
@@ -23959,7 +23960,7 @@
         "roomValue": 2129.39994359016
       },
       {
-        "strID": "f757dad0-10a7-486f-a5f6-322028215126",
+        "strID": "476d3f3c-222e-40f6-8549-c5691f8a48eb",
         "bVoid": false,
         "aTiles": [
           739,
@@ -24098,7 +24099,7 @@
         "roomValue": 15908.0
       },
       {
-        "strID": "ed8a00b4-0109-4f2f-97f7-c2b8ee86fc5f",
+        "strID": "d89a0bfa-c04a-40ce-b745-7fb976a5f3d2",
         "bVoid": false,
         "aTiles": [
           789,
@@ -24140,10 +24141,10 @@
           948
         ],
         "roomSpec": "Engineering",
-        "roomValue": 28734.9995106459
+        "roomValue": 58909.8928444267
       },
       {
-        "strID": "b61741e8-860a-4bf6-b2b9-caf1bbbb0a70",
+        "strID": "cdedafa5-1793-4a7a-8163-b1ed4348701f",
         "bVoid": false,
         "aTiles": [
           844,
@@ -24203,7 +24204,7 @@
         "roomValue": 122752.725
       },
       {
-        "strID": "6e1eebfc-850b-46a6-92c2-4c5bc7e524ec",
+        "strID": "5a843f67-5fd2-4d77-a13d-712295e6783c",
         "bVoid": false,
         "aTiles": [
           1088,
@@ -25148,10 +25149,10 @@
           1502
         ],
         "roomSpec": "Engineering",
-        "roomValue": 471606.01816624
+        "roomValue": 480207.366521579
       },
       {
-        "strID": "d38028ea-4337-49c2-bfc7-cf800dcbf4f0",
+        "strID": "77e275d1-14ce-415c-84fd-cc0a38761b74",
         "bVoid": false,
         "aTiles": [
           1334,
@@ -25250,6 +25251,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "Ryokka",
     "model": "CR-43",
     "year": "2043",
@@ -25288,6 +25290,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 68,
-    "nCols": 40
+    "nCols": 40,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

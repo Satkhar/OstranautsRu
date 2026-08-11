@@ -1,13 +1,13 @@
 [
   {
     "strName": "Tombolo 2",
-    "strRegID": "B-FMS",
+    "strRegID": "J-ZEW",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 32.19126,
+    "fTimeEngaged": 3.334534,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-B-FMS",
+      "strID": "CO-J-ZEW",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "B-FMS",
+      "strCondID": "J-ZEW",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -27,10 +27,11 @@
         "E-SUX7",
         "V-DW3",
         "V-44CX",
-        "B-FMS"
+        "B-FMS",
+        "J-ZEW"
       ],
-      "strFriendlyName": "CO-B-FMS",
-      "strRegIDLast": "B-FMS",
+      "strFriendlyName": "CO-J-ZEW",
+      "strRegIDLast": "J-ZEW",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -1210,7 +1211,7 @@
           {
             "CondName": "StatDamage",
             "Chance": 1.0,
-            "Amount": 0.00300186658062209,
+            "Amount": 0.00400186658062209,
             "NegativeValue": false
           }
         ]
@@ -1624,12 +1625,130 @@
         "strID": "511340fe-e96e-40ae-b3b1-2593aa7f1f03"
       },
       {
-        "strName": "ItmSealTemp01Loose",
+        "strName": "ItmComponentMobo01",
         "fX": 22.5,
         "fY": -5.5,
         "fRotation": 0.0,
-        "strID": "47a4a94e-2100-485e-8516-87f2c5ceb1da",
+        "strID": "7364cff8-0485-4322-ae25-dc6d2487e258",
         "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb"
+      },
+      {
+        "strName": "ItmHeatSink01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "bb56158e-a6c5-4a1f-8d94-75adb8d2a239",
+        "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb"
+      },
+      {
+        "strName": "ItmHeatSink01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "07607d54-f88d-48f2-80be-809167083c8b",
+        "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb"
+      },
+      {
+        "strName": "ItmPartsScreen01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "4b42ea90-29c8-4b4f-af17-7b0e7dc7e809",
+        "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb"
+      },
+      {
+        "strName": "ItmHeatSink01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "9f2e3479-e891-42e5-81c8-885ce606806e",
+        "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb"
+      },
+      {
+        "strName": "ItmPartsScreen01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "0ce7037d-3b46-4216-a658-9999ad6ab51b",
+        "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb"
+      },
+      {
+        "strName": "ItmHeatSink01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "c70b6c4d-9979-47fc-91ba-143dcc770b7d",
+        "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb"
+      },
+      {
+        "strName": "ItmDrinkPouch01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "27a82ef9-0bd1-429e-904a-7fba59ed1002",
+        "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb"
+      },
+      {
+        "strName": "ItmBatteryDisp01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "9265deff-904b-4504-a73c-7dd2ba854a75",
+        "strParentID": "52d6a437-0fcd-42b2-a89d-32acc6026ccb",
+        "aGPMSettings": [
+          {
+            "strName": "Panel A",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIBattery",
+              "strFriendlyName",
+              "Battery",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null,
+              "strSubPoint",
+              "ignore",
+              "strCondMonitor01",
+              "IsReadyHeat"
+            ]
+          }
+        ]
+      },
+      {
+        "strName": "ItmBatteryDisp01",
+        "fX": 22.5,
+        "fY": -5.5,
+        "fRotation": 0.0,
+        "strID": "f1761b3d-34b2-472b-9314-7ceb3df52945",
+        "strParentID": "9265deff-904b-4504-a73c-7dd2ba854a75",
+        "aGPMSettings": [
+          {
+            "strName": "Panel A",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIBattery",
+              "strFriendlyName",
+              "Battery",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null,
+              "strSubPoint",
+              "ignore",
+              "strCondMonitor01",
+              "IsReadyHeat"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmCrate01Lock",
@@ -2370,24 +2489,24 @@
         "fX": 9.0,
         "fY": 11.0,
         "fRotation": 0.0,
-        "strID": "0de5b15d-cf77-47bb-9133-01dca0b560b1",
+        "strID": "10ec4643-156e-4183-9783-8fe9bc441d1a",
         "strSlotParentID": "27ff4037-b777-44e6-9307-779e0422af13"
       },
       {
-        "strName": "DataVIDVlog08",
+        "strName": "DataBINPersonalAddressesProkofiev",
         "fX": 9.0,
         "fY": 11.0,
         "fRotation": 0.0,
-        "strID": "bb0e35b3-e7da-4f2d-9248-7fe0afa65b3e",
-        "strParentID": "0de5b15d-cf77-47bb-9133-01dca0b560b1"
+        "strID": "bc6edf47-3be5-424e-b165-512e3e7776c4",
+        "strParentID": "10ec4643-156e-4183-9783-8fe9bc441d1a"
       },
       {
-        "strName": "DataVIDFilm04",
+        "strName": "DataBINRobotCracker",
         "fX": 9.0,
         "fY": 11.0,
         "fRotation": 0.0,
-        "strID": "5e6dd5ca-ba12-4f25-a8b1-5436ac986e9f",
-        "strParentID": "0de5b15d-cf77-47bb-9133-01dca0b560b1"
+        "strID": "e88777b2-bf95-4e0b-8fc0-3ccee113d9be",
+        "strParentID": "10ec4643-156e-4183-9783-8fe9bc441d1a"
       },
       {
         "strName": "ItmStationNav",
@@ -5490,7 +5609,7 @@
             "strName": "Data",
             "dictGUIPropMap": [
               "strRegID",
-              "B-FMS"
+              "J-ZEW"
             ]
           },
           {
@@ -8015,70 +8134,6 @@
         ]
       },
       {
-        "strName": "ItmComponentMotor01",
-        "fX": -12.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "2cea4c15-030c-4cab-accf-7ddea534a2df",
-        "strParentID": "b4d51912-7853-4683-af39-66829abb1b45"
-      },
-      {
-        "strName": "ItmPartsScreen01",
-        "fX": -12.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "a93299ef-9763-4ae5-878d-a3323a374b6d",
-        "strParentID": "b4d51912-7853-4683-af39-66829abb1b45"
-      },
-      {
-        "strName": "ItmComponentMobo01",
-        "fX": -12.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "ccf3bb0d-3bb7-4de7-9b97-74cc1ee72428",
-        "strParentID": "b4d51912-7853-4683-af39-66829abb1b45"
-      },
-      {
-        "strName": "ItmComponentMobo01",
-        "fX": -12.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "2e0fbe35-c05a-4257-bb59-53eaa4bc82a7",
-        "strParentID": "b4d51912-7853-4683-af39-66829abb1b45"
-      },
-      {
-        "strName": "ItmComponentMotor01",
-        "fX": -12.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "48394bf1-db7d-4351-99e3-e746a4f518c1",
-        "strParentID": "b4d51912-7853-4683-af39-66829abb1b45"
-      },
-      {
-        "strName": "ItmComponentMotor01",
-        "fX": -12.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "1cbb5e21-77fd-45af-b08f-ac7f480cd976",
-        "strParentID": "b4d51912-7853-4683-af39-66829abb1b45"
-      },
-      {
-        "strName": "ItmWeaponBaseballBat01",
-        "fX": -12.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "110483a3-47cb-4858-bb5a-78a97241c3bd",
-        "strParentID": "b4d51912-7853-4683-af39-66829abb1b45"
-      },
-      {
-        "strName": "ItmToolDrill01",
-        "fX": -12.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "46dc309e-2387-4c27-9ab7-7ac6eba00547",
-        "strParentID": "b4d51912-7853-4683-af39-66829abb1b45"
-      },
-      {
         "strName": "ItmCrate01Lock",
         "fX": -12.5,
         "fY": -8.5,
@@ -8930,6 +8985,30 @@
         ]
       },
       {
+        "strName": "ItmSplint01",
+        "fX": -4.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "b8b8a032-1342-40cf-9058-f9b65f9470f3",
+        "strParentID": "96f175cc-e35f-47ef-bdca-d066ced69581"
+      },
+      {
+        "strName": "ItmSplint01",
+        "fX": -4.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "1615eff1-477f-49b8-9345-9ff124eefcbc",
+        "strParentID": "b8b8a032-1342-40cf-9058-f9b65f9470f3"
+      },
+      {
+        "strName": "ItmWeaponKnuckles01",
+        "fX": -4.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "4e8d24f2-316a-4586-9452-12ed7507434c",
+        "strParentID": "96f175cc-e35f-47ef-bdca-d066ced69581"
+      },
+      {
         "strName": "ItmCrate01Lock",
         "fX": -4.5,
         "fY": 2.5,
@@ -9335,134 +9414,6 @@
             ]
           }
         ]
-      },
-      {
-        "strName": "ItmTrencherNachoFiesta",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "534b477d-1521-4036-9bd1-a7034a78ec34",
-        "strParentID": "aae741b5-1745-4a8b-834e-3241fad39a36"
-      },
-      {
-        "strName": "OutfitSuit01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "f8d716bf-9bec-46ef-918c-f6853d9cd532",
-        "strParentID": "aae741b5-1745-4a8b-834e-3241fad39a36"
-      },
-      {
-        "strName": "PocketCoat01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "75be9d8d-9065-4efb-a907-938399fbde3b",
-        "strSlotParentID": "f8d716bf-9bec-46ef-918c-f6853d9cd532"
-      },
-      {
-        "strName": "PocketCoat01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "57969652-eb50-42e7-825b-291477616533",
-        "strSlotParentID": "f8d716bf-9bec-46ef-918c-f6853d9cd532"
-      },
-      {
-        "strName": "PocketBreast01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "fb890360-566f-4e7f-a7fa-84191f81e912",
-        "strSlotParentID": "f8d716bf-9bec-46ef-918c-f6853d9cd532"
-      },
-      {
-        "strName": "PocketBreast01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "9b01e134-dc39-434f-bdbe-bdae2c320fad",
-        "strSlotParentID": "f8d716bf-9bec-46ef-918c-f6853d9cd532"
-      },
-      {
-        "strName": "OutfitEVA03Off",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "6b16c435-8f1d-417a-ad9f-69c41eb37156",
-        "strParentID": "aae741b5-1745-4a8b-834e-3241fad39a36"
-      },
-      {
-        "strName": "PocketClipPoint01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "41821a61-bad2-438f-a6ec-4929b9544aef",
-        "strSlotParentID": "6b16c435-8f1d-417a-ad9f-69c41eb37156"
-      },
-      {
-        "strName": "PocketEVABatt01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "0ded64f5-4544-4d73-8bca-d4fc686841ca",
-        "strSlotParentID": "6b16c435-8f1d-417a-ad9f-69c41eb37156"
-      },
-      {
-        "strName": "PocketEVAO201",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "5d710d49-6619-4c3a-95af-4af15cf031bc",
-        "strSlotParentID": "6b16c435-8f1d-417a-ad9f-69c41eb37156"
-      },
-      {
-        "strName": "PocketEVACO201",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "6f7ea038-4471-41bb-af27-290f69d2e413",
-        "strSlotParentID": "6b16c435-8f1d-417a-ad9f-69c41eb37156"
-      },
-      {
-        "strName": "ItmPartsScreen01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "252b2c30-705f-4fde-8bc9-933565beb53c",
-        "strParentID": "aae741b5-1745-4a8b-834e-3241fad39a36"
-      },
-      {
-        "strName": "ItmHeatSink01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "d3e672dd-18f2-4dfe-a8f9-0fb15eb0fff5",
-        "strParentID": "aae741b5-1745-4a8b-834e-3241fad39a36"
-      },
-      {
-        "strName": "ItmHeatSink01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "2ef98b1c-bcaf-4174-a074-ab8fca9127cf",
-        "strParentID": "aae741b5-1745-4a8b-834e-3241fad39a36"
-      },
-      {
-        "strName": "ItmHeatSink01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "1ad108c6-3deb-4b8e-a4b8-564cb6ace9d3",
-        "strParentID": "aae741b5-1745-4a8b-834e-3241fad39a36"
-      },
-      {
-        "strName": "ItmCigViceroyBox01",
-        "fX": 16.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "cb6ee8d6-f7ac-4cc7-a7f1-feaaccf753fa",
-        "strParentID": "aae741b5-1745-4a8b-834e-3241fad39a36"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -11377,7 +11328,7 @@
           {
             "CondName": "StatDamage",
             "Chance": 1.0,
-            "Amount": 0.00100004399098854,
+            "Amount": 0.00100006118885137,
             "NegativeValue": false
           }
         ]
@@ -11905,7 +11856,7 @@
           {
             "CondName": "StatDamage",
             "Chance": 1.0,
-            "Amount": 0.00625007547308988,
+            "Amount": 0.00625011370567003,
             "NegativeValue": false
           }
         ]
@@ -12066,7 +12017,7 @@
           {
             "CondName": "StatDamage",
             "Chance": 1.0,
-            "Amount": 0.00250010359337911,
+            "Amount": 0.00250015194275801,
             "NegativeValue": false
           }
         ]
@@ -14569,6 +14520,38 @@
         "strID": "1c420768-cac0-439d-9260-83165be0d053"
       },
       {
+        "strName": "ItmPartsScreen01",
+        "fX": -12.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "a0c03dec-4ef9-4442-97ca-b4283629f2c8",
+        "strParentID": "fa11de4d-9deb-4ae0-8559-15be91b3802f"
+      },
+      {
+        "strName": "ItmComponentMobo01",
+        "fX": -12.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "75d2d0ff-2f8a-4231-9785-33dc28bda1d5",
+        "strParentID": "fa11de4d-9deb-4ae0-8559-15be91b3802f"
+      },
+      {
+        "strName": "ItmComponentMobo01",
+        "fX": -12.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "824dab4a-0719-4673-8676-9da514dad80a",
+        "strParentID": "fa11de4d-9deb-4ae0-8559-15be91b3802f"
+      },
+      {
+        "strName": "ItmSplint01",
+        "fX": -12.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "f7bcc7b9-426f-495a-80cd-480973a792d7",
+        "strParentID": "fa11de4d-9deb-4ae0-8559-15be91b3802f"
+      },
+      {
         "strName": "ItmCrate01Lock",
         "fX": -12.5,
         "fY": 2.5,
@@ -15514,12 +15497,220 @@
         "strID": "3abe6a0e-69e7-4269-a6fd-1c12e0fa9079"
       },
       {
-        "strName": "ItmConduit04Loose",
+        "strName": "ItmSealTemp01Loose",
         "fX": -9.5,
         "fY": -4.5,
         "fRotation": 0.0,
-        "strID": "7adc6d0e-2417-4006-8a48-a1c333f7d5a3",
+        "strID": "515df5dd-b1fc-4a1b-86bc-74fd158a998b",
         "strParentID": "8c834b97-6310-41c4-a496-d997b1f3ce55"
+      },
+      {
+        "strName": "ItmPillBottle03",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "60a591ce-5e2b-457b-b7a8-aa2489edd850",
+        "strParentID": "8c834b97-6310-41c4-a496-d997b1f3ce55"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd",
+        "strParentID": "60a591ce-5e2b-457b-b7a8-aa2489edd850"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "a63f2bc1-cc2d-4631-b04e-7f17e0d80ccd",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "5af8b12a-5e3f-40d6-87ed-76ac19171cb9",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "c145b86f-1914-4dc6-b2c9-578ad37d661a",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "0e5a5de9-64a2-463b-b839-33821116d320",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "5a208437-34a1-4f96-b28f-813f4c01c50b",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "96de3f40-5afc-4ede-8bab-2d428ea4f29d",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "85fdf83c-a14b-4ae4-8696-e0e3a21112e4",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "3748db4a-3a25-4362-b360-9668b02554a8",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "add83c36-4e96-433f-9d75-960bcf5cbaa9",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "ff6d74fe-20ec-431c-afb1-3c894134ba07",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "2d6b3452-3555-4708-9cc9-77f86c61ae4b",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "943dd0c9-781a-46b3-bd91-c3f79ffbe9dc",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "83296636-48d9-435b-b2f7-53952fc64911",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "66dde099-c2f9-4fdc-9935-781e720f25f0",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "cb32dfdd-3346-4261-8496-a003757bb0e2",
+        "strParentID": "e96b9744-bb2b-4a0b-aead-5454c56c19bd"
+      },
+      {
+        "strName": "ItmSplint01",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "da6bcecb-6865-49b5-82b7-80ca7e79edb9",
+        "strParentID": "8c834b97-6310-41c4-a496-d997b1f3ce55"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "940d7474-3503-4d95-bb53-308ec2a5402c",
+        "strParentID": "8c834b97-6310-41c4-a496-d997b1f3ce55"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "18177c79-b2df-4f13-a7ec-14c035094e95",
+        "strParentID": "940d7474-3503-4d95-bb53-308ec2a5402c"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "dd7a9131-f1c9-4d60-a805-5198f67f83a0",
+        "strParentID": "940d7474-3503-4d95-bb53-308ec2a5402c"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "5e6cf836-5fec-4981-b0e1-9cead147bda8",
+        "strParentID": "940d7474-3503-4d95-bb53-308ec2a5402c"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "1bf3cf28-14b1-435d-8921-9cc5f0c1fe45",
+        "strParentID": "940d7474-3503-4d95-bb53-308ec2a5402c"
+      },
+      {
+        "strName": "ItmAmmoHullsafe",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "55765263-e86d-47d0-9e9f-092b7b921596",
+        "strParentID": "8c834b97-6310-41c4-a496-d997b1f3ce55"
+      },
+      {
+        "strName": "ItmAmmoHullsafe",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "9a29f09a-8bf1-459d-a562-99973773bc71",
+        "strParentID": "55765263-e86d-47d0-9e9f-092b7b921596"
+      },
+      {
+        "strName": "ItmAmmoHullsafe",
+        "fX": -9.5,
+        "fY": -4.5,
+        "fRotation": 0.0,
+        "strID": "63285388-29d4-4315-83a9-86b42ff12019",
+        "strParentID": "55765263-e86d-47d0-9e9f-092b7b921596"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -17242,74 +17433,27 @@
         "strID": "81348c1f-26fa-41c9-9b5c-27534af0ad9d"
       },
       {
-        "strName": "ItmFilterCO202",
+        "strName": "ItmHeatSink01",
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "a476339b-ee3e-4772-8dcf-9ead7eb59c86",
+        "strID": "4d3380ff-88d3-415d-beca-0dd80e5e5685",
         "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
-        "strName": "ItmCanisterO2Small",
+        "strName": "ItmComponentMotor01",
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "a8d0d87b-569c-4ecd-a237-6b1d28060432",
+        "strID": "d79502ac-9c71-4b17-a131-1f9b744ec5f7",
         "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
-        "strName": "ItmBattery03",
+        "strName": "ItmPartsScreen01",
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "7bee9820-2784-451f-89a7-6168a6a0eac7",
-        "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248",
-        "aGPMSettings": [
-          {
-            "strName": "Panel A",
-            "dictGUIPropMap": [
-              "strGUIPrefab",
-              "GUIBattery",
-              "strFriendlyName",
-              "Battery",
-              "strGUIPrefabRight",
-              null,
-              "strGUIPrefabLeft",
-              null,
-              "strGUIPrefabUp",
-              null,
-              "strGUIPrefabDown",
-              null,
-              "strSubPoint",
-              "ignore",
-              "strCondMonitor01",
-              "IsReadyHeat"
-            ]
-          }
-        ]
-      },
-      {
-        "strName": "OutfitPS01",
-        "fX": -8.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "77c63595-5adc-40df-99c1-0becfbe41c98",
-        "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
-      },
-      {
-        "strName": "PocketClipPoint01",
-        "fX": -8.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "d8ce321c-6460-495e-ad10-411f6d129b5b",
-        "strSlotParentID": "77c63595-5adc-40df-99c1-0becfbe41c98"
-      },
-      {
-        "strName": "OutfitHelmet03",
-        "fX": -8.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "029f1764-ae78-428b-9e2a-7c8f6db9adac",
+        "strID": "01567299-9286-4eee-8022-98e68b4bfbf6",
         "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
@@ -17317,7 +17461,7 @@
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "72aa25b5-32f6-4b89-b9f3-2eb5e4362e6d",
+        "strID": "f7667390-2b18-455f-8c6a-9268f7dc1475",
         "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
@@ -17325,48 +17469,40 @@
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "1fc51401-7d4b-432a-8aca-3dc9a3224bb4",
+        "strID": "498a0cd4-d839-4a06-8cbf-2e7d43de411c",
         "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
-        "strName": "ItmAmmoHullsafe",
+        "strName": "ItmComponentMotor01",
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "9de7b1b1-32c1-4b9e-b9b9-73459aaad562",
+        "strID": "c34f613f-47b3-4132-9ce8-58448cb71d48",
         "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
-        "strName": "ItmAmmoHullsafe",
+        "strName": "ItmHeatSink01",
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "9dcbc96a-e2e8-4b4d-93f3-6b97e23a6cd7",
-        "strParentID": "9de7b1b1-32c1-4b9e-b9b9-73459aaad562"
+        "strID": "1ffd56d4-5c16-42fc-beb2-66b3e4086ede",
+        "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
-        "strName": "ItmAmmoHullsafe",
+        "strName": "ItmPartsScreen01",
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "11d2b355-c3d7-4517-ab26-dc71ae55dc06",
-        "strParentID": "9de7b1b1-32c1-4b9e-b9b9-73459aaad562"
+        "strID": "5df76af9-0c91-4387-9873-5f6ea341d07d",
+        "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
-        "strName": "ItmAmmoHullsafe",
+        "strName": "ItmComponentMotor01",
         "fX": -8.5,
         "fY": -8.5,
         "fRotation": 0.0,
-        "strID": "fab2d502-1d94-4379-a499-cdf0aefc90e0",
-        "strParentID": "9de7b1b1-32c1-4b9e-b9b9-73459aaad562"
-      },
-      {
-        "strName": "ItmAmmoHullsafe",
-        "fX": -8.5,
-        "fY": -8.5,
-        "fRotation": 0.0,
-        "strID": "771dc7d9-a849-45b2-bd14-b09a18adb8d4",
-        "strParentID": "9de7b1b1-32c1-4b9e-b9b9-73459aaad562"
+        "strID": "c521fcc3-2b06-4552-ae3f-ae15f0408fe5",
+        "strParentID": "a94bb67e-e118-4cfd-bc9f-2fd71764e248"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -17654,11 +17790,105 @@
         "strID": "83945ac5-c8e9-4a9b-99c5-ff18e27833cf"
       },
       {
-        "strName": "OutfitPS01",
+        "strName": "ItmWeaponKnife01",
         "fX": 22.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "6a3280bb-7b23-444c-a9ab-d1531674b317",
+        "strID": "41be368b-b541-44ef-b145-16177ceaa10b",
+        "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972"
+      },
+      {
+        "strName": "ItmBatteryDisp01",
+        "fX": 22.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "e7537f31-dd59-4d8a-b8f2-bb2179262b5b",
+        "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972",
+        "aGPMSettings": [
+          {
+            "strName": "Panel A",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIBattery",
+              "strFriendlyName",
+              "Battery",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null,
+              "strSubPoint",
+              "ignore",
+              "strCondMonitor01",
+              "IsReadyHeat"
+            ]
+          }
+        ]
+      },
+      {
+        "strName": "ItmBatteryDisp01",
+        "fX": 22.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "4372453a-07ce-44a7-8665-7382e4ff4917",
+        "strParentID": "e7537f31-dd59-4d8a-b8f2-bb2179262b5b",
+        "aGPMSettings": [
+          {
+            "strName": "Panel A",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIBattery",
+              "strFriendlyName",
+              "Battery",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null,
+              "strSubPoint",
+              "ignore",
+              "strCondMonitor01",
+              "IsReadyHeat"
+            ]
+          }
+        ]
+      },
+      {
+        "strName": "ItmWeaponPocketKnife01",
+        "fX": 22.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "df002c94-e77d-4114-8f69-ccbe8a1565ba",
+        "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972"
+      },
+      {
+        "strName": "ItmPartsScreen01",
+        "fX": 22.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "740755a1-476a-4003-b274-cc5b24476065",
+        "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972"
+      },
+      {
+        "strName": "ItmComponentMotor01",
+        "fX": 22.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "ea9e80f2-d686-4293-9b0c-48c6d6cd6784",
+        "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972"
+      },
+      {
+        "strName": "OutfitPS01Dmg",
+        "fX": 22.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "2b2b4732-5e72-4d49-b52d-8d8ca1d364c4",
         "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972"
       },
       {
@@ -17666,160 +17896,8 @@
         "fX": 22.5,
         "fY": 2.5,
         "fRotation": 0.0,
-        "strID": "0a03f044-e521-44e1-b486-08e3fb980db0",
-        "strSlotParentID": "6a3280bb-7b23-444c-a9ab-d1531674b317"
-      },
-      {
-        "strName": "OutfitHelmet02",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "01d2b733-f2b9-4606-9ec7-ae06807604dc",
-        "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972"
-      },
-      {
-        "strName": "ItmPillBottle01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "56f72f48-eaa8-49bf-9c93-a97d9bbf10e3",
-        "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "537af6c8-ec04-4072-bcbd-f4332d21d39e",
-        "strParentID": "56f72f48-eaa8-49bf-9c93-a97d9bbf10e3"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "1b1d594a-c858-4ea4-bb82-701ce759c9cc",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "84a5dd3f-326d-48fc-a228-d894be1bb270",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "43964999-b904-45b2-8aff-0d1c99713b39",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "d139a3b7-301d-439b-8852-ae18a3705f30",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "e9a48af6-d48f-4281-b237-3698747f4476",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "d1a48db8-2d66-4558-ac69-2b46e348b8cd",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "66de815b-5cb2-4d7c-9fff-6d456a16967c",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "ea850be0-5119-498a-8451-564d06874e03",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "b0953bbb-1684-487f-a01e-c39fae19fd37",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "4b9966a4-3dbf-4ad7-b551-2767e9efa1eb",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "8f76967b-cbcc-4d45-ab9f-e6e06160fd10",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "366faeaa-fe35-4f3d-8378-d6e0e4334eed",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "38797f5e-3936-4174-8a13-5ba1d74fc4fe",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "dcacaae3-0fd9-43a9-ad8b-d789e1cbb015",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmPillPainkillerMinor01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "1e4763b8-81d4-4374-9564-7553e662fdce",
-        "strParentID": "537af6c8-ec04-4072-bcbd-f4332d21d39e"
-      },
-      {
-        "strName": "ItmToolDrill01",
-        "fX": 22.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "49ed22ad-a571-4369-97e6-a2b893816587",
-        "strParentID": "bce9ece2-b2d8-46d6-a506-245d67ee6972"
+        "strID": "75bef544-e278-4186-867d-e14060e6544d",
+        "strSlotParentID": "2b2b4732-5e72-4d49-b52d-8d8ca1d364c4"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -18417,62 +18495,6 @@
         "strID": "6a8052e2-9fe0-4092-95ab-49a2da8f6f43"
       },
       {
-        "strName": "OutfitHelmet02Dmg",
-        "fX": -8.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "674e109c-29c0-425f-924a-5a6e5a25f5ef",
-        "strParentID": "0c396a39-0133-468c-869d-452aff572aa1"
-      },
-      {
-        "strName": "ItmPartsScreen01",
-        "fX": -8.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "e4a49c46-1799-46f6-b448-862600f05d42",
-        "strParentID": "0c396a39-0133-468c-869d-452aff572aa1"
-      },
-      {
-        "strName": "ItmPartsScreen01",
-        "fX": -8.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "9e0b9938-7021-422b-a608-94d1986b1492",
-        "strParentID": "0c396a39-0133-468c-869d-452aff572aa1"
-      },
-      {
-        "strName": "ItmPartsScreen01",
-        "fX": -8.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "ce1311ea-bbfa-4825-a3e3-6ef4ffcb64f0",
-        "strParentID": "0c396a39-0133-468c-869d-452aff572aa1"
-      },
-      {
-        "strName": "ItmComponentMobo01",
-        "fX": -8.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "13e04a15-911a-4ae0-97eb-330d87d8dfb6",
-        "strParentID": "0c396a39-0133-468c-869d-452aff572aa1"
-      },
-      {
-        "strName": "ItmWeaponKnife01",
-        "fX": -8.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "b05607f5-231a-41e2-b7aa-1a3d73206fc5",
-        "strParentID": "0c396a39-0133-468c-869d-452aff572aa1"
-      },
-      {
-        "strName": "ItmSealTemp01Loose",
-        "fX": -8.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "0a24f48b-802d-4e61-8b77-af1b691ae8ce",
-        "strParentID": "0c396a39-0133-468c-869d-452aff572aa1"
-      },
-      {
         "strName": "ItmCrate01Lock",
         "fX": -8.5,
         "fY": -0.5,
@@ -18725,6 +18747,94 @@
         "strID": "b3f3bc9f-efb7-4f03-bc22-95c542be837c"
       },
       {
+        "strName": "OutfitCargoPants03",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "271d4c81-1ca7-4fec-8dce-af598b4f8f67",
+        "strParentID": "8eef1eb4-efb3-42e1-b178-0ea3a44a1f73"
+      },
+      {
+        "strName": "PocketHip01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "ff293186-6c6f-4af4-818a-b26efb350235",
+        "strSlotParentID": "271d4c81-1ca7-4fec-8dce-af598b4f8f67"
+      },
+      {
+        "strName": "PocketHip01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "6b9e743f-3e40-4224-86dd-c7f2db6b270c",
+        "strSlotParentID": "271d4c81-1ca7-4fec-8dce-af598b4f8f67"
+      },
+      {
+        "strName": "PocketCargo01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "887417a8-2190-4817-a214-745f1b384d35",
+        "strSlotParentID": "271d4c81-1ca7-4fec-8dce-af598b4f8f67"
+      },
+      {
+        "strName": "PocketCargo01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "3492c4f3-c39c-4c62-bac8-95002e764ed2",
+        "strSlotParentID": "271d4c81-1ca7-4fec-8dce-af598b4f8f67"
+      },
+      {
+        "strName": "OutfitTShirtBrand07b",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "96e443d9-9aee-4ff7-ba5c-a4ff96dd3f8c",
+        "strParentID": "8eef1eb4-efb3-42e1-b178-0ea3a44a1f73"
+      },
+      {
+        "strName": "ItmToolScrewDriver01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "fde8c7e4-ab6d-4623-819d-c2c86cbef8e5",
+        "strParentID": "8eef1eb4-efb3-42e1-b178-0ea3a44a1f73"
+      },
+      {
+        "strName": "ItmHeatSink01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "cc179c5f-a947-4634-a75b-c33b6a8dee45",
+        "strParentID": "8eef1eb4-efb3-42e1-b178-0ea3a44a1f73"
+      },
+      {
+        "strName": "ItmComponentMobo01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "b0b843c4-5922-428a-b270-dcdc2ea45387",
+        "strParentID": "8eef1eb4-efb3-42e1-b178-0ea3a44a1f73"
+      },
+      {
+        "strName": "ItmComponentMobo01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "476393bd-e4ac-4665-b23d-d60c825783ec",
+        "strParentID": "8eef1eb4-efb3-42e1-b178-0ea3a44a1f73"
+      },
+      {
+        "strName": "ItmPartsScreen01",
+        "fX": -8.5,
+        "fY": 2.5,
+        "fRotation": 0.0,
+        "strID": "c15413e5-1df7-40ad-b2c9-f35330113a42",
+        "strParentID": "8eef1eb4-efb3-42e1-b178-0ea3a44a1f73"
+      },
+      {
         "strName": "ItmCrate01Lock",
         "fX": -8.5,
         "fY": 2.5,
@@ -18797,78 +18907,6 @@
             ]
           }
         ]
-      },
-      {
-        "strName": "ItmComponentMobo01",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "08be394b-885a-481b-aa02-176424a61057",
-        "strParentID": "1c54e6c2-9ba0-49a1-b6b1-a5f3b58020f5"
-      },
-      {
-        "strName": "ItmHeatSink01",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "4bc534a7-d84f-4dfe-a500-30f9f5756cdb",
-        "strParentID": "1c54e6c2-9ba0-49a1-b6b1-a5f3b58020f5"
-      },
-      {
-        "strName": "ItmPartsScreen01",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "a31e3b13-6ea7-4ca7-81ae-46fd17360b6a",
-        "strParentID": "1c54e6c2-9ba0-49a1-b6b1-a5f3b58020f5"
-      },
-      {
-        "strName": "ItmBackpack02",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "cfe3d3fe-999a-493a-9c87-c57bbe3c498e",
-        "strParentID": "1c54e6c2-9ba0-49a1-b6b1-a5f3b58020f5"
-      },
-      {
-        "strName": "PocketPouchSmall01",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "079ca77e-50ca-47eb-a194-69ae11aa3047",
-        "strSlotParentID": "cfe3d3fe-999a-493a-9c87-c57bbe3c498e"
-      },
-      {
-        "strName": "PocketPouchSmall01",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "6cccf0b8-0f3c-48ae-a0d1-39faa2241db8",
-        "strSlotParentID": "cfe3d3fe-999a-493a-9c87-c57bbe3c498e"
-      },
-      {
-        "strName": "PocketPouchSmall01",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "2aa8d72c-4f1b-47fd-80df-667b3940e027",
-        "strSlotParentID": "cfe3d3fe-999a-493a-9c87-c57bbe3c498e"
-      },
-      {
-        "strName": "PocketPouchSmall01",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "523baf2e-ab7f-4612-a3ef-dab3fe3c053b",
-        "strSlotParentID": "cfe3d3fe-999a-493a-9c87-c57bbe3c498e"
-      },
-      {
-        "strName": "ItmWeaponPocketKnife01",
-        "fX": -10.5,
-        "fY": 2.5,
-        "fRotation": 0.0,
-        "strID": "2f25d384-aea5-4ffd-a385-7fbbdcda66dc",
-        "strParentID": "1c54e6c2-9ba0-49a1-b6b1-a5f3b58020f5"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -18945,65 +18983,196 @@
         ]
       },
       {
-        "strName": "ItmToolHacksaw01",
+        "strName": "OutfitCargoPants02",
         "fX": 20.5,
         "fY": -0.5,
         "fRotation": 0.0,
-        "strID": "87233084-6d65-48cb-bc0d-a8d0a0072426",
+        "strID": "d080726f-5da4-4e0d-9aee-6ea4ff3564a2",
         "strParentID": "1218f4d2-0ce4-4b04-99f5-0b80e781a1e0"
       },
       {
-        "strName": "ItmWeaponPistolEnergy01",
+        "strName": "PocketHip01",
         "fX": 20.5,
         "fY": -0.5,
         "fRotation": 0.0,
-        "strID": "1eaeb9b8-2346-4b0f-af2a-b3d3b1e55036",
+        "strID": "99d25b55-62da-44dc-984a-f9dcc97e86e3",
+        "strSlotParentID": "d080726f-5da4-4e0d-9aee-6ea4ff3564a2"
+      },
+      {
+        "strName": "PocketHip01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "eebcf2f7-0a6e-4426-9af1-0dcf7f20da05",
+        "strSlotParentID": "d080726f-5da4-4e0d-9aee-6ea4ff3564a2"
+      },
+      {
+        "strName": "PocketCargo01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "ba213f52-9840-4bd6-9ab2-f57b30795f62",
+        "strSlotParentID": "d080726f-5da4-4e0d-9aee-6ea4ff3564a2"
+      },
+      {
+        "strName": "PocketCargo01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "2edf15f8-74d0-44e7-97d5-96cfde4aa4de",
+        "strSlotParentID": "d080726f-5da4-4e0d-9aee-6ea4ff3564a2"
+      },
+      {
+        "strName": "ItmPillBottle03",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "fb5144ad-5e0a-4e53-874a-54b082c498b0",
         "strParentID": "1218f4d2-0ce4-4b04-99f5-0b80e781a1e0"
       },
       {
-        "strName": "ItmBackpack03",
+        "strName": "ItmPillAntibiotic01",
         "fX": 20.5,
         "fY": -0.5,
         "fRotation": 0.0,
-        "strID": "269f502f-15fc-487e-a972-e208b10b4398",
+        "strID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3",
+        "strParentID": "fb5144ad-5e0a-4e53-874a-54b082c498b0"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "ab3eaf3b-d3de-4bdb-8a01-0232f6e6d87a",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "2c4b9987-b9d1-4344-8c57-749028aa72f9",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "c8efbde3-be4f-40a8-9c5e-d7fcd5af53a3",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "30a25c3e-0f3c-46a2-b96d-069aa7398c08",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "9545a1f2-b6cd-46a9-bc8f-540d9e4e7e97",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "d8df032d-b87e-4419-ae75-2058fef89370",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "76d5619b-b720-46ec-95fc-26e94f449511",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "ce912a98-9486-42cb-8444-ca032e38dda9",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "6a87e457-3ed3-4e1d-9dca-31c0ffad7233",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "31d8b2c4-bf09-4da7-92d6-85dd30f921f6",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "5aaac6a4-7e82-4fb4-87bd-bf52bf585579",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "45ffc6ce-d7dc-4f9a-a2d2-94802d2e0325",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "7d5634b4-7bb2-4eae-86e5-f069dcabd876",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "ae078dd4-a168-4025-9070-573f699b25cc",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmPillAntibiotic01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "62ec46a7-0c02-4ccf-b2fb-f08e79e46da8",
+        "strParentID": "a0cc7408-dba2-441d-b12b-4d44dde08ae3"
+      },
+      {
+        "strName": "ItmHeatSink01",
+        "fX": 20.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "ef832e5a-3a04-4c7e-b6e2-2d1bc7c02f78",
         "strParentID": "1218f4d2-0ce4-4b04-99f5-0b80e781a1e0"
       },
       {
-        "strName": "PocketPouchSmall01",
+        "strName": "ItmPartsScreen01",
         "fX": 20.5,
         "fY": -0.5,
         "fRotation": 0.0,
-        "strID": "a780880b-3c41-4e9e-8baf-0525aaac29d6",
-        "strSlotParentID": "269f502f-15fc-487e-a972-e208b10b4398"
-      },
-      {
-        "strName": "ItmBookEnvManual01",
-        "fX": 20.5,
-        "fY": -0.5,
-        "fRotation": 0.0,
-        "strID": "75283d98-4896-4581-b245-dc671a932fee",
-        "strParentID": "1218f4d2-0ce4-4b04-99f5-0b80e781a1e0",
-        "aGPMSettings": [
-          {
-            "strName": "Panel A",
-            "dictGUIPropMap": [
-              "strGUIPrefab",
-              "GUIMultiSheet",
-              "strFriendlyName",
-              "Environmental Cert",
-              "strGUIPrefabRight",
-              null,
-              "strGUIPrefabLeft",
-              null,
-              "strGUIPrefabUp",
-              null,
-              "strGUIPrefabDown",
-              null,
-              "strManual",
-              "Environmental"
-            ]
-          }
-        ]
+        "strID": "b07fbe5f-bb0c-4984-bc2a-4b16c86c3585",
+        "strParentID": "1218f4d2-0ce4-4b04-99f5-0b80e781a1e0"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -19038,6 +19207,123 @@
             ]
           }
         ]
+      },
+      {
+        "strName": "ItmDocumentOgiso01Loose",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "b676e464-6313-4eab-8e5a-b7a3c0c938e1",
+        "strParentID": "b9710542-5772-46d0-9652-ef5c10f8e742",
+        "aGPMSettings": [
+          {
+            "strName": "Panel OneSheet",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIOneSheet",
+              "strFriendlyName",
+              "Ogiso's Register Work Safety",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              null,
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null,
+              "strPNG",
+              "manuals/Ogiso's Register Work Safety Poster/000.png"
+            ]
+          }
+        ]
+      },
+      {
+        "strName": "ItmToolScrewDriver01",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "3e94f731-4477-4397-82e4-4541d62cbdda",
+        "strParentID": "b9710542-5772-46d0-9652-ef5c10f8e742"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "e1d07ac9-fbb0-4f8c-b97b-4714d4a8f142",
+        "strParentID": "b9710542-5772-46d0-9652-ef5c10f8e742"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "8141ae3f-1a13-4280-87bf-ab9ee05a473a",
+        "strParentID": "e1d07ac9-fbb0-4f8c-b97b-4714d4a8f142"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "69541361-72b8-402d-8431-4e4ac23df829",
+        "strParentID": "e1d07ac9-fbb0-4f8c-b97b-4714d4a8f142"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "4e162f11-eb45-4909-a3f6-918e5b9f4767",
+        "strParentID": "e1d07ac9-fbb0-4f8c-b97b-4714d4a8f142"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "c5f94a65-4097-4903-909f-04c503303ad2",
+        "strParentID": "e1d07ac9-fbb0-4f8c-b97b-4714d4a8f142"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "2258c50d-a77f-4e3d-82c2-c83e741a8ba3",
+        "strParentID": "e1d07ac9-fbb0-4f8c-b97b-4714d4a8f142"
+      },
+      {
+        "strName": "ItmScrapClothClean",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "ffb953a9-869c-40e8-9270-7cc6ba2ec52b",
+        "strParentID": "e1d07ac9-fbb0-4f8c-b97b-4714d4a8f142"
+      },
+      {
+        "strName": "ItmBackpack03",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "bbdf8fc7-8d8e-400a-a326-4c8ca8ffac47",
+        "strParentID": "b9710542-5772-46d0-9652-ef5c10f8e742"
+      },
+      {
+        "strName": "PocketPouchSmall01",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "dc20eec5-fce9-415a-8ad0-c3a39d7f3bfb",
+        "strSlotParentID": "bbdf8fc7-8d8e-400a-a326-4c8ca8ffac47"
+      },
+      {
+        "strName": "ItmTrencherNachoFiesta",
+        "fX": 22.5,
+        "fY": -0.5,
+        "fRotation": 0.0,
+        "strID": "91f934a7-4a23-4ceb-8ae5-32783585a52e",
+        "strParentID": "b9710542-5772-46d0-9652-ef5c10f8e742"
       },
       {
         "strName": "ItmCrate01Lock",
@@ -19221,13 +19507,13 @@
           {
             "CondName": "StatDamage",
             "Chance": 1.0,
-            "Amount": 0.00300184712783704,
+            "Amount": 0.00400184712783704,
             "NegativeValue": false
           }
         ]
       },
       {
-        "strName": "ItmAirPump01Off",
+        "strName": "ItmAirPump01OnG",
         "fX": 13.0,
         "fY": -10.0,
         "fRotation": 180.0,
@@ -19290,7 +19576,7 @@
           {
             "CondName": "StatDamage",
             "Chance": 1.0,
-            "Amount": 0.00300164803975876,
+            "Amount": 0.00350164803975876,
             "NegativeValue": false
           }
         ]
@@ -19918,56 +20204,56 @@
         "fX": -17.0,
         "fY": 17.0,
         "fRotation": 0.0,
-        "strID": "941229a1-46fe-47a7-b127-aae9acbbe1f2"
+        "strID": "83f10bbc-90a1-4927-8eac-103c39da004b"
       },
       {
         "strName": "Compartment",
         "fX": 3.0,
         "fY": 15.0,
         "fRotation": 0.0,
-        "strID": "855a3d0c-0f7d-45e9-b095-35ffc05319fd"
+        "strID": "e0534b21-fe20-440d-8d49-e4a8e748296b"
       },
       {
         "strName": "Compartment",
         "fX": 8.0,
         "fY": 12.0,
         "fRotation": 0.0,
-        "strID": "01de20b7-a60e-4eaa-afdd-91542a099230"
+        "strID": "c39571a7-f4a1-4eb5-8326-2ee6b64537e1"
       },
       {
         "strName": "Compartment",
         "fX": -2.0,
         "fY": 6.0,
         "fRotation": 0.0,
-        "strID": "8a0e3951-bbb5-4588-93bf-c23c71612126"
+        "strID": "cd35c0fa-2287-49d8-87c8-c4781ab4192e"
       },
       {
         "strName": "Compartment",
         "fX": -5.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "6b3076b0-250b-4700-b496-9a0a692224c5"
+        "strID": "c4dc7a44-3786-4924-b713-3fc9b2f0bf1c"
       },
       {
         "strName": "Compartment",
         "fX": 13.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "f8df892e-7842-4789-b06c-ef0f83a11275"
+        "strID": "ee1fec8c-bed0-4f95-9206-064bc7f910c9"
       },
       {
         "strName": "Compartment",
         "fX": -3.0,
         "fY": -5.0,
         "fRotation": 0.0,
-        "strID": "e7e7434e-f1eb-465f-87c2-3d21172f4dee"
+        "strID": "1e6250f5-1bf4-45b3-aea0-2bc1e4bb8536"
       },
       {
         "strName": "Compartment",
         "fX": 13.0,
         "fY": -5.0,
         "fRotation": 0.0,
-        "strID": "5cf4b54b-1cbf-4470-a63c-1a1e39dec554"
+        "strID": "6e30706a-136a-4f86-a806-c4e385e08826"
       }
     ],
     "aShallowPSpecs": [
@@ -20058,12 +20344,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -0.00306140328799372,
-      "vPosy": -0.0044662747449294,
+      "vPosx": -1.33150723178041e-05,
+      "vPosy": -1.94249795867597e-05,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -0.000113042572966005,
-      "vVelY": -0.00016491762155004,
+      "vVelX": -8.75703268203438e-06,
+      "vVelY": -1.2775389247083e-05,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -20078,57 +20364,15 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498884.6623,
-        65627498882.6441,
-        65627498880.6221,
-        65627498878.6218,
-        65627498876.6036,
-        65627498874.5955,
-        65627498872.5841,
-        65627498870.5654,
-        65627498868.5508,
-        65627498866.5472,
-        65627498864.5429,
-        65627498862.5384,
-        65627498860.5342,
-        65627498858.5145,
-        65627498856.5007,
-        65627498854.4917
+        65627498856.4309,
+        65627498854.4292
       ],
       "aPathRecentX": [
-        -0.00287067319353277,
-        -0.00264252795482302,
-        -0.00241395446739041,
-        -0.00218781665034873,
-        -0.00195965376109039,
-        -0.00173262322149901,
-        -0.00150520931234693,
-        -0.00127694810905947,
-        -0.00104913643481478,
-        -0.000822549556976149,
-        -0.000595826972808305,
-        -0.000368970987096855,
-        -0.00014171936288157,
-        -2.4568782296915e-05,
-        -6.27911638229522e-06,
+        -6.24032912091601e-06,
         -1.2257116823047e-07
       ],
       "aPathRecentY": [
-        -0.00418801892757528,
-        -0.00385517821855223,
-        -0.00352171273818164,
-        -0.00319180065329208,
-        -0.00285893419391829,
-        -0.00252771971759157,
-        -0.00219594594405441,
-        -0.00186293605451815,
-        -0.00153058198216104,
-        -0.00120001476325306,
-        -0.000869249562627113,
-        -0.000538289742756995,
-        -0.000206752726779862,
-        -3.58427061972344e-05,
-        -9.16042268296701e-06,
+        -9.10383678236907e-06,
         -1.78815523968264e-07
       ],
       "vAccLift": {
@@ -20147,12 +20391,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 840,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "941229a1-46fe-47a7-b127-aae9acbbe1f2",
+        "strID": "83f10bbc-90a1-4927-8eac-103c39da004b",
         "bVoid": true,
         "aTiles": [
           0,
@@ -21614,7 +21862,7 @@
         "roomValue": 43022.6980462074
       },
       {
-        "strID": "855a3d0c-0f7d-45e9-b095-35ffc05319fd",
+        "strID": "e0534b21-fe20-440d-8d49-e4a8e748296b",
         "bVoid": false,
         "aTiles": [
           114,
@@ -21635,7 +21883,7 @@
         "roomValue": 133271.315185547
       },
       {
-        "strID": "01de20b7-a60e-4eaa-afdd-91542a099230",
+        "strID": "c39571a7-f4a1-4eb5-8326-2ee6b64537e1",
         "bVoid": false,
         "aTiles": [
           260,
@@ -21709,7 +21957,7 @@
         "roomValue": 72624.692391052
       },
       {
-        "strID": "8a0e3951-bbb5-4588-93bf-c23c71612126",
+        "strID": "cd35c0fa-2287-49d8-87c8-c4781ab4192e",
         "bVoid": false,
         "aTiles": [
           532,
@@ -22076,10 +22324,10 @@
           1157
         ],
         "roomSpec": "Reactor",
-        "roomValue": 601812.947925128
+        "roomValue": 601818.89832809
       },
       {
-        "strID": "6b3076b0-250b-4700-b496-9a0a692224c5",
+        "strID": "c4dc7a44-3786-4924-b713-3fc9b2f0bf1c",
         "bVoid": false,
         "aTiles": [
           670,
@@ -22112,7 +22360,7 @@
         "roomValue": 5330.0
       },
       {
-        "strID": "f8df892e-7842-4789-b06c-ef0f83a11275",
+        "strID": "ee1fec8c-bed0-4f95-9206-064bc7f910c9",
         "bVoid": false,
         "aTiles": [
           688,
@@ -22146,7 +22394,7 @@
         "roomValue": 8018.0
       },
       {
-        "strID": "e7e7434e-f1eb-465f-87c2-3d21172f4dee",
+        "strID": "1e6250f5-1bf4-45b3-aea0-2bc1e4bb8536",
         "bVoid": false,
         "aTiles": [
           1048,
@@ -22171,7 +22419,7 @@
         "roomValue": 7562.0
       },
       {
-        "strID": "5cf4b54b-1cbf-4470-a63c-1a1e39dec554",
+        "strID": "6e30706a-136a-4f86-a806-c4e385e08826",
         "bVoid": false,
         "aTiles": [
           1064,
@@ -22206,6 +22454,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "Testudo",
     "model": "Tombolo Mk. II",
     "year": "2046",
@@ -22214,12 +22463,12 @@
     "designation": "Freighter",
     "publicName": "$TEMPLATE",
     "dimensions": "15.04m x 15.04m",
-    "fShallowMass": 20428.8048,
+    "fShallowMass": 20357.9696,
     "fShallowRCSRemass": 1498.4927928,
     "fShallowRCSRemassMax": 1498.72938943051,
-    "fShallowFusionRemain": 23557.7344868796,
-    "fFusionThrustMax": 7414314.81425311,
-    "fFusionPelletMax": 3.99950003623962,
+    "fShallowFusionRemain": 23554.9959477487,
+    "fFusionThrustMax": 7415241.65227825,
+    "fFusionPelletMax": 4.0,
     "fLastQuotedPrice": 0.0,
     "fEpochNextGrav": 65627498886.8119,
     "fBreakInMultiplier": 0.0,
@@ -22231,7 +22480,7 @@
       "7ef3d6a1-dce6-4d96-9155-30cd861ec9c1"
     ],
     "bFusionTorch": true,
-    "strXPDR": "B-FMS",
+    "strXPDR": "J-ZEW",
     "bXPDRAntenna": true,
     "bShipHidden": false,
     "bIsUnderConstruction": false,

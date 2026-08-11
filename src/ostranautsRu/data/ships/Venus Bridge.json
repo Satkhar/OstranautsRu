@@ -1,13 +1,13 @@
 [
   {
     "strName": "Venus Bridge",
-    "strRegID": "V-YKLEC",
+    "strRegID": "E-66X",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-O-16B",
+      "strID": "CO-E-66X",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "O-16B",
+      "strCondID": "E-66X",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,11 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "V-ELYQ",
-        "V-YKLEC"
+        "V-YKLEC",
+        "E-66X"
       ],
-      "strFriendlyName": "CO-O-16B",
-      "strRegIDLast": "V-YKLEC",
+      "strFriendlyName": "CO-E-66X",
+      "strRegIDLast": "E-66X",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -40999,35 +41000,35 @@
         "fX": -19.0,
         "fY": 68.0,
         "fRotation": 0.0,
-        "strID": "3b537d88-b4bd-4bde-ad68-e4a401d655b9"
+        "strID": "87290b12-be7a-4ddc-bf9b-64afb2001dd4"
       },
       {
         "strName": "Compartment",
         "fX": -5.0,
         "fY": -184.0,
         "fRotation": 0.0,
-        "strID": "e3537959-5e06-4007-936f-8eaef89f5599"
+        "strID": "5896bf61-c14b-4444-8495-cb46827be0fa"
       },
       {
         "strName": "Compartment",
         "fX": 1.0,
         "fY": -184.0,
         "fRotation": 0.0,
-        "strID": "0c5707d4-302d-43b9-968b-583dffa3e192"
+        "strID": "96cea921-df2d-420f-a858-1e121869c9d7"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": -188.0,
         "fRotation": 0.0,
-        "strID": "5339e1fb-827c-4a8f-a838-fac2028343b9"
+        "strID": "ee591e71-d4f3-404b-98b8-86621d5c5b29"
       },
       {
         "strName": "Compartment",
         "fX": -1.0,
         "fY": -197.0,
         "fRotation": 0.0,
-        "strID": "3fddb365-9504-4087-b3c9-f232b2fba0e8"
+        "strID": "0448e655-6208-4b4b-a2da-49292f78406b"
       }
     ],
     "aShallowPSpecs": [
@@ -41158,11 +41159,11 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
+      "vPosx": -1.2257116823047e-07,
       "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
+      "vVelX": -7.3542698746539e-07,
       "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
@@ -41178,10 +41179,10 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4108
+        65627498854.7353
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
         -1.78815523968264e-07
@@ -41202,12 +41203,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 680,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "3b537d88-b4bd-4bde-ad68-e4a401d655b9",
+        "strID": "87290b12-be7a-4ddc-bf9b-64afb2001dd4",
         "bVoid": true,
         "aTiles": [
           0,
@@ -50918,7 +50923,7 @@
         "roomValue": 109022.0
       },
       {
-        "strID": "e3537959-5e06-4007-936f-8eaef89f5599",
+        "strID": "5896bf61-c14b-4444-8495-cb46827be0fa",
         "bVoid": false,
         "aTiles": [
           9842,
@@ -50942,7 +50947,7 @@
         "roomValue": 3180.0
       },
       {
-        "strID": "0c5707d4-302d-43b9-968b-583dffa3e192",
+        "strID": "96cea921-df2d-420f-a858-1e121869c9d7",
         "bVoid": false,
         "aTiles": [
           9848,
@@ -50967,7 +50972,7 @@
         "roomValue": 5868.0
       },
       {
-        "strID": "5339e1fb-827c-4a8f-a838-fac2028343b9",
+        "strID": "ee591e71-d4f3-404b-98b8-86621d5c5b29",
         "bVoid": false,
         "aTiles": [
           9996,
@@ -51078,7 +51083,7 @@
         "roomValue": 41011.5993015766
       },
       {
-        "strID": "3fddb365-9504-4087-b3c9-f232b2fba0e8",
+        "strID": "0448e655-6208-4b4b-a2da-49292f78406b",
         "bVoid": false,
         "aTiles": [
           10353,
@@ -51106,6 +51111,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -51141,6 +51147,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 270,
-    "nCols": 39
+    "nCols": 39,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

@@ -131,6 +131,7 @@
   {
     "strName": "Josh Culler - Passing the Belltower.ogg",
     "strTags": [
+      "79au",
       "ExploreSpecial"
     ],
     "bLoop": false
@@ -193,6 +194,13 @@
     "bLoop": false
   },
   {
+    "strName": "Josh Culler - The Mint.ogg",
+    "strTags": [
+      "StationXinhua"
+    ],
+    "bLoop": false
+  },
+  {
     "strName": "Josh Culler - The Shredder.ogg",
     "strTags": [
       "Danger",
@@ -213,5 +221,12 @@
       "BarClub"
     ],
     "bLoop": true
+  },
+  {
+    "strName": "Josh Culler - West Lake.ogg",
+    "strTags": [
+      "StationMHNG"
+    ],
+    "bLoop": false
   }
 ]

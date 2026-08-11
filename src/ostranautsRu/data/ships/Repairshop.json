@@ -1,13 +1,13 @@
 [
   {
     "strName": "Repairshop",
-    "strRegID": "E-WQML",
+    "strRegID": "E-2VTN",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-O-E01",
+      "strID": "CO-E-2VTN",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "O-E01",
+      "strCondID": "E-2VTN",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,11 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "O-E01",
-        "E-WQML"
+        "E-WQML",
+        "E-2VTN"
       ],
-      "strFriendlyName": "CO-O-E01",
-      "strRegIDLast": "E-WQML",
+      "strFriendlyName": "CO-E-2VTN",
+      "strRegIDLast": "E-2VTN",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -4424,27 +4425,11 @@
         "strID": "f6321f84-e5b7-43cd-96d6-a7c2e719eedf"
       },
       {
-        "strName": "PocketEVAO201",
-        "fX": 2.5,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "27572bd8-5350-46b9-9638-d57438aca637",
-        "strSlotParentID": "580d3cbf-aece-4c82-a596-270b8b7b02da"
-      },
-      {
-        "strName": "PocketEVACO201",
-        "fX": 2.5,
-        "fY": -3.0,
-        "fRotation": 0.0,
-        "strID": "29da5284-d145-4c51-800b-50f44e35d629",
-        "strSlotParentID": "580d3cbf-aece-4c82-a596-270b8b7b02da"
-      },
-      {
         "strName": "PocketClipPoint01",
         "fX": 2.5,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "ff9e492e-d421-4106-8aeb-6ed18a0423e2",
+        "strID": "050e1de9-a8de-46d2-a1d7-786e82f4b5f9",
         "strSlotParentID": "580d3cbf-aece-4c82-a596-270b8b7b02da"
       },
       {
@@ -4452,7 +4437,23 @@
         "fX": 2.5,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "84ffb11c-3d9b-4320-85e5-bbd616323a05",
+        "strID": "e248470a-6ae5-4d63-a37e-2fc443b3db9e",
+        "strSlotParentID": "580d3cbf-aece-4c82-a596-270b8b7b02da"
+      },
+      {
+        "strName": "PocketEVAO201",
+        "fX": 2.5,
+        "fY": -3.0,
+        "fRotation": 0.0,
+        "strID": "50532aee-d308-4c51-91a3-1a06673e5301",
+        "strSlotParentID": "580d3cbf-aece-4c82-a596-270b8b7b02da"
+      },
+      {
+        "strName": "PocketEVACO201",
+        "fX": 2.5,
+        "fY": -3.0,
+        "fRotation": 0.0,
+        "strID": "5cdb2b69-1419-49bf-8905-b2083ff8123d",
         "strSlotParentID": "580d3cbf-aece-4c82-a596-270b8b7b02da"
       },
       {
@@ -4474,7 +4475,7 @@
         "fX": 5.0,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "62d34f82-c348-45be-ba39-3b81a0157cc4",
+        "strID": "6501572d-5df0-444c-99e5-470a8dfa8c85",
         "strSlotParentID": "c608a1ce-a0f4-4289-a746-44cfe832243f"
       },
       {
@@ -4549,7 +4550,7 @@
         "fX": 7.0,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "7bc7f332-6f6e-46ff-b791-4c21a7764d1b",
+        "strID": "db58e6a5-13c7-4cae-a038-878c3c6ed1e2",
         "strSlotParentID": "1f630af5-4f50-4a9f-8ecc-3c8af248fcba"
       },
       {
@@ -4557,7 +4558,7 @@
         "fX": 7.0,
         "fY": -3.0,
         "fRotation": 0.0,
-        "strID": "50b20b50-f797-4e0e-987b-370efe77d1bb",
+        "strID": "bf4b48ba-e9db-4820-875a-596dce802e1b",
         "strSlotParentID": "1f630af5-4f50-4a9f-8ecc-3c8af248fcba"
       },
       {
@@ -4682,14 +4683,14 @@
         "fX": -9.0,
         "fY": 9.0,
         "fRotation": 0.0,
-        "strID": "0251c94a-8a5d-4347-8d0f-550b51e0a972"
+        "strID": "8f045fd5-2ea8-49a4-b6de-5f64277d5cc5"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": 7.0,
         "fRotation": 0.0,
-        "strID": "97788fde-41b6-4e23-8cc2-60a5075c6cfc"
+        "strID": "960ad18b-8a96-42bb-b624-2e54ec98924f"
       }
     ],
     "vShipPos": {
@@ -4698,11 +4699,11 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
+      "vPosx": -1.2257116823047e-07,
       "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
+      "vVelX": -7.3542698746539e-07,
       "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
@@ -4718,10 +4719,10 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.411
+        65627498854.7455
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
         -1.78815523968264e-07
@@ -4742,12 +4743,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 440,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "0251c94a-8a5d-4347-8d0f-550b51e0a972",
+        "strID": "8f045fd5-2ea8-49a4-b6de-5f64277d5cc5",
         "bVoid": true,
         "aTiles": [
           0,
@@ -4839,7 +4844,7 @@
         "roomValue": 0.0
       },
       {
-        "strID": "97788fde-41b6-4e23-8cc2-60a5075c6cfc",
+        "strID": "960ad18b-8a96-42bb-b624-2e54ec98924f",
         "bVoid": false,
         "aTiles": [
           52,
@@ -5156,6 +5161,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -5191,6 +5197,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 19,
-    "nCols": 25
+    "nCols": 25,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

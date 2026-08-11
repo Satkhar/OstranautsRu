@@ -104,10 +104,10 @@
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [
-      "PLOT_Merga_WhispersFoundTriggerReply,[us],[them]"
+      "PLOT_Merga_WhispersFoundTriggerReply"
     ],
     "fDuration": 0.0,
-    "strThemType": "Other",
+    "strThemType": "Self",
     "nLogging": 1,
     "strColor": "Dialogue",
     "bRecheckThisPlot": true,
@@ -122,12 +122,12 @@
   {
     "strName": "PLOT_Merga_WhispersFoundTriggerReply",
     "strTitle": "Strange Call from Ursula K.",
-    "strDesc": "Ursula K. says she noticed [us] [was] looking closely into black handprint deaths and the Camellia Middlemist case. They're connected, and Detective [3rd] knows more. You should visit the Detective in a bar called Sol Vermelho Lounge, on Encantado aerostat. If you can't get a ship downwell to the aerostat, you can take the PASS system from the Venus Orbital (VORB).",
+    "strDesc": "Ursula K. says she noticed [us] [was] looking closely into black handprint deaths and the Camellia Middlemist case. They're connected, and Detective [3rd] knows more. You should visit the Detective in a bar called Sol Vermelho Lounge, on Encantado aerostat.",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
     "aInverse": [],
     "fDuration": 0.0,
-    "strThemType": "Other",
+    "strThemType": "Self",
     "nLogging": 1,
     "strColor": "Dialogue",
     "LootCondsUs": null,
@@ -241,7 +241,7 @@
   {
     "strName": "PLOT_Merga_WhispersFound01",
     "strTitle": "View News: Beloved Entertainer Missing",
-    "strDesc": "[us] [watches] [them] more closely and [learns] about the disappearance of Camellia Middlemist, a famous lounge singer from Venus.",
+    "strDesc": "A knot of curious spacers gather around the television and murmur to one another as the OWNG \"News in Brief\" program updates the Inner Planets on the latest goings on. \n\nYou cram yourself between two distraught union workers in EVA suits to catch a glimpse of what is causing such a stir. On screen you see footage of a beautiful woman in a red dress. The montage moves through sequences in rapid pace: the woman on stage singing in a moody lounge ahead of velvet drapes, the same woman fleeing paparazzi photographers and pulling her sunglasses down over her eyes, a sequence of photographs of her arm-in-arm with a dashing athlete you don't recognize. \n\nSuperimposed above all of this is an alarming chyron scrolling in bold letters: \n\nVENUSIAN POP ICON CAMILLIA MIDDLEMIST, AKA MISS M, STILL MISSING.\n\nBeside you a young woman lowers her head and brings her hand to her eyes.\n\n\"That arrogant fucker,\" she mutters to nobody in particular.\n\n\"Who?\" you ask.\n\n\"Who do you think,\" she says, and nods towards the screen. The footage shows the dashing athlete again, Rex Korin, this time stepping into a nimble RCS racer at the Encantado Grand Prix. Later footage shows Korin hoisting the trophy.\n\n\"Those hotshit nitro-burners are all the same,\" the woman says, and then walks away to gather herself. \n\nA sidebar shows a schedule for the upcoming broadcast. Most of the spacers gathered seem glued to the TV.\n",
     "strActionGroup": "Use",
     "strTooltip": "Pay more attention to the news to learn details about a beloved entertainer missing from Venus.",
     "bIgnoreFeelings": true,
@@ -249,8 +249,6 @@
       "PLOT_Merga_WhispersFound01Reply"
     ],
     "fDuration": 0.0005,
-    "strThemType": "Other",
-    "nLogging": 1,
     "strColor": "Dialogue",
     "strTargetPoint": "use",
     "fTargetPointRange": 5.0,
@@ -260,27 +258,34 @@
     "LootCondsUs": null,
     "LootCondsThem": null,
     "CTTestUs": "CTPLOT_Merga_WhispersFound01Ready",
-    "CTTestThem": "TIsTV01News"
+    "CTTestThem": "TIsTV01News",
+    "fForcedChance": 1,
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "bPause": true
   },
   {
     "strName": "PLOT_Merga_WhispersFound01Reply",
-    "strTitle": "View News: Beloved Entertainer Missing",
-    "strDesc": "[them] [learns] that Camellia Middlemist, aka Miss M, went missing without a trace, creating a major media sensation in and around Venus. Her spouse, a champion Encantado circuit racer, has been brought in for questioning by authorities.",
+    "strTitle": "Newsroom with Trevor Bank: Who Was Miss M?",
+    "strDesc": "The program begins as it always does: a brief animation of the title that zooms in on the host's name before it races off through a render of the Inner System, passing above all the planets until eventually landing on Mars and falling into an austere studio where Banks sits beside his cohost, Weihan Wing. \n\nBanks, usually a model of stoicism and state-enforced Martian \"objectivity,\" seems tired and sad. The host reports that the hour will be dedicated to a history of the missing Miss M. The proceedings carry a distinct elegiac tone. \n\nBefore this, Banks restates the obvious: Camellia Middlemist, famed Venusian pop icon beloved system wide, has been missing for nearly four days. The authorities have brought in Rex Korin, her recent spouse, for questioning. No leads have been made in the case. \n\nThe host throws to Weihan, who offers a survey of Middlemist's rich biography.\n",
     "strActionGroup": "Use",
     "bIgnoreFeelings": true,
-    "aInverse": [],
-    "fDuration": 0.0,
-    "strThemType": "Other",
-    "nLogging": 1,
     "strColor": "Dialogue",
-    "strTargetPoint": "use",
-    "fTargetPointRange": 5.0,
-    "strAnim": "Yes",
     "bRecheckThisPlot": true,
     "LootCondsUs": null,
     "LootCondsThem": "CONDPLOT_Merga_WhispersFound01",
     "CTTestUs": null,
-    "CTTestThem": null
+    "CTTestThem": null,
+    "fForcedChance": 1,
+    "aInverse": [
+      "PLOT_Merga_WhispersFound01Reply3"
+    ],
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "strThemType": "Self",
+    "bPause": true
   },
   {
     "strName": "PLOT_Merga_WhispersFound02",
@@ -332,7 +337,6 @@
     "strDesc": "Another one of those bodies was found with the black handprint on their body, this time around Venus. Was it that missing celebrity? Damndest thing...",
     "strActionGroup": "Ship",
     "bIgnoreFeelings": true,
-    "aInverse": [],
     "bSocial": true,
     "bOpener": false,
     "nLogging": 1,
@@ -346,7 +350,6 @@
     "strDesc": "I can't stop thinking about Miss M going missing from her home on Encantado aerostat, over on Venus? My money says [3rd] had something to do with it. I don't care how many Grande Prêmio races [3rd-contractHas] nabbed. That one is shady.",
     "strActionGroup": "Ship",
     "bIgnoreFeelings": true,
-    "aInverse": [],
     "bSocial": true,
     "bOpener": false,
     "nLogging": 1,
@@ -1686,7 +1689,7 @@
   {
     "strName": "PLOT_Merga_SignsDiscussed05_Journalist_Alibi",
     "strTitle": "Ask for Alibi",
-    "strDesc": "[them] [says] [them-subj] [was] at the office in NewCal interviewing the lead counsel representing the owner of the Sol Vermelho Lounge for an upcoming story about race fixing. The interview was several hours long and video taped.",
+    "strDesc": "[us] [says] [us-subj] [was] at the office in NewCal interviewing the lead counsel representing the owner of the Sol Vermelho Lounge for an upcoming story about race fixing. The interview was several hours long and video taped.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,
     "aInverse": [],
@@ -2153,8 +2156,8 @@
   },
   {
     "strName": "PLOT_Merga_Present_Evidence_Mogul_Clue0",
-    "strTitle": "",
-    "strDesc": "",
+    "strTitle": "Mogul Clue Zero",
+    "strDesc": "[us] [says] you don't have much. Try pressing them for an alibi as a start.",
     "aInverse": [
       "PLOT_Merga_MergaEngaged01_Present_Suspects,[us],[them]"
     ],
@@ -2170,13 +2173,13 @@
     "bHumanOnly": false,
     "LootCondsUs": "",
     "LootCondsThem": null,
-    "CTTestUs": "TIsPlot_Merga_Mogul_CluesFound00",
-    "CTTestThem": null
+    "CTTestUs": null,
+    "CTTestThem": "TIsPlot_Merga_Mogul_CluesFound00"
   },
   {
     "strName": "PLOT_Merga_Present_Evidence_Mogul_Clue1",
-    "strTitle": "",
-    "strDesc": "",
+    "strTitle": "Mogul Clue One",
+    "strDesc": "[us] [says] breaking an alibi with a lawyer involved is almost impossible, especially that lawyer. Sounds like a dead end, for now.",
     "aInverse": [
       "PLOT_Merga_MergaEngaged01_Present_Suspects,[us],[them]"
     ],
@@ -2192,8 +2195,8 @@
     "bHumanOnly": false,
     "LootCondsUs": "",
     "LootCondsThem": null,
-    "CTTestUs": "TIsPlot_Merga_Mogul_CluesFound01",
-    "CTTestThem": null
+    "CTTestUs": null,
+    "CTTestThem": "TIsPlot_Merga_Mogul_CluesFound01"
   },
   {
     "strName": "PLOT_Merga_Present_Evidence_Mogul_Clue2",
@@ -2455,8 +2458,8 @@
   },
   {
     "strName": "PLOT_Merga_Present_Evidence_Journalist_Clue0",
-    "strTitle": "",
-    "strDesc": "",
+    "strTitle": "Journalist Clue Zero",
+    "strDesc": "[us] [says] you don't have much. Try pressing them for an alibi as a start.",
     "aInverse": [
       "PLOT_Merga_MergaEngaged01_Present_Suspects,[us],[them]"
     ],
@@ -2472,13 +2475,13 @@
     "bHumanOnly": false,
     "LootCondsUs": "",
     "LootCondsThem": null,
-    "CTTestUs": "TIsPlot_Merga_Journalist_CluesFound00",
-    "CTTestThem": null
+    "CTTestUs": null,
+    "CTTestThem": "TIsPlot_Merga_Journalist_CluesFound00"
   },
   {
     "strName": "PLOT_Merga_Present_Evidence_Journalist_Clue1",
-    "strTitle": "",
-    "strDesc": "",
+    "strTitle": "Journalist Clue One",
+    "strDesc": "[us] [says] running that alibi against the lawyer of a big shot club owner might be an uphill climb. Sounds like a dead end, for now.",
     "aInverse": [
       "PLOT_Merga_MergaEngaged01_Present_Suspects,[us],[them]"
     ],
@@ -2494,8 +2497,8 @@
     "bHumanOnly": false,
     "LootCondsUs": "",
     "LootCondsThem": null,
-    "CTTestUs": "TIsPlot_Merga_Journalist_CluesFound01",
-    "CTTestThem": null
+    "CTTestUs": null,
+    "CTTestThem": "TIsPlot_Merga_Journalist_CluesFound01"
   },
   {
     "strName": "PLOT_Merga_Present_Evidence_Journalist_Clue2",
@@ -3111,7 +3114,7 @@
   {
     "strName": "ENCPLOT_Merga_SuperfanBossStart",
     "strTitle": "Confronting the Superfan",
-    "strDesc": "You find the superfan and grill them about the footage you found. It's a strange interrogation at first. Every question and demand is met with a giggle or coy smile, no matter how serious the matter at hand.\n\nMaybe sensing an angle, your detective partner lays on the bad cop act, lacing their tone with parental admonishments and scolding. The dam breaks. In an instant the superfan's eerie smile melts into an expression of childish rage and confusion.\n\n\"He promised,\" the superfan manages through bitter tears. \"He promised to make her love me.\"\n\n\"Who promised?\"\n\n\"The cloaked one. With hollow eyes.\"\n\n\"I need you to tell me exactly what he said.\"\n\n\"He said if I told him where Miss M was that night that he would give her the gifts I bought her. That she wouldn't refuse them anymore. That she would take me instead of that awful cop she was always with.\"\n\n\"What cop,\" the detective asks.\n\n\"You know what cop,\" the superfan replies. \"Your little friend. Tanner.\"\n\n\"And if he couldn't? Couldn't convince her?\"\n\n \"He promised,\" the superfan tries. \"That he would make her pay. For choosing Tanner instead of me. Oh god I'm so sorry…\"\n\nThe superfan breaks into racking sobs and continues pleading the detective and Miss M for forgiveness for what they've done.",
+    "strDesc": "You find the superfan and grill them about the footage you found. It's a strange interrogation at first. Every question and demand is met with a giggle or coy smile, no matter how serious the matter at hand.\n\nMaybe sensing an angle, your detective partner lays on the bad cop act, lacing their tone with parental admonishments and scolding. The dam breaks. In an instant the superfan's eerie smile melts into an expression of childish rage and confusion.\n\n\"He promised,\" the superfan manages through bitter tears. \"He promised to make her love me.\"\n\n\"Who promised?\"\n\n\"The cloaked one. With hollow eyes.\"\n\n\"I need you to tell me exactly what he said.\"\n\n\"He said if I told him where Miss M was that night that he would give her the gifts I bought her. That she wouldn't refuse them anymore. That she would take me instead of that awful cop she was always with.\"\n\n\"What cop,\" the detective asks.\n\n\"You know what cop,\" the superfan replies. \"Your little friend. Tanner.\"\n\n\"And if he couldn't? Couldn't convince her?\"\n\n \"He promised,\" the superfan tries. \"That he would make her pay. For choosing Tanner instead of me. Oh god I'm so sorry...\"\n\nThe superfan breaks into racking sobs and continues pleading the detective and Miss M for forgiveness for what they've done.",
     "strColor": "Dialogue",
     "aInverse": [
       "ENCPlot_Merga_Superfan_Arrest",
@@ -3320,7 +3323,7 @@
   {
     "strName": "ENCPlot_Merga_Boss_GoXXX3",
     "strTitle": "Confront the Form",
-    "strDesc": "\"Police! Hands behind your head,\" shouts the detective before drawing their weapon. In an instant the form blinks a hundred and eighty degrees and freezes as still as a photograph. A pale face sits atop the creature and stares through you with enormous hollow eyes. Your entire body goes cold and you are unable to move. Your vision blurs and in a second instant the form is gone, leaving behind it nothing but the distinct odor of burned carbon. \n\nOn closer inspection the board reveals a nearly incomprehensible conspiracy stretching across the entire system over decades. Just when the story seems to coalesce there are pieces missing, some leaving behind charred remains. The longer you stare at the story the less sense it seems to make. Two names stand out, however: Ursula and Philip.\n\nWhen you finally tear yourself away from the board you see the detective standing in a dark corner above a filthy cot surrounded by jars of various fluids. The body on the makeshift bed is in the fetal position, turned away from you, its pale lower back exposed.\n\nA black bruise stares up at you from Josephus Tanner's long dead body. It is in the shape of a long fingered hand.\n\nThe detective turns to you with a grim expression, their eyes welling up with tears.\n\n\"I have no idea what Tanner was looking into here. But it was dangerous. And that…thing we just saw? I never want to see anything like it again. I don't know how you feel about it but I suggest we bury this. All of it. It's the only way I'd feel safe.\"",
+    "strDesc": "\"Police! Hands behind your head,\" shouts the detective before drawing their weapon. In an instant the form blinks a hundred and eighty degrees and freezes as still as a photograph. A pale face sits atop the creature and stares through you with enormous hollow eyes. Your entire body goes cold and you are unable to move. Your vision blurs and in a second instant the form is gone, leaving behind it nothing but the distinct odor of burned carbon. \n\nOn closer inspection the board reveals a nearly incomprehensible conspiracy stretching across the entire system over decades. Just when the story seems to coalesce there are pieces missing, some leaving behind charred remains. The longer you stare at the story the less sense it seems to make. Two names stand out, however: Ursula and Philip.\n\nWhen you finally tear yourself away from the board you see the detective standing in a dark corner above a filthy cot surrounded by jars of various fluids. The body on the makeshift bed is in the fetal position, turned away from you, its pale lower back exposed.\n\nA black bruise stares up at you from Josephus Tanner's long dead body. It is in the shape of a long fingered hand.\n\nThe detective turns to you with a grim expression, their eyes welling up with tears.\n\n\"I have no idea what Tanner was looking into here. But it was dangerous. And that...thing we just saw? I never want to see anything like it again. I don't know how you feel about it but I suggest we bury this. All of it. It's the only way I'd feel safe.\"",
     "strColor": "Dialogue",
     "aInverse": [
       "ENCPlot_Merga_Boss_BuryEnding",
@@ -4547,6 +4550,43 @@
     "LootCondsUs": "CONDPLOT_Merga_EndTriggerUs",
     "LootCTsThem": null,
     "CTTestUs": null,
-    "CTTestThem": null
+    "CTTestThem": null,
+    "strAchievementUnlock": "ACH_PLOT_MERGA"
+  },
+  {
+    "strName": "PLOT_Merga_WhispersFound01Reply3",
+    "strTitle": "Watch the Biography of Miss M",
+    "strDesc": "According to the broadcast, Camellia Middlemist was born in 2049 on NewCal, the year of the aerostat's establishment. Although there is ample evidence disputing this fact, many consider her to be the first person born to Venus, and for that reason she grew up as a child star in the system.\n\nAfter acting in various feature films for the Xinhua media conglomerate Peacock Pictures, Middlemist abandoned the film industry and struggled with addiction in her teenage years. She fell into obscurity for almost a decade before emerging, somewhat suddenly, on the Encantado aerostat in 2076, where she began a singing residency at the Sol Vermelho Lounge, a bar overlooking the Encantado Grand Prix. \n\nBecause the Vermelho is owned by imprisoned crime boss Helio Hora and is the primary haunt for the Briar Rose piracy syndicate, it is rumored that organized crime is at least somewhat responsible for Middlemist's return. \n\nHer reemergence created an immediate media sensation, a redemption story that has captivated the hyperactive Venusian tabloid press for years and created a loyal and sometimes ravenous fanbase. In 2078, a year before her disappearance,  she began a very public relationship leading to a whirlwind marriage to champion Encantado Grand Prix racer Rex Korin. \n\nAs Weihan closes his segment, he sends the broadcast back to Banks, who offers a heartfelt plea to anyone watching with information on Miss M to please contact authorities as soon as possible. \n\nEnraptured by the program, you look around to find that most of the spacers are still standing with you. A preview of the next program flashes on the screen: \"Spotlight: Blood on the Rose, a History of Helio Hora\"\n",
+    "fForcedChance": 1,
+    "strColor": "Dialogue",
+    "aInverse": [
+      "PLOT_Merga_WhispersFound01Reply4"
+    ],
+    "strActionGroup": "Use",
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "bPause": true,
+    "bIgnoreFeelings": true,
+    "bRecheckThisPlot": true
+  },
+  {
+    "strName": "PLOT_Merga_WhispersFound01Reply4",
+    "strTitle": "Watch \"Spotlight: Blood on the Rose\"",
+    "strDesc": "OWNG \"Spotlight\" is the network's premier interview program, featuring trenchant conversation between host Pierce Wilcox and an array of fascinating guests. This week, Wilcox has managed to pull a former member of the Briar Rose criminal syndicate: Breno Oscar Vaz.  \n\nIt's a rare get. Most syndicate members die in service to family, and those who manage to escape it are rarely brave enough to talk.\n\nThis one, however, seems compelled by the disappearance of Miss M to speak out. He is an aged man, nearly 50, with fading face tattoos and sunken eyes. His shirt is too large for him, and it looks like the first time he's ever worn a tie. The entire ensemble makes the neckpiece look like an inverted noose.\n\nVaz presents himself as an authority on Helio Hora, a former friend and associate. During the back and forth between himself and host Wilcox, you glean insight on Hora's background.\n\nThe now imprisoned crime boss was born in 2023 in São Paulo on Earth. Details of his early life are mostly unknown. In the early days of Venusian aerostat development, Hora worked in contracting and eventually materials acquisition, and was thus vital in the construction of both NewCal and Encantado.\n\nUsing resources and relationships cultivated in the construction of the latter, Hora began the Encantado Grand Prix and eventually established the nearby Sol Vermelho Lounge, where Miss M would eventually perform in residence. \n\nAccording to the case built against him by law enforcement, at the time of his arrest Hora's criminal empire included race fixing, labor bribery, contract embezzlement, intimidation, piracy, and contract killing. As part of the terms of his arrest, most of Hora's assets were turned over to a still active Venusian business mogul, including ownership of the Sol Vermelho Lounge. \n\nThe current owner of the famed lounge was in close contact with Miss M up until her disappearance.\n",
+    "fForcedChance": 1,
+    "strColor": "Dialogue",
+    "aInverse": [
+      "ENCFinish"
+    ],
+    "strActionGroup": "Use",
+    "strThemType": "Self",
+    "strRaiseUI": "SocialCombat",
+    "strSubUI": "Landscape01",
+    "strImage": "encounters/ENCPlanetSunrise",
+    "bPause": true,
+    "bIgnoreFeelings": true,
+    "bRecheckThisPlot": true
   }
 ]

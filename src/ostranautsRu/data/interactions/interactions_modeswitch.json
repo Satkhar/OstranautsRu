@@ -9406,6 +9406,16 @@
     "objLootModeSwitch": "ItmVent02Components"
   },
   {
+    "strName": "MSVent03Dmg",
+    "strTitle": "",
+    "strDesc": "[us] [is] destroyed.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmVent03Components"
+  },
+  {
     "strName": "MSVent01CloseAllow",
     "strTitle": "",
     "strDesc": "[us] [closes].",
@@ -9621,6 +9631,46 @@
     "CTTestThem": null,
     "aLootItms": [],
     "objLootModeSwitch": "ItmVent02Open"
+  },
+  {
+    "strName": "MSVent03OffAllow",
+    "strTitle": "",
+    "strDesc": "[us] [switches] off and closes.",
+    "strTargetPoint": null,
+    "fTargetPointRange": 0,
+    "strAnim": null,
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "strRaiseUI": null,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsNotOff",
+    "CTTestThem": null,
+    "aLootItms": [],
+    "objLootModeSwitch": "ItmVent03Closed"
+  },
+  {
+    "strName": "MSVent03OnAllow",
+    "strTitle": "",
+    "strDesc": "[us] [powers] up and opens.",
+    "strTargetPoint": null,
+    "fTargetPointRange": 0,
+    "strAnim": null,
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "strRaiseUI": null,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": "TIsOff",
+    "CTTestThem": null,
+    "aLootItms": [],
+    "objLootModeSwitch": "ItmVent03Open"
   },
   {
     "strName": "MSWall1x1Destroy",

@@ -384,6 +384,36 @@
     "CTTestThem": "TIsCrimeOKLGThreat"
   },
   {
+    "strName": "PLGRechargeBatteriesDo",
+    "strTitle": "Recharges batteries",
+    "strDesc": "Recharges batteries",
+    "strActionGroup": "Talk",
+    "nLogging": 0,
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "strAnim": "Idle",
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "LootCTsUs": null
+  },
+  {
+    "strName": "PLGReplaceO2BottlesDo",
+    "strTitle": "Replaces O2 bottles",
+    "strDesc": "Replaces O2 bottles",
+    "strActionGroup": "Talk",
+    "nLogging": 0,
+    "strTargetPoint": "use",
+    "fTargetPointRange": 1,
+    "strAnim": "Idle",
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "LootCTsUs": null
+  },
+  {
     "strName": "PLGAIFirefightDo",
     "strTitle": "Extinguish Fire",
     "strDesc": "[us] [decides] to extinguish [them].",
@@ -1516,6 +1546,25 @@
     "CTTestUs": "TIsAIReportCrimeThreatReadyEnd",
     "CTTestThem": null,
     "LootCondsUs": "CONDReportCrimeThreatEnd"
+  },
+  {
+    "strName": "PLGAIReportCrimeImmuneDone",
+    "strTitle": "Target Immune to Crime Report",
+    "strDesc": "[them] [is] immune to crime reports.",
+    "strActionGroup": "Use",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "strAnim": "Idle",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bHumanOnly": false,
+    "bApplyChain": true,
+    "CTTestUs": null,
+    "CTTestThem": "TIsReportingCrimeImmune",
+    "LootCondsUs": null,
+    "LootCondsThem": null
   },
   {
     "strName": "PLGAICrimeCCRELEOArrest",
@@ -3752,6 +3801,21 @@
     "CTTestUs": null,
     "CTTestThem": null,
     "strPledgeAdd": "AIRechargeBatteries"
+  },
+  {
+    "strName": "PSPAIReplaceO2BottleAdd",
+    "strTitle": "Adds AI replace O2 bottles to us",
+    "strDesc": "[us] [gains] AI replace O2 bottles pledge.",
+    "nLogging": 0,
+    "strTargetPoint": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Self",
+    "bHumanOnly": false,
+    "bIgnoreCancel": true,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "strPledgeAdd": "AIReplaceO2Bottles"
   },
   {
     "strName": "PSPAIHygieneAdd",

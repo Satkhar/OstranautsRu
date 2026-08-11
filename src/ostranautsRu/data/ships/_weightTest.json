@@ -1,13 +1,13 @@
 [
   {
     "strName": "_weightTest",
-    "strRegID": "M-YN78",
+    "strRegID": "B-8B4",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-O-TG2",
+      "strID": "CO-B-8B4",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "O-TG2",
+      "strCondID": "B-8B4",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -26,10 +26,11 @@
       "aMyShips": [
         "O-TG2",
         "J-F18V",
-        "M-YN78"
+        "M-YN78",
+        "B-8B4"
       ],
-      "strFriendlyName": "CO-O-TG2",
-      "strRegIDLast": "M-YN78",
+      "strFriendlyName": "CO-B-8B4",
+      "strRegIDLast": "B-8B4",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -3232,7 +3233,7 @@
         "fX": -6.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "7059cc2a-daef-4a0c-b209-93e7cb198218",
+        "strID": "880df7e8-9b15-435f-83d4-1b19a44d7ed0",
         "strSlotParentID": "85c92c03-0964-4032-b4bd-4dd69498b851"
       },
       {
@@ -3240,7 +3241,7 @@
         "fX": -6.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "75fbdd02-8b60-4b7e-9f2b-091b5236331e",
+        "strID": "0603f259-bee8-40f7-8209-b2d0ca03a035",
         "strSlotParentID": "85c92c03-0964-4032-b4bd-4dd69498b851"
       },
       {
@@ -3248,7 +3249,7 @@
         "fX": -6.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "4797ad10-1bbe-4995-84af-4fb4da7a7ce9",
+        "strID": "605e9a13-c442-4987-87c7-d1077d85a397",
         "strSlotParentID": "85c92c03-0964-4032-b4bd-4dd69498b851"
       },
       {
@@ -3256,7 +3257,7 @@
         "fX": -6.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "51d07fd8-36f4-4803-b54f-17ef6b9215fd",
+        "strID": "202c9821-83b5-46a1-a0e7-ed96dac44fa8",
         "strSlotParentID": "85c92c03-0964-4032-b4bd-4dd69498b851"
       },
       {
@@ -3271,7 +3272,7 @@
         "fX": -4.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "d8b960a3-9916-4433-8456-6340cd49ab82",
+        "strID": "fb329662-6206-442b-a694-d26ab1433324",
         "strSlotParentID": "6384b8c0-d440-456d-8b23-13cd14599f9e"
       },
       {
@@ -3279,7 +3280,7 @@
         "fX": -4.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "b8dc695f-8476-47a3-8963-205b957c5ead",
+        "strID": "85c1e6a0-b7c7-4f10-b605-fe9cc9118e72",
         "strSlotParentID": "6384b8c0-d440-456d-8b23-13cd14599f9e"
       },
       {
@@ -3287,7 +3288,7 @@
         "fX": -4.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "ee917c89-29fd-4d16-9faf-a14e741573b4",
+        "strID": "04bc02d8-083a-4dfb-9a18-fe416a7dcb8b",
         "strSlotParentID": "6384b8c0-d440-456d-8b23-13cd14599f9e"
       },
       {
@@ -3295,7 +3296,7 @@
         "fX": -4.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "cdc6c321-60ab-4b9c-9c69-7df8f2d9dc34",
+        "strID": "eec9fece-b74a-4345-a79c-abaa420e554f",
         "strSlotParentID": "6384b8c0-d440-456d-8b23-13cd14599f9e"
       },
       {
@@ -3310,7 +3311,7 @@
         "fX": 0.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "7ea39ce9-8661-4105-a1de-07ee917e9339",
+        "strID": "c83ade60-cc89-4d19-94b4-6567bc33ec29",
         "strSlotParentID": "35af157e-3dcf-4368-9035-80bf62bb4f56"
       },
       {
@@ -3318,7 +3319,7 @@
         "fX": 0.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "714f32de-92db-4837-90c6-c74dba8ffbfe",
+        "strID": "6c31d684-ca2c-4e95-a635-c6b2b0964f4a",
         "strSlotParentID": "35af157e-3dcf-4368-9035-80bf62bb4f56"
       },
       {
@@ -3326,7 +3327,7 @@
         "fX": 0.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "cf1cfa2b-5b6d-40cb-b808-dbbc4163dfb5",
+        "strID": "2fa7cd6b-3153-4793-8831-ba3f35769b0a",
         "strSlotParentID": "35af157e-3dcf-4368-9035-80bf62bb4f56"
       },
       {
@@ -3334,7 +3335,7 @@
         "fX": 0.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "611aa095-d17d-4085-b6ca-b1f6a9ff71da",
+        "strID": "ab47ace8-c411-4ddf-9fa2-2f2bf6d21177",
         "strSlotParentID": "35af157e-3dcf-4368-9035-80bf62bb4f56"
       },
       {
@@ -3823,14 +3824,14 @@
         "fX": -14.0,
         "fY": 13.0,
         "fRotation": 0.0,
-        "strID": "53012bcf-7b8e-4449-8a57-8303be3329ed"
+        "strID": "362f2774-5cef-4301-be3a-1cfac417adc5"
       },
       {
         "strName": "Compartment",
         "fX": -9.0,
         "fY": 11.0,
         "fRotation": 0.0,
-        "strID": "61f66ade-7f80-4aca-829d-16bc587a2199"
+        "strID": "e4d35120-ca27-497a-9a4a-848147d9f133"
       }
     ],
     "aShallowPSpecs": [
@@ -3901,7 +3902,7 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4199
+        65627498854.4542
       ],
       "aPathRecentX": [
         -1.2257116823047e-07
@@ -3925,12 +3926,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 320,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "53012bcf-7b8e-4449-8a57-8303be3329ed",
+        "strID": "362f2774-5cef-4301-be3a-1cfac417adc5",
         "bVoid": true,
         "aTiles": [
           0,
@@ -4050,7 +4055,7 @@
         "roomValue": 142330.0
       },
       {
-        "strID": "61f66ade-7f80-4aca-829d-16bc587a2199",
+        "strID": "e4d35120-ca27-497a-9a4a-848147d9f133",
         "bVoid": false,
         "aTiles": [
           47,
@@ -4237,6 +4242,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -4272,6 +4278,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 16,
-    "nCols": 21
+    "nCols": 21,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

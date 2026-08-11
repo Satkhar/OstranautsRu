@@ -1,13 +1,13 @@
 [
   {
     "strName": "AllTilesUnused",
-    "strRegID": "M-63DA",
+    "strRegID": "H-VHMZ",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-M-JFJS",
+      "strID": "CO-H-VHMZ",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -18,7 +18,7 @@
         "IsSensorEMOn=1.0x1",
         "DEFAULT"
       ],
-      "strCondID": "M-JFJS",
+      "strCondID": "H-VHMZ",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -30,10 +30,11 @@
         "J-AYDC",
         "E-GXYJ",
         "M-7TQ",
-        "M-63DA"
+        "M-63DA",
+        "H-VHMZ"
       ],
-      "strFriendlyName": "CO-M-JFJS",
-      "strRegIDLast": "M-63DA",
+      "strFriendlyName": "CO-H-VHMZ",
+      "strRegIDLast": "H-VHMZ",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -1981,7 +1982,7 @@
         "fX": -17.0,
         "fY": 8.0,
         "fRotation": 0.0,
-        "strID": "d6eeea34-2757-4bf3-907c-6974a17d7381"
+        "strID": "028aaf5f-c260-4be7-b485-7e6d77a0a6b6"
       }
     ],
     "vShipPos": {
@@ -2010,7 +2011,7 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4122
+        65627498854.4039
       ],
       "aPathRecentX": [
         -1.22571180862342e-07
@@ -2034,12 +2035,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 640,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "d6eeea34-2757-4bf3-907c-6974a17d7381",
+        "strID": "028aaf5f-c260-4be7-b485-7e6d77a0a6b6",
         "bVoid": true,
         "aTiles": [
           0,
@@ -2863,7 +2868,7 @@
           874
         ],
         "roomSpec": "Blank",
-        "roomValue": 23819.0
+        "roomValue": 35019.0
       }
     ],
     "DMGStatus": 0,
@@ -2877,6 +2882,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -2885,7 +2891,7 @@
     "designation": "",
     "publicName": "$TEMPLATE",
     "dimensions": "11.20m x 8.00m",
-    "fShallowMass": 2437.5,
+    "fShallowMass": 2551.5,
     "fShallowRCSRemass": 0.0,
     "fShallowRCSRemassMax": 0.0,
     "fShallowFusionRemain": 0.0,
@@ -2912,6 +2918,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 25,
-    "nCols": 35
+    "nCols": 35,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

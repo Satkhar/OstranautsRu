@@ -1,13 +1,13 @@
 [
   {
     "strName": "_lootSpawn",
-    "strRegID": "H-F48",
+    "strRegID": "O-F74GK",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 0.1003394,
+    "fTimeEngaged": 1.68654,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-B-YKQ",
+      "strID": "CO-O-F74GK",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "B-YKQ",
+      "strCondID": "O-F74GK",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -25,10 +25,11 @@
       "strIdleAnim": "Idle",
       "aMyShips": [
         "B-YKQ",
-        "H-F48"
+        "H-F48",
+        "O-F74GK"
       ],
-      "strFriendlyName": "CO-B-YKQ",
-      "strRegIDLast": "H-F48",
+      "strFriendlyName": "CO-O-F74GK",
+      "strRegIDLast": "O-F74GK",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -289,7 +290,30 @@
         "fX": 4.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "a34ae06a-443d-431c-9791-29fc7751f7be"
+        "strID": "a34ae06a-443d-431c-9791-29fc7751f7be",
+        "aGPMSettings": [
+          {
+            "strName": "Electrical",
+            "dictGUIPropMap": [
+              "status",
+              "true",
+              "inputConnections",
+              "",
+              "outputConnections",
+              "",
+              "signalQueue",
+              "",
+              "sendQueue",
+              "",
+              "override",
+              "true",
+              "delay",
+              "0.0",
+              "gate",
+              "0"
+            ]
+          }
+        ]
       },
       {
         "strName": "ItmFloorMSSLFWhite01",
@@ -368,14 +392,14 @@
         "fX": 0.0,
         "fY": 6.0,
         "fRotation": 0.0,
-        "strID": "62362e57-1870-4549-9abc-d351f61cf6e8"
+        "strID": "c2448b98-ba65-4062-b276-cc86fc4fd004"
       },
       {
         "strName": "Compartment",
         "fX": 2.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "12b37e96-1700-4d26-a993-3c0c5a323d2b"
+        "strID": "be14948b-a9a1-43a9-88b9-0067bdefe591"
       }
     ],
     "aShallowPSpecs": [
@@ -426,12 +450,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.1106414529725e-08,
-      "vPosy": -1.620282284055e-08,
+      "vPosx": -3.19708589453551e-06,
+      "vPosy": -4.66413607450592e-06,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -2.21376942149596e-07,
-      "vVelY": -3.22960336572401e-07,
+      "vVelX": -3.86536811494891e-06,
+      "vVelY": -5.63907439702292e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -446,13 +470,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.1855
+        65627498854.1756
       ],
       "aPathRecentX": [
-        -1.1106414529725e-08
+        -6.97940529088054e-09
       ],
       "aPathRecentY": [
-        -1.620282284055e-08
+        -1.01820499458105e-08
       ],
       "vAccLift": {
         "x": 0.0,
@@ -470,12 +494,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 100,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "62362e57-1870-4549-9abc-d351f61cf6e8",
+        "strID": "c2448b98-ba65-4062-b276-cc86fc4fd004",
         "bVoid": true,
         "aTiles": [
           0,
@@ -527,7 +555,7 @@
         "roomValue": 2699.0
       },
       {
-        "strID": "12b37e96-1700-4d26-a993-3c0c5a323d2b",
+        "strID": "be14948b-a9a1-43a9-88b9-0067bdefe591",
         "bVoid": false,
         "aTiles": [
           34,
@@ -562,6 +590,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -577,7 +606,7 @@
     "fFusionThrustMax": 0.0,
     "fFusionPelletMax": 0.0,
     "fLastQuotedPrice": 0.0,
-    "fEpochNextGrav": 65627498855.2477,
+    "fEpochNextGrav": 65627498856.2626,
     "fBreakInMultiplier": 0.0,
     "nRCSCount": 0.0,
     "fShallowRotorStrength": 0.0,
@@ -597,6 +626,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 10,
-    "nCols": 8
+    "nCols": 8,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

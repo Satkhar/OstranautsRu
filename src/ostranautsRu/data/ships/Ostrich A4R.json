@@ -1,13 +1,13 @@
 [
   {
     "strName": "Ostrich A4R",
-    "strRegID": "M-M86P",
+    "strRegID": "E-6VHB",
     "nCurrentWaypoint": -1,
-    "fTimeEngaged": 461.4567,
+    "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-B-571",
+      "strID": "CO-E-6VHB",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "B-571",
+      "strCondID": "E-6VHB",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -29,10 +29,11 @@
         "O-PJTWJ",
         "B-RHGT",
         "H-HRG",
-        "M-M86P"
+        "M-M86P",
+        "E-6VHB"
       ],
-      "strFriendlyName": "CO-B-571",
-      "strRegIDLast": "M-M86P",
+      "strFriendlyName": "CO-E-6VHB",
+      "strRegIDLast": "E-6VHB",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -1981,24 +1982,24 @@
         "fX": 1.0,
         "fY": 27.0,
         "fRotation": 0.0,
-        "strID": "3820c84c-b753-4ffa-b4af-233a85498f32",
+        "strID": "005369ea-cc42-4fdf-b0c3-c964a7e0dfe4",
         "strSlotParentID": "ac06b94c-12d5-4721-a1c2-2a4af3c7ca9e"
       },
       {
-        "strName": "DataSNDBreathing",
+        "strName": "DataBINPersonalAddressesJadeRabbit",
         "fX": 1.0,
         "fY": 27.0,
         "fRotation": 0.0,
-        "strID": "d9d6737e-c99e-498c-aaf0-6144c9723f20",
-        "strParentID": "3820c84c-b753-4ffa-b4af-233a85498f32"
+        "strID": "6dca7a05-dec0-40ef-810a-32049e484ba5",
+        "strParentID": "005369ea-cc42-4fdf-b0c3-c964a7e0dfe4"
       },
       {
-        "strName": "DataVIDVlog03",
+        "strName": "DataTXTFusionManual02",
         "fX": 1.0,
         "fY": 27.0,
         "fRotation": 0.0,
-        "strID": "6b87c5d6-137e-42ff-b4ee-6507296cddfe",
-        "strParentID": "3820c84c-b753-4ffa-b4af-233a85498f32"
+        "strID": "431dacd5-0876-4ba4-a011-6d9faefe2bd3",
+        "strParentID": "005369ea-cc42-4fdf-b0c3-c964a7e0dfe4"
       },
       {
         "strName": "ItmStationNav",
@@ -2066,7 +2067,11 @@
               "NavModWarnings",
               "0.75|0.8|1|1",
               "NavModWeaponsMFD",
-              "0|0|0.25|0.4"
+              "0|0|0.25|0.4",
+              "NavModFire3x3",
+              "0.65|0.4|0.75|0.8",
+              "NavModFire2x2",
+              "0.8|0.5|0.9|0.7"
             ]
           },
           {
@@ -3514,7 +3519,7 @@
             "strName": "Data",
             "dictGUIPropMap": [
               "strRegID",
-              "M-M86P"
+              "E-6VHB"
             ]
           },
           {
@@ -4984,28 +4989,28 @@
         "fX": -9.0,
         "fY": 33.0,
         "fRotation": 0.0,
-        "strID": "0de04b0e-8d6e-4f76-9a68-7bdbf0f9e171"
+        "strID": "c30a8c0c-b0f0-45a3-bd5c-e782e5eee7c4"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 28.0,
         "fRotation": 0.0,
-        "strID": "83cd85b4-facd-4231-b112-a899e8de7390"
+        "strID": "30068c0d-417d-4882-85e9-948612e706d9"
       },
       {
         "strName": "Compartment",
         "fX": -1.0,
         "fY": 21.0,
         "fRotation": 0.0,
-        "strID": "979f91a7-cd78-4b42-aea5-9cb8d60026a6"
+        "strID": "d27f2147-6bc5-4160-82b8-cac55ce9ef42"
       },
       {
         "strName": "Compartment",
         "fX": -4.0,
         "fY": 3.0,
         "fRotation": 0.0,
-        "strID": "fffb9981-e4ca-4c49-a499-d2513fc1bd82"
+        "strID": "874a8218-754d-452c-b672-5871a225c48b"
       }
     ],
     "aShallowPSpecs": [
@@ -5096,12 +5101,12 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -0.169129341120455,
-      "vPosy": -0.246744204992564,
+      "vPosx": -1.22571180862342e-07,
+      "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -0.000370931490022979,
-      "vVelY": -0.000541155045810599,
+      "vVelX": -7.35427063256617e-07,
+      "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
         "x": 0.0,
@@ -5116,70 +5121,13 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627499313.7069,
-        65627499311.7024,
-        65627499309.7007,
-        65627499307.7001,
-        65627499305.6766,
-        65627499303.6611,
-        65627499301.6377,
-        65627499299.6166,
-        65627499297.595,
-        65627499295.5795,
-        65627499293.5735,
-        65627499291.5727,
-        65627499289.5453,
-        65627499287.5274,
-        65627499285.5231,
-        65627499283.5016,
-        65627499281.4767,
-        65627499279.4568,
-        65627499277.4349,
-        65627499275.4292
+        65627498854.4161
       ],
       "aPathRecentX": [
-        -0.168445952035323,
-        -0.167702432068255,
-        -0.166959922889368,
-        -0.166217853556209,
-        -0.16546726744782,
-        -0.164719659178003,
-        -0.16396910931145,
-        -0.163219431431555,
-        -0.162469542003843,
-        -0.161721925717894,
-        -0.160977833170435,
-        -0.160235688863243,
-        -0.159483676185448,
-        -0.158735162096163,
-        -0.157991700570976,
-        -0.157241854383866,
-        -0.156490764617845,
-        -0.155741521677628,
-        -0.15499152106845,
-        -0.15424755933936
+        -1.22571180862342e-07
       ],
       "aPathRecentY": [
-        -0.245747202954132,
-        -0.244662475470319,
-        -0.243579222633816,
-        -0.242496611491918,
-        -0.241401575155571,
-        -0.240310883212765,
-        -0.239215899749936,
-        -0.238122188435719,
-        -0.237028168492625,
-        -0.235937464855017,
-        -0.234851902028894,
-        -0.233769181506751,
-        -0.232672063936397,
-        -0.231580050486011,
-        -0.230495408263545,
-        -0.229401451404527,
-        -0.22830568027786,
-        -0.227212603500768,
-        -0.226118421354106,
-        -0.225033049379992
+        -1.78815523968264e-07
       ],
       "vAccLift": {
         "x": 0.0,
@@ -5197,12 +5145,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 360,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "0de04b0e-8d6e-4f76-9a68-7bdbf0f9e171",
+        "strID": "c30a8c0c-b0f0-45a3-bd5c-e782e5eee7c4",
         "bVoid": true,
         "aTiles": [
           0,
@@ -5711,7 +5663,7 @@
         "roomValue": 234246.0
       },
       {
-        "strID": "83cd85b4-facd-4231-b112-a899e8de7390",
+        "strID": "30068c0d-417d-4882-85e9-948612e706d9",
         "bVoid": false,
         "aTiles": [
           114,
@@ -5763,10 +5715,10 @@
           224
         ],
         "roomSpec": "BridgeRoom",
-        "roomValue": 109457.315185547
+        "roomValue": 100984.5
       },
       {
-        "strID": "979f91a7-cd78-4b42-aea5-9cb8d60026a6",
+        "strID": "d27f2147-6bc5-4160-82b8-cac55ce9ef42",
         "bVoid": true,
         "aTiles": [
           260,
@@ -5851,7 +5803,7 @@
         "roomValue": 48000.0
       },
       {
-        "strID": "fffb9981-e4ca-4c49-a499-d2513fc1bd82",
+        "strID": "874a8218-754d-452c-b672-5871a225c48b",
         "bVoid": false,
         "aTiles": [
           635,
@@ -5927,7 +5879,7 @@
           808
         ],
         "roomSpec": "Engineering",
-        "roomValue": 141223.346032481
+        "roomValue": 132621.997741461
       }
     ],
     "DMGStatus": 0,
@@ -5941,6 +5893,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "Ostrich Aero 4R",
     "year": "",
@@ -5972,7 +5925,7 @@
       "fe85f1cb-ea5f-459b-ae14-07cf9f568d31"
     ],
     "bFusionTorch": false,
-    "strXPDR": "M-M86P",
+    "strXPDR": "E-6VHB",
     "bXPDRAntenna": true,
     "bShipHidden": false,
     "bIsUnderConstruction": false,
@@ -5987,6 +5940,7 @@
     "nInitConstructionProgress": 0,
     "nRows": 40,
     "nCols": 21,
-    "nGridRotation": 0
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
     "strName": "_Atmo Breathing Test",
-    "strRegID": "B-2R3",
+    "strRegID": "B-MKY",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-M-LRW",
+      "strID": "CO-B-MKY",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "M-LRW",
+      "strCondID": "B-MKY",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -26,10 +26,11 @@
       "aMyShips": [
         "V-8ZR",
         "H-4H72",
-        "B-2R3"
+        "B-2R3",
+        "B-MKY"
       ],
-      "strFriendlyName": "CO-M-LRW",
-      "strRegIDLast": "B-2R3",
+      "strFriendlyName": "CO-B-MKY",
+      "strRegIDLast": "B-MKY",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -2560,6 +2561,23 @@
               "strGUIPrefabDown",
               null
             ]
+          },
+          {
+            "strName": "Panel Right",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIJobs/GUIBounties",
+              "strFriendlyName",
+              "Bounty Board",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              "Panel A",
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
           }
         ]
       },
@@ -2568,21 +2586,21 @@
         "fX": -5.0,
         "fY": 4.0,
         "fRotation": 0.0,
-        "strID": "07506a3d-21bf-410a-8b93-75b29e5364b5"
+        "strID": "792c425e-f146-42a1-b167-9ad1f345edde"
       },
       {
         "strName": "Compartment",
         "fX": 0.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "c92b7215-e09e-49ef-8f05-ae6ba664e573"
+        "strID": "eedd7387-72be-4df9-9618-64915710bd28"
       },
       {
         "strName": "Compartment",
         "fX": 10.0,
         "fY": 2.0,
         "fRotation": 0.0,
-        "strID": "75ef98a8-4440-4bc9-a887-32c2f85bace8"
+        "strID": "a6f48b96-2a96-46e2-abf4-f49d9c1cc4ab"
       }
     ],
     "aShallowPSpecs": [
@@ -2673,11 +2691,11 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
+      "vPosx": -1.2257116823047e-07,
       "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
+      "vVelX": -7.3542698746539e-07,
       "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
@@ -2693,10 +2711,10 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4162
+        65627498854.4587
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
         -1.78815523968264e-07
@@ -2717,12 +2735,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 360,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "07506a3d-21bf-410a-8b93-75b29e5364b5",
+        "strID": "792c425e-f146-42a1-b167-9ad1f345edde",
         "bVoid": true,
         "aTiles": [
           0,
@@ -2915,7 +2937,7 @@
         "roomValue": 71482.0
       },
       {
-        "strID": "c92b7215-e09e-49ef-8f05-ae6ba664e573",
+        "strID": "eedd7387-72be-4df9-9618-64915710bd28",
         "bVoid": false,
         "aTiles": [
           47,
@@ -3005,7 +3027,7 @@
         "roomValue": 12405.3997887373
       },
       {
-        "strID": "75ef98a8-4440-4bc9-a887-32c2f85bace8",
+        "strID": "a6f48b96-2a96-46e2-abf4-f49d9c1cc4ab",
         "bVoid": false,
         "aTiles": [
           57,
@@ -3041,6 +3063,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -3076,6 +3099,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 16,
-    "nCols": 21
+    "nCols": 21,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
     "strName": "LA_BRIDGE_1",
-    "strRegID": "H-SMLAW",
+    "strRegID": "V-54EW",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-O-16B",
+      "strID": "CO-V-54EW",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatRepairProgressMax=1.0x1000",
         "DEFAULT"
       ],
-      "strCondID": "O-16B",
+      "strCondID": "V-54EW",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -26,10 +26,11 @@
       "aMyShips": [
         "J-P4K",
         "B-R5T",
-        "H-SMLAW"
+        "H-SMLAW",
+        "V-54EW"
       ],
-      "strFriendlyName": "CO-O-16B",
-      "strRegIDLast": "H-SMLAW",
+      "strFriendlyName": "CO-V-54EW",
+      "strRegIDLast": "V-54EW",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -46127,35 +46128,35 @@
         "fX": -19.0,
         "fY": 68.0,
         "fRotation": 0.0,
-        "strID": "3799820c-baf3-4a1d-b952-c2dab2309d40"
+        "strID": "cb261844-b90b-45e1-90bd-14b36aa5e41f"
       },
       {
         "strName": "Compartment",
         "fX": -5.0,
         "fY": -184.0,
         "fRotation": 0.0,
-        "strID": "a8e44a76-4531-4feb-b854-87f331645e1f"
+        "strID": "9a98a1ab-0e92-457b-9752-9e5179e04221"
       },
       {
         "strName": "Compartment",
         "fX": 1.0,
         "fY": -184.0,
         "fRotation": 0.0,
-        "strID": "7e99f7ff-df63-4378-8b0f-f863d8bca05e"
+        "strID": "01e0a4c1-db47-4156-bc1e-351445f75dfb"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": -188.0,
         "fRotation": 0.0,
-        "strID": "ad92c6d0-c1e7-479b-8349-bc82d05962f8"
+        "strID": "9f9273a9-6e8d-4b55-8381-1652bc474f27"
       },
       {
         "strName": "Compartment",
         "fX": -1.0,
         "fY": -197.0,
         "fRotation": 0.0,
-        "strID": "8aba65a4-c426-4204-b2f7-b7a1fc39bbb8"
+        "strID": "31238474-6ee9-423d-8a3d-1c309ec79027"
       }
     ],
     "aShallowPSpecs": [
@@ -46306,7 +46307,7 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4108
+        65627498854.415
       ],
       "aPathRecentX": [
         -1.22571180862342e-07
@@ -46330,12 +46331,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 680,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "3799820c-baf3-4a1d-b952-c2dab2309d40",
+        "strID": "cb261844-b90b-45e1-90bd-14b36aa5e41f",
         "bVoid": true,
         "aTiles": [
           0,
@@ -56046,7 +56051,7 @@
         "roomValue": 339333.0
       },
       {
-        "strID": "a8e44a76-4531-4feb-b854-87f331645e1f",
+        "strID": "9a98a1ab-0e92-457b-9752-9e5179e04221",
         "bVoid": false,
         "aTiles": [
           9842,
@@ -56070,7 +56075,7 @@
         "roomValue": 5112.5
       },
       {
-        "strID": "7e99f7ff-df63-4378-8b0f-f863d8bca05e",
+        "strID": "01e0a4c1-db47-4156-bc1e-351445f75dfb",
         "bVoid": false,
         "aTiles": [
           9848,
@@ -56095,7 +56100,7 @@
         "roomValue": 7877.5
       },
       {
-        "strID": "ad92c6d0-c1e7-479b-8349-bc82d05962f8",
+        "strID": "9f9273a9-6e8d-4b55-8381-1652bc474f27",
         "bVoid": false,
         "aTiles": [
           9996,
@@ -56206,7 +56211,7 @@
         "roomValue": 84578.1985596418
       },
       {
-        "strID": "8aba65a4-c426-4204-b2f7-b7a1fc39bbb8",
+        "strID": "31238474-6ee9-423d-8a3d-1c309ec79027",
         "bVoid": false,
         "aTiles": [
           10353,
@@ -56234,6 +56239,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -56269,6 +56275,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 270,
-    "nCols": 39
+    "nCols": 39,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

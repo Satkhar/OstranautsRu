@@ -1,13 +1,13 @@
 [
   {
     "strName": "AI Training",
-    "strRegID": "V-80V2",
+    "strRegID": "M-5V1",
     "nCurrentWaypoint": -1,
     "fTimeEngaged": 0.3333333,
     "fWearManeuver": 0.0,
     "fWearAccrued": 0.0,
     "shipCO": {
-      "strID": "CO-M-6NF1",
+      "strID": "CO-M-5V1",
       "strCODef": "ShipCO",
       "bAlive": true,
       "aConds": [
@@ -16,7 +16,7 @@
         "StatUninstallProgressMax=1.0x1000",
         "StatRepairProgressMax=1.0x1000"
       ],
-      "strCondID": "M-6NF1",
+      "strCondID": "M-5V1",
       "inventoryX": 0,
       "inventoryY": 0,
       "fDGasTemp": 0.0,
@@ -26,10 +26,11 @@
       "aMyShips": [
         "J-SBP67",
         "B-PNQ",
-        "V-80V2"
+        "V-80V2",
+        "M-5V1"
       ],
-      "strFriendlyName": "CO-M-6NF1",
-      "strRegIDLast": "V-80V2",
+      "strFriendlyName": "CO-M-5V1",
+      "strRegIDLast": "M-5V1",
       "fMSRedamageAmount": 0.0
     },
     "aItems": [
@@ -11641,6 +11642,23 @@
               "strGUIPrefabDown",
               null
             ]
+          },
+          {
+            "strName": "Panel Right",
+            "dictGUIPropMap": [
+              "strGUIPrefab",
+              "GUIJobs/GUIBounties",
+              "strFriendlyName",
+              "Bounty Board",
+              "strGUIPrefabRight",
+              null,
+              "strGUIPrefabLeft",
+              "Panel A",
+              "strGUIPrefabUp",
+              null,
+              "strGUIPrefabDown",
+              null
+            ]
           }
         ]
       },
@@ -12112,42 +12130,42 @@
         "fX": -26.0,
         "fY": 9.0,
         "fRotation": 0.0,
-        "strID": "46304803-f41a-4276-8513-d44a9183e25a"
+        "strID": "b4cda2dc-4be8-4632-806b-d2d10e867a4a"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": 7.0,
         "fRotation": 0.0,
-        "strID": "05dd6275-4712-467d-b8e4-67b8bf662518"
+        "strID": "303e795a-4176-4491-8421-2efb8c82a418"
       },
       {
         "strName": "Compartment",
         "fX": 9.0,
         "fY": 7.0,
         "fRotation": 0.0,
-        "strID": "a9d7b9c0-ed5d-4e1c-a789-9ec073c97497"
+        "strID": "17d730cd-4a67-4470-bcdb-dea9d145a717"
       },
       {
         "strName": "Compartment",
         "fX": -24.0,
         "fY": -1.0,
         "fRotation": 0.0,
-        "strID": "5f8041e2-0428-4ce6-bb20-47c995ffaebc"
+        "strID": "77c676da-2f4d-43e7-8d76-426c809e5d01"
       },
       {
         "strName": "Compartment",
         "fX": -7.0,
         "fY": -1.0,
         "fRotation": 0.0,
-        "strID": "527c94c3-3fe9-46de-9311-3031cdc3a99a"
+        "strID": "50172ec2-c32c-4def-9152-aa72a1b493dc"
       },
       {
         "strName": "Compartment",
         "fX": 9.0,
         "fY": -1.0,
         "fRotation": 0.0,
-        "strID": "49189b8f-2e3b-4644-81ee-91fa4836eb06"
+        "strID": "5e02326f-7113-4455-8534-adfbf10e338f"
       }
     ],
     "aShallowPSpecs": [
@@ -12198,11 +12216,11 @@
     },
     "objSS": {
       "boPORShip": "Sol",
-      "vPosx": -1.22571180862342e-07,
+      "vPosx": -1.2257116823047e-07,
       "vPosy": -1.78815523968264e-07,
       "vBOOffsetx": 0.0,
       "vBOOffsety": 0.0,
-      "vVelX": -7.35427063256617e-07,
+      "vVelX": -7.3542698746539e-07,
       "vVelY": -1.07289311183488e-06,
       "fPathLastEpoch": 0.0,
       "vAccIn": {
@@ -12218,10 +12236,10 @@
         "y": 0.0
       },
       "aPathRecentT": [
-        65627498854.4108
+        65627498854.4175
       ],
       "aPathRecentX": [
-        -1.22571180862342e-07
+        -1.2257116823047e-07
       ],
       "aPathRecentY": [
         -1.78815523968264e-07
@@ -12242,12 +12260,16 @@
       "bIsBO": false,
       "bIsRegion": false,
       "bIsNoFees": true,
+      "bGrounded": false,
       "size": 960,
-      "bIgnoreGrav": false
+      "bIgnoreGrav": false,
+      "fDockOffsetPosX": 0.0,
+      "fDockOffsetPosY": 0.0,
+      "fDockOffsetRot": 0.0
     },
     "aRooms": [
       {
-        "strID": "46304803-f41a-4276-8513-d44a9183e25a",
+        "strID": "b4cda2dc-4be8-4632-806b-d2d10e867a4a",
         "bVoid": true,
         "aTiles": [
           0,
@@ -12539,7 +12561,7 @@
         "roomValue": 0.0
       },
       {
-        "strID": "05dd6275-4712-467d-b8e4-67b8bf662518",
+        "strID": "303e795a-4176-4491-8421-2efb8c82a418",
         "bVoid": false,
         "aTiles": [
           121,
@@ -12652,7 +12674,7 @@
         "roomValue": 35915.599388361
       },
       {
-        "strID": "a9d7b9c0-ed5d-4e1c-a789-9ec073c97497",
+        "strID": "17d730cd-4a67-4470-bcdb-dea9d145a717",
         "bVoid": false,
         "aTiles": [
           137,
@@ -12795,7 +12817,7 @@
         "roomValue": 42079.7992833853
       },
       {
-        "strID": "5f8041e2-0428-4ce6-bb20-47c995ffaebc",
+        "strID": "77c676da-2f4d-43e7-8d76-426c809e5d01",
         "bVoid": false,
         "aTiles": [
           512,
@@ -13011,7 +13033,7 @@
         "roomValue": 7292.59987580776
       },
       {
-        "strID": "527c94c3-3fe9-46de-9311-3031cdc3a99a",
+        "strID": "50172ec2-c32c-4def-9152-aa72a1b493dc",
         "bVoid": false,
         "aTiles": [
           529,
@@ -13216,7 +13238,7 @@
         "roomValue": 39282.5993310213
       },
       {
-        "strID": "49189b8f-2e3b-4644-81ee-91fa4836eb06",
+        "strID": "5e02326f-7113-4455-8534-adfbf10e338f",
         "bVoid": false,
         "aTiles": [
           545,
@@ -13376,6 +13398,7 @@
     "dLastScanTime": 0.0,
     "bLocalAuthority": false,
     "bAIShip": false,
+    "strParallax": "null",
     "make": "",
     "model": "",
     "year": "",
@@ -13411,6 +13434,8 @@
     "nConstructionProgress": 100,
     "nInitConstructionProgress": 0,
     "nRows": 25,
-    "nCols": 51
+    "nCols": 51,
+    "nGridRotation": 0,
+    "bRemove": false
   }
 ]

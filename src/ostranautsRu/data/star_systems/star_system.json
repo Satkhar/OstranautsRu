@@ -759,8 +759,8 @@
         "fRadiusKM": 166,
         "fMassKG": 371000000000.0,
         "fRotationPeriodDays": 0,
-        "nDrawFlagsTrack": 0,
-        "nDrawFlagsBody": 0
+        "nDrawFlagsTrack": 1,
+        "nDrawFlagsBody": 1
       },
       {
         "strName": "Luna",
@@ -772,7 +772,11 @@
         "fMassKG": 7.34e+22,
         "fRotationPeriodDays": 27.32,
         "nDrawFlagsTrack": 0,
-        "nDrawFlagsBody": 0
+        "nDrawFlagsBody": 0,
+        "strParallax": "EJDRGrav",
+        "fParallaxRadiusKM": 10000,
+        "strGravParallax": "EJDRGrav",
+        "fGravParallaxRadiusKM": 100000
       },
       {
         "strName": "Phobos",
@@ -2178,7 +2182,7 @@
         "strNameParent": "Mercury",
         "strShipType": "Station_HQCH",
         "strOrbitType": "GEO",
-        "strClassification": "OrbitalStationUnfinished",
+        "strClassification": "OrbitalStation",
         "fDegreesCW": 0.0,
         "fEccentricity": 0.0,
         "fRadiusKM": 1.0,
@@ -2186,11 +2190,43 @@
         "bIsRegion": true,
         "bIsNoFees": false,
         "bNoCollisions": false,
-        "fDamageCap": 0.0,
+        "fDamageCap": 0.3,
+        "strLaw": "HQCH",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
           "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.8",
+          "EnvironmentMapID=1x100",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strOwner": "HQCH",
+        "aFactions": [
+          "HQCH",
+          "HQCHCiv"
+        ]
+      },
+      {
+        "strName": "HQCH_DET",
+        "strPublicName": "Temporary Detention Level",
+        "strNameParent": "Mercury",
+        "strShipType": "Station_NPC",
+        "strOrbitType": "GEO",
+        "fDegreesCW": 1e-08,
+        "fEccentricity": 0.0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": true,
+        "bNoCollisions": true,
+        "fDamageCap": 0.2,
+        "strLaw": "HQCH",
+        "aStartingConds": [
+          "StationMaxPopulation=1.0x4",
           "StationMaintLvl=1.0x0.8"
+        ],
+        "strOwner": "HQCH",
+        "aFactions": [
+          "HQCH",
+          "HQCHCiv"
         ]
       },
       {
@@ -2231,7 +2267,7 @@
         "strNameParent": "Venus",
         "strShipType": "Station_VNCA_Mall",
         "strOrbitType": "EX",
-        "fDegreesCW": 179.8,
+        "fDegreesCW": 180,
         "fRadiusKM": 1.0,
         "fEccentricity": 0.0,
         "fOrbitalPeriodYears": 0.0327626,
@@ -2321,7 +2357,7 @@
         "strNameParent": "Venus",
         "strShipType": "LA_MAINTENANCE_1",
         "strOrbitType": "EX",
-        "fDegreesCW": 182.0,
+        "fDegreesCW": 180.1,
         "fRadiusKM": 1.0,
         "fEccentricity": 0.0,
         "fOrbitalPeriodYears": 0.0327626,
@@ -2350,7 +2386,7 @@
         "strNameParent": "Venus",
         "strShipType": "LA_RESIDENTIAL_1",
         "strOrbitType": "EX",
-        "fDegreesCW": 183.0,
+        "fDegreesCW": 180.1,
         "fRadiusKM": 1.0,
         "fEccentricity": 0.0,
         "fOrbitalPeriodYears": 0.0327626,
@@ -2379,7 +2415,7 @@
         "strNameParent": "Venus",
         "strShipType": "LA_MAINTENANCE_1",
         "strOrbitType": "EX",
-        "fDegreesCW": 184.0,
+        "fDegreesCW": 180.1,
         "fRadiusKM": 1.0,
         "fEccentricity": 0.0,
         "fOrbitalPeriodYears": 0.0327626,
@@ -2408,7 +2444,7 @@
         "strNameParent": "Venus",
         "strShipType": "LA_BILGE_1",
         "strOrbitType": "EX",
-        "fDegreesCW": 185.0,
+        "fDegreesCW": 180.1,
         "fRadiusKM": 1.0,
         "fEccentricity": 0.0,
         "fOrbitalPeriodYears": 0.0327626,
@@ -2452,8 +2488,36 @@
         "strOwner": "VCBRCiv",
         "aFactions": [
           "VCBRLEO",
-          "VCBRCiv",
-          "VenusCrim"
+          "VCBRCiv"
+        ],
+        "aStartingConds": [
+          "StationHasGrav=1.0x1",
+          "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.9"
+        ]
+      },
+      {
+        "strName": "VCBR_SCI",
+        "strPublicName": "Cloudbreak Habitation Level",
+        "strNameParent": "Venus",
+        "strShipType": "Station_VCBR_SCI",
+        "strOrbitType": "EX",
+        "fDegreesCW": 174.4,
+        "fRadiusKM": 1.0,
+        "fEccentricity": 0.0,
+        "fOrbitalPeriodYears": 0.0327626,
+        "fPeriapsisAU": 4.07910137e-05,
+        "fApoapsisAU": 4.07910137e-05,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": true,
+        "fDamageCap": 0.3,
+        "strLaw": "Venus",
+        "strOwner": "VCBRCiv",
+        "aFactions": [
+          "VCBRLEO",
+          "VCBRCiv"
         ],
         "aStartingConds": [
           "StationHasGrav=1.0x1",
@@ -2496,7 +2560,7 @@
         "strNameParent": "Venus",
         "strShipType": "Venus Club",
         "strOrbitType": "EX",
-        "fDegreesCW": 185.65,
+        "fDegreesCW": 185.6,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "fEccentricity": 0.0,
@@ -2525,7 +2589,7 @@
         "strNameParent": "Venus",
         "strShipType": "Green Room",
         "strOrbitType": "EX",
-        "fDegreesCW": 185.66,
+        "fDegreesCW": 185.6,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "fEccentricity": 0.0,
@@ -2587,7 +2651,7 @@
         "strShipType": "Station_VORB_Habitation",
         "strOrbitType": "EX",
         "strClassification": "OrbitalStation",
-        "fDegreesCW": 0.2,
+        "fDegreesCW": 0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "fPeriapsisAU": 4.345e-05,
@@ -2641,18 +2705,50 @@
         "strNameParent": "Luna",
         "strShipType": "Station_EJDR",
         "strOrbitType": "GROUND",
-        "strClassification": "GroundStationUnfinished",
+        "strClassification": "GroundStation",
         "fDegreesCW": 0.0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "bIsRegion": true,
         "bIsNoFees": false,
         "bNoCollisions": false,
-        "fDamageCap": 0.0,
+        "fDamageCap": 0.35,
+        "strLaw": "EJDR",
+        "strOwner": "EJDR",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
           "StationMaxPopulation=1.0x8",
-          "StationMaintLvl=1.0x0.5"
+          "StationMaintLvl=1.0x0.65",
+          "EnvironmentMapID=1x1000",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "aFactions": [
+          "EJDR",
+          "EJDRCiv"
+        ]
+      },
+      {
+        "strName": "EJDR_GEO",
+        "strPublicName": "Mare Imbrium Space Elevator",
+        "strNameParent": "Luna",
+        "strShipType": "Station_EJDR_GEO",
+        "strOrbitType": "GEO",
+        "fDegreesCW": 0.0,
+        "fEccentricity": 0.0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": false,
+        "fDamageCap": 0.3,
+        "strLaw": "EJDR",
+        "strOwner": "EJDR",
+        "aStartingConds": [
+          "StationMaxPopulation=1.0x4",
+          "StationMaintLvl=1.0x0.7"
+        ],
+        "aFactions": [
+          "EJDR",
+          "EJDRCiv"
         ]
       },
       {
@@ -2661,18 +2757,55 @@
         "strNameParent": "Mars",
         "strShipType": "Station_MTRS",
         "strOrbitType": "GROUND",
-        "strClassification": "GroundStationUnfinished",
+        "strClassification": "GroundStation",
         "fDegreesCW": 0.0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
+        "strParallax": "MarsSurface",
+        "fParallaxRadiusKM": 1.5,
         "bIsRegion": true,
         "bIsNoFees": false,
         "bNoCollisions": false,
-        "fDamageCap": 0.0,
+        "fDamageCap": 0.1,
+        "strLaw": "MTRS",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
           "StationMaxPopulation=1.0x8",
-          "StationMaintLvl=1.0x0.8"
+          "StationMaintLvl=1.0x0.8",
+          "EnvironmentMapID=1x1002",
+          "StationMaxFactionNavy=1x2",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strOwner": "Xinhua",
+        "aFactions": [
+          "Xinhua",
+          "XinhuaCiv"
+        ]
+      },
+      {
+        "strName": "MTRS_SUB",
+        "strPublicName": "Heifei District",
+        "strNameParent": "Mars",
+        "strShipType": "Station_MTRS_SUB",
+        "strOrbitType": "GROUND",
+        "strClassification": "Skyscraper",
+        "fDegreesCW": 0.0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": true,
+        "fDamageCap": 0.1,
+        "strParallax": "MarsSub",
+        "fParallaxRadiusKM": 1.5,
+        "strLaw": "MTRS",
+        "strOwner": "Xinhua",
+        "aStartingConds": [
+          "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.9"
+        ],
+        "aFactions": [
+          "Xinhua",
+          "XinhuaCiv"
         ]
       },
       {
@@ -2681,18 +2814,79 @@
         "strNameParent": "Mars",
         "strShipType": "Station_MLAB",
         "strOrbitType": "GROUND",
-        "strClassification": "GroundStationUnfinished",
+        "strClassification": "GroundStation",
         "fDegreesCW": 12.0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
-        "bIsRegion": true,
+        "strParallax": "MarsSurface",
+        "fParallaxRadiusKM": 1.5,
+        "bIsRegion": false,
         "bIsNoFees": false,
         "bNoCollisions": false,
-        "fDamageCap": 0.0,
+        "fDamageCap": 0.4,
+        "strLaw": "MTRS",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
           "StationMaxPopulation=1.0x8",
           "StationMaintLvl=1.0x0.8"
+        ],
+        "strOwner": "Xinhua",
+        "aFactions": [
+          "Xinhua",
+          "XinhuaCiv"
+        ]
+      },
+      {
+        "strName": "MTAM_LZ",
+        "strPublicName": "Arsia Mons Landing Zone",
+        "strNameParent": "Mars",
+        "strShipType": "Station_MTAM_LZ",
+        "strOrbitType": "GROUND",
+        "strClassification": "GroundStation",
+        "fDegreesCW": -12.0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "strParallax": "MarsSurface",
+        "fParallaxRadiusKM": 1.5,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": true,
+        "fDamageCap": 0.2,
+        "strLaw": "MTRS",
+        "strOwner": "Xinhua",
+        "aStartingConds": [
+          "StationMaxPopulation=1.0x2",
+          "StationMaintLvl=1.0x0.8"
+        ],
+        "aFactions": [
+          "Xinhua",
+          "XinhuaCiv"
+        ]
+      },
+      {
+        "strName": "MTAM",
+        "strPublicName": "Arsia Mons Space Elevator",
+        "strNameParent": "Mars",
+        "strShipType": "Station_MTAM",
+        "strOrbitType": "GEO",
+        "fDegreesCW": -12.0,
+        "fEccentricity": 0.0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": false,
+        "fDamageCap": 0.2,
+        "strLaw": "MTRS",
+        "strOwner": "Xinhua",
+        "aStartingConds": [
+          "StationMaxScav=1.0x1",
+          "StationMaxPopulation=1.0x4",
+          "StationMaxFactionNavy=1x4",
+          "StationMaintLvl=1.0x0.8"
+        ],
+        "aFactions": [
+          "Xinhua",
+          "XinhuaCiv"
         ]
       },
       {
@@ -2701,20 +2895,57 @@
         "strNameParent": "Sol",
         "strShipType": "Station_MHNG",
         "strOrbitType": "ORBIT",
-        "strClassification": "OrbitalStationUnfinished",
+        "strClassification": "OrbitalStation",
         "fDegreesCW": 109.6,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "fEccentricity": 0.094,
         "fOrbitalPeriodYears": 1.88,
+        "strParallax": "MHNGInterior",
         "bIsRegion": true,
         "bIsNoFees": false,
         "bNoCollisions": false,
-        "fDamageCap": 0.0,
+        "fDamageCap": 0.1,
+        "strLaw": "MHNG",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
           "StationMaxPopulation=1.0x8",
-          "StationMaintLvl=1.0x0.97"
+          "StationMaintLvl=1.0x0.97",
+          "EnvironmentMapID=1x101",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strOwner": "MHNG",
+        "aFactions": [
+          "MHNG",
+          "MHNGCiv"
+        ]
+      },
+      {
+        "strName": "MHNG_BBL",
+        "strPublicName": "Duanqiao Lounge",
+        "strNameParent": "Sol",
+        "strShipType": "Station_MHNG_BBL",
+        "strOrbitType": "ORBIT",
+        "strClassification": "OrbitalStation",
+        "fDegreesCW": 109.6,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "fEccentricity": 0.094,
+        "fOrbitalPeriodYears": 1.88,
+        "strParallax": "MHNGInterior",
+        "bIsRegion": false,
+        "bIsNoFees": true,
+        "bNoCollisions": true,
+        "fDamageCap": 0.1,
+        "strLaw": "MHNG",
+        "aStartingConds": [
+          "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.97",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strOwner": "MHNG",
+        "aFactions": [
+          "MHNG",
+          "MHNGCiv"
         ]
       },
       {
@@ -2723,29 +2954,66 @@
         "strNameParent": "Sol",
         "strShipType": "Station_MSUZ",
         "strOrbitType": "ORBIT",
-        "strClassification": "OrbitalStationUnfinished",
+        "strClassification": "OrbitalStation",
         "fDegreesCW": 349.6,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "fEccentricity": 0.094,
         "fOrbitalPeriodYears": 1.88,
+        "strParallax": "MSUZInterior",
         "bIsRegion": true,
         "bIsNoFees": false,
         "bNoCollisions": false,
-        "fDamageCap": 0.0,
+        "fDamageCap": 0.2,
+        "strLaw": "MSUZ",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
           "StationMaxPopulation=1.0x8",
-          "StationMaintLvl=1.0x0.8"
+          "StationMaintLvl=1.0x0.8",
+          "EnvironmentMapID=1x102",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strOwner": "MSUZ",
+        "aFactions": [
+          "MSUZ",
+          "MSUZCiv"
+        ]
+      },
+      {
+        "strName": "MSUZ_RB",
+        "strPublicName": "Renbao Pavilion Seven",
+        "strNameParent": "Sol",
+        "strShipType": "Station_MSUZ_RB",
+        "strOrbitType": "ORBIT",
+        "strClassification": "OrbitalStation",
+        "fDegreesCW": 349.6,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "fEccentricity": 0.094,
+        "fOrbitalPeriodYears": 1.88,
+        "strParallax": "MSUZInterior",
+        "bIsRegion": false,
+        "bIsNoFees": true,
+        "bNoCollisions": true,
+        "fDamageCap": 0.2,
+        "strLaw": "MSUZ",
+        "aStartingConds": [
+          "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.8",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strOwner": "MSUZ",
+        "aFactions": [
+          "MSUZ",
+          "MSUZCiv"
         ]
       },
       {
         "strName": "MVOL",
-        "strPublicName": "Upsilon Complex",
+        "strPublicName": "Upsilon Docking",
         "strNameParent": "Deimos",
         "strShipType": "Station_MVOL",
         "strOrbitType": "GROUND",
-        "strClassification": "GroundStationUnfinished",
+        "strClassification": "GroundStation",
         "fDegreesCW": 0.0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
@@ -2753,10 +3021,67 @@
         "bIsNoFees": false,
         "bNoCollisions": false,
         "fDamageCap": 0.0,
+        "strLaw": "MVOL",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
+          "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.95",
+          "EnvironmentMapID=1x1001",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strOwner": "Xinhua",
+        "aFactions": [
+          "Xinhua",
+          "XinhuaCiv"
+        ]
+      },
+      {
+        "strName": "MVOL_Med",
+        "strPublicName": "Central Medical Facility",
+        "strNameParent": "Deimos",
+        "strShipType": "Station_MVOL_Med",
+        "strOrbitType": "GROUND",
+        "strClassification": "GroundStation",
+        "fDegreesCW": 0.0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": true,
+        "fDamageCap": 0.1,
+        "strLaw": "MVOL",
+        "aStartingConds": [
           "StationMaxPopulation=1.0x8",
           "StationMaintLvl=1.0x0.95"
+        ],
+        "strOwner": "Xinhua",
+        "aFactions": [
+          "Xinhua",
+          "XinhuaCiv"
+        ]
+      },
+      {
+        "strName": "MVOL_Lab",
+        "strPublicName": "Research & Development",
+        "strNameParent": "Deimos",
+        "strShipType": "Station_MVOL_Lab",
+        "strOrbitType": "GROUND",
+        "strClassification": "GroundStation",
+        "fDegreesCW": 0.0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": true,
+        "fDamageCap": 0.1,
+        "strLaw": "MVOL",
+        "aStartingConds": [
+          "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.95"
+        ],
+        "strOwner": "Xinhua",
+        "aFactions": [
+          "Xinhua",
+          "XinhuaCiv"
         ]
       },
       {
@@ -2777,7 +3102,7 @@
         "bIsNoFees": true,
         "bNoCollisions": false,
         "bIsUnderConstruction": true,
-        "fDamageCap": 0.0,
+        "fDamageCap": 0.35,
         "strOwner": "BeltPirates",
         "aStartingConds": [
           "StationMaxPopulation=1.0x8",
@@ -2816,7 +3141,8 @@
           "StationMaintLvl=1.0x0.7"
         ],
         "aFactions": [
-          "GalileanConfederacy"
+          "GalileanConfederacy",
+          "GalileanConfederacyCiv"
         ]
       },
       {
@@ -2826,7 +3152,7 @@
         "strShipType": "Port Mojave Roof",
         "strOrbitType": "GROUND",
         "strClassification": "GroundStation",
-        "fDegreesCW": 0.01,
+        "fDegreesCW": 0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "bIsRegion": false,
@@ -2842,8 +3168,30 @@
           "StationMaintLvl=1.0x0.7"
         ],
         "aFactions": [
-          "GalileanConfederacy"
+          "GalileanConfederacy",
+          "GalileanConfederacyCiv"
         ]
+      },
+      {
+        "strName": "BCER_SARC",
+        "strPublicName": "The Sarcophagus",
+        "strNameParent": "Ceres",
+        "strShipType": "Port Mojave Sarc",
+        "strOrbitType": "GROUND",
+        "strClassification": "GroundStation",
+        "fDegreesCW": 0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": true,
+        "strParallax": "Blank",
+        "fParallaxRadiusKM": 1.5,
+        "fDamageCap": 0.2,
+        "aStartingConds": [
+          "StationMaintLvl=1.0x0.7"
+        ],
+        "aFactions": []
       },
       {
         "strName": "BCRS",
@@ -2874,7 +3222,8 @@
           "StationMaintLvl=1.0x0.8"
         ],
         "aFactions": [
-          "CCRE"
+          "CCRE",
+          "CCRECiv"
         ]
       },
       {
@@ -2889,7 +3238,7 @@
         "fPeriapsisAU": 1e-05,
         "fApoapsisAU": 1e-05,
         "fRadiusKM": 1.0,
-        "fDegreesCW": 0.01,
+        "fDegreesCW": 0,
         "fMassKG": 100000.0,
         "bIsRegion": false,
         "bIsNoFees": false,
@@ -2902,7 +3251,8 @@
           "StationMaintLvl=1.0x0.8"
         ],
         "aFactions": [
-          "CCRE"
+          "CCRE",
+          "CCRECiv"
         ]
       },
       {
@@ -2917,7 +3267,7 @@
         "fPeriapsisAU": 1e-05,
         "fApoapsisAU": 1e-05,
         "fRadiusKM": 1.0,
-        "fDegreesCW": -0.01,
+        "fDegreesCW": 0,
         "fMassKG": 100000.0,
         "bIsRegion": false,
         "bIsNoFees": false,
@@ -2930,7 +3280,8 @@
           "StationMaintLvl=1.0x0.8"
         ],
         "aFactions": [
-          "CCRE"
+          "CCRE",
+          "CCRECiv"
         ]
       },
       {
@@ -2945,7 +3296,7 @@
         "fPeriapsisAU": 1e-05,
         "fApoapsisAU": 1e-05,
         "fRadiusKM": 1.0,
-        "fDegreesCW": -0.02,
+        "fDegreesCW": 0,
         "fMassKG": 100000.0,
         "bIsRegion": false,
         "bIsNoFees": false,
@@ -2958,28 +3309,8 @@
           "StationMaintLvl=1.0x0.65"
         ],
         "aFactions": [
-          "CCRE"
-        ]
-      },
-      {
-        "strName": "BPAL",
-        "strPublicName": "Emirate of Pallas",
-        "strNameParent": "Pallas",
-        "strShipType": "Nav Buoy",
-        "strOrbitType": "GROUND",
-        "strClassification": "GroundStationUnfinished",
-        "fDegreesCW": 0.0,
-        "fRadiusKM": 1.0,
-        "fMassKG": 100000.0,
-        "bIsRegion": true,
-        "bIsNoFees": false,
-        "bNoCollisions": false,
-        "bIsUnderConstruction": true,
-        "fDamageCap": 0.0,
-        "aStartingConds": [
-          "StationMaxScav=1.0x1",
-          "StationMaxPopulation=1.0x8",
-          "StationMaintLvl=1.0x0.8"
+          "CCRE",
+          "CCRECiv"
         ]
       },
       {
@@ -3020,7 +3351,7 @@
         "strNameParent": "1036 Ganymed",
         "strShipType": "OKLG Bureaus",
         "strOrbitType": "GROUND",
-        "fDegreesCW": 355.0,
+        "fDegreesCW": 0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "bIsRegion": false,
@@ -3046,7 +3377,7 @@
         "strNameParent": "1036 Ganymed",
         "strShipType": "OKLG Mescaform",
         "strOrbitType": "GROUND",
-        "fDegreesCW": 5.0,
+        "fDegreesCW": 0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "bIsRegion": false,
@@ -3072,7 +3403,7 @@
         "strNameParent": "1036 Ganymed",
         "strShipType": "OKLG_RES",
         "strOrbitType": "GROUND",
-        "fDegreesCW": 352.0,
+        "fDegreesCW": 0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "bIsRegion": false,
@@ -3344,18 +3675,52 @@
         "strNameParent": "Ganymede",
         "strShipType": "Station_JFTS",
         "strOrbitType": "GROUND",
-        "strClassification": "GroundStationUnfinished",
+        "strClassification": "GroundStation",
         "fDegreesCW": 0.0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "bIsRegion": true,
         "bIsNoFees": false,
         "bNoCollisions": false,
-        "fDamageCap": 0.0,
+        "fDamageCap": 0.4,
+        "strParallax": "MarsSurface",
+        "strLaw": "GalCon",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
           "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.7",
+          "EnvironmentMapID=1x1005",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strOwner": "GalileanConfederacy",
+        "aFactions": [
+          "GalileanConfederacy",
+          "GalileanConfederacyCiv"
+        ]
+      },
+      {
+        "strName": "JFTS_CTR",
+        "strPublicName": "Capitol District",
+        "strNameParent": "Ganymede",
+        "strShipType": "Station_NPC",
+        "strOrbitType": "GROUND",
+        "fDegreesCW": 0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": true,
+        "bNoCollisions": true,
+        "strParallax": "MarsSurface",
+        "fParallaxRadiusKM": 1.5,
+        "fDamageCap": 0.2,
+        "strLaw": "GalCon",
+        "aStartingConds": [
+          "StationMaxPopulation=1.0x4",
           "StationMaintLvl=1.0x0.8"
+        ],
+        "strOwner": "GalileanConfederacy",
+        "aFactions": [
+          "GalileanConfederacy",
+          "GalileanConfederacyCiv"
         ]
       },
       {
@@ -3371,10 +3736,16 @@
         "bIsNoFees": false,
         "bNoCollisions": false,
         "fDamageCap": 0.0,
+        "strLaw": "JATL",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
+          "DiscountBlockade=1.0x2",
           "StationMaxPopulation=1.0x3",
           "StationMaintLvl=1.0x0.8"
+        ],
+        "strOwner": "Atlantis",
+        "aFactions": [
+          "Atlantis",
+          "AtlantisCiv"
         ]
       },
       {
@@ -3383,7 +3754,7 @@
         "strNameParent": "Europa",
         "strShipType": "Station_JATL",
         "strOrbitType": "GROUND",
-        "fDegreesCW": 359.0,
+        "fDegreesCW": 0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
         "bIsRegion": false,
@@ -3392,10 +3763,16 @@
         "fDamageCap": 0.0,
         "strParallax": "EuropaUnderwater",
         "fParallaxRadiusKM": 1.5,
+        "strLaw": "JATL",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
+          "DiscountBlockade=1.0x2",
           "StationMaxPopulation=1.0x8",
           "StationMaintLvl=1.0x0.9"
+        ],
+        "strOwner": "Atlantis",
+        "aFactions": [
+          "Atlantis",
+          "AtlantisCiv"
         ]
       },
       {
@@ -3412,10 +3789,17 @@
         "bIsNoFees": false,
         "bNoCollisions": false,
         "fDamageCap": 0.0,
+        "strLaw": "JATL",
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
+          "DiscountBlockade=1.0x2",
           "StationMaxPopulation=1.0x8",
-          "StationMaintLvl=1.0x0.7"
+          "StationMaintLvl=1.0x0.7",
+          "EnvironmentMapID=1x103"
+        ],
+        "strOwner": "Atlantis",
+        "aFactions": [
+          "Atlantis",
+          "AtlantisCiv"
         ]
       },
       {
@@ -3423,8 +3807,10 @@
         "strPublicName": "Cassini Spaceport",
         "strNameParent": "Titan",
         "strShipType": "Station_SVIR",
-        "strOrbitType": "GROUND",
-        "strClassification": "GroundStationUnfinished",
+        "strOrbitType": "ORBIT",
+        "strClassification": "OrbitalStation",
+        "fEccentricity": 0.0011,
+        "fOrbitalPeriodYears": 0.0006,
         "fDegreesCW": 0.0,
         "fRadiusKM": 1.0,
         "fMassKG": 100000.0,
@@ -3433,9 +3819,44 @@
         "bNoCollisions": false,
         "fDamageCap": 0.0,
         "aStartingConds": [
-          "StationMaxScav=1.0x1",
+          "StationMaxPopulation=1.0x8",
+          "StationMaintLvl=1.0x0.9",
+          "EnvironmentMapID=1x1006",
+          "StationMaxFactionNavy=1x10",
+          "StationMaxFactionCiv=1.0x10"
+        ],
+        "strLaw": "SVIR",
+        "strOwner": "Titan",
+        "aFactions": [
+          "Titan",
+          "TitanCiv"
+        ]
+      },
+      {
+        "strName": "SVIR_Shipyard",
+        "strPublicName": "Titan Shipyards",
+        "strNameParent": "Titan",
+        "strShipType": "Station_SVIR_Shipyard",
+        "strOrbitType": "ORBIT",
+        "strClassification": "OrbitalStation",
+        "fEccentricity": 0.0011,
+        "fOrbitalPeriodYears": 0.0006,
+        "fDegreesCW": 0.0,
+        "fRadiusKM": 1.0,
+        "fMassKG": 100000.0,
+        "bIsRegion": false,
+        "bIsNoFees": false,
+        "bNoCollisions": true,
+        "fDamageCap": 0.0,
+        "aStartingConds": [
           "StationMaxPopulation=1.0x8",
           "StationMaintLvl=1.0x0.9"
+        ],
+        "strLaw": "SVIR",
+        "strOwner": "Titan",
+        "aFactions": [
+          "Titan",
+          "TitanCiv"
         ]
       }
     ],
@@ -3536,28 +3957,195 @@
       },
       {
         "strName": "CCRE",
+        "strNameFriendly": "CCRE Enforcers",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_BCRS",
+        "strFactionColor": "FactionCCRE",
+        "fScripConversionRate": 0.05,
+        "dictFactionRels": {
+          "Atlantis": 0,
+          "BeltPirates": -100,
+          "GalileanConfederacy": -50,
+          "GalileanConfederacyCiv": -50,
+          "CCRECiv": 25,
+          "Titan": -50,
+          "Xinhua": 50
+        }
+      },
+      {
+        "strName": "CCRECiv",
         "strNameFriendly": "Coalition of Ceres Resource Extraction",
         "aMembers": [],
         "bAutoAdd": true,
-        "strInteractionTriggered": "AF_BCRSLEO",
+        "strInteractionTriggered": "AF_BCRSCiv",
         "strFactionColor": "FactionCCRE",
         "fScripConversionRate": 0.05,
         "dictFactionRels": {
           "GalileanConfederacy": -50,
-          "BeltPirates": -100
+          "GalileanConfederacyCiv": -50,
+          "BeltPirates": -100,
+          "CCRE": 25
+        }
+      },
+      {
+        "strName": "EJDR",
+        "strNameFriendly": "People's Police of Luna",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_EJDR",
+        "dictFactionRels": {
+          "Xinhua": 25,
+          "EJDRCiv": 25
+        }
+      },
+      {
+        "strName": "EJDRCiv",
+        "strNameFriendly": "Old China",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_EJDRCiv",
+        "dictFactionRels": {
+          "Xinhua": 25,
+          "EJDR": 25
         }
       },
       {
         "strName": "GalileanConfederacy",
+        "strNameFriendly": "GalCon Peacekeepers",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_GalCon",
+        "strFactionColor": "FactionGalileanConfederacy",
+        "fScripConversionRate": 0.05,
+        "dictFactionRels": {
+          "Atlantis": -50,
+          "BeltPirates": -100,
+          "CCRE": -50,
+          "CCRECiv": -25,
+          "GalileanConfederacyCiv": 25,
+          "Titan": 25,
+          "TitanCiv": 50,
+          "Xinhua": -50
+        }
+      },
+      {
+        "strName": "GalileanConfederacyCiv",
         "strNameFriendly": "Galilean Confederacy",
         "aMembers": [],
         "bAutoAdd": true,
-        "strInteractionTriggered": "AF_BCERLEO",
+        "strInteractionTriggered": "AF_GalConCiv",
         "strFactionColor": "FactionGalileanConfederacy",
         "fScripConversionRate": 0.05,
         "dictFactionRels": {
           "CCRE": -50,
-          "BeltPirates": -100
+          "CCRECiv": -25,
+          "BeltPirates": -100,
+          "GalileanConfederacy": 25,
+          "Titan": 50,
+          "TitanCiv": 50
+        }
+      },
+      {
+        "strName": "HQCH",
+        "strNameFriendly": "Prokofiev SecForce",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_HQCH",
+        "dictFactionRels": {
+          "HQCHCiv": 25,
+          "Xinhua": 25,
+          "MHNG": 25,
+          "MHNGCiv": 25
+        }
+      },
+      {
+        "strName": "HQCHCiv",
+        "strNameFriendly": "Prokofiev Penal Colony, LLC",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_HQCHCiv",
+        "dictFactionRels": {
+          "HQCH": 25,
+          "Xinhua": 25,
+          "MHNG": 25,
+          "MHNGCiv": 25
+        }
+      },
+      {
+        "strName": "MSUZ",
+        "strNameFriendly": "Suzhou Security",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_MSUZ",
+        "dictFactionRels": {
+          "Xinhua": 25,
+          "MSUZCiv": 25
+        }
+      },
+      {
+        "strName": "MSUZCiv",
+        "strNameFriendly": "Suzhou",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_MSUZCiv",
+        "dictFactionRels": {
+          "Xinhua": 25,
+          "XinhuaCiv": 25,
+          "MSUZ": 25
+        }
+      },
+      {
+        "strName": "MHNG",
+        "strNameFriendly": "Hangzhou Security",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_MHNG",
+        "dictFactionRels": {
+          "Xinhua": 50,
+          "MHNGCiv": 25
+        }
+      },
+      {
+        "strName": "MHNGCiv",
+        "strNameFriendly": "Hangzhou",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_MHNGCiv",
+        "dictFactionRels": {
+          "Xinhua": 25,
+          "XinhuaCiv": 50,
+          "MHNG": 25
+        }
+      },
+      {
+        "strName": "Atlantis",
+        "strNameFriendly": "Atlantis Marines",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_Atlantis",
+        "strFactionColor": "FactionGalileanConfederacy",
+        "fScripConversionRate": 0.05,
+        "dictFactionRels": {
+          "GalileanConfederacy": -25,
+          "BeltPirates": -100,
+          "OKLGCorp": 25,
+          "AtlantisCiv": 25
+        }
+      },
+      {
+        "strName": "AtlantisCiv",
+        "strNameFriendly": "Atlantis",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_AtlantisCiv",
+        "strFactionColor": "FactionGalileanConfederacy",
+        "fScripConversionRate": 0.05,
+        "dictFactionRels": {
+          "GalileanConfederacy": -25,
+          "BeltPirates": -100,
+          "OKLGCorp": 25,
+          "Atlantis": 50
         }
       },
       {
@@ -3670,12 +4258,36 @@
       },
       {
         "strName": "Titan",
+        "strNameFriendly": "Titan Navy",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_Titan",
+        "dictFactionRels": {
+          "BeltPirates": -100,
+          "CCRE": -50,
+          "CCRECiv": -25,
+          "GalileanConfederacy": 50,
+          "GalileanConfederacyCiv": 50,
+          "Xinhua": -25,
+          "XinhuaCiv": -25,
+          "TitanCiv": 25
+        }
+      },
+      {
+        "strName": "TitanCiv",
         "strNameFriendly": "Titan",
         "aMembers": [],
-        "bAutoAdd": false,
-        "strInteractionTriggered": null,
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_TitanCiv",
         "dictFactionRels": {
-          "Xinhua": -25
+          "BeltPirates": -100,
+          "CCRE": -50,
+          "CCRECiv": -25,
+          "GalileanConfederacy": 50,
+          "GalileanConfederacyCiv": 50,
+          "Xinhua": -25,
+          "XinhuaCiv": -25,
+          "Titan": 50
         }
       },
       {
@@ -3813,12 +4425,43 @@
       },
       {
         "strName": "Xinhua",
+        "strNameFriendly": "Xinhua Ministry of Public Security",
+        "aMembers": [],
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_Xinhua",
+        "dictFactionRels": {
+          "Titan": -25,
+          "TitanCiv": -25,
+          "XinhuaCiv": 25,
+          "MHNG": 25,
+          "MHNGCiv": 25,
+          "MSUZ": 25,
+          "MSUZCiv": 25,
+          "BeltPirates": -100,
+          "CCRE": 50,
+          "CCRECiv": 50,
+          "GalileanConfederacy": -50,
+          "GalileanConfederacyCiv": -25
+        }
+      },
+      {
+        "strName": "XinhuaCiv",
         "strNameFriendly": "Xinhua",
         "aMembers": [],
-        "bAutoAdd": false,
-        "strInteractionTriggered": null,
+        "bAutoAdd": true,
+        "strInteractionTriggered": "AF_XinhuaCiv",
         "dictFactionRels": {
-          "Titan": -25
+          "Titan": -25,
+          "TitanCiv": -25,
+          "Xinhua": 25,
+          "CCRE": 25,
+          "CCRECiv": 25,
+          "MHNG": 25,
+          "MHNGCiv": 25,
+          "MSUZ": 25,
+          "MSUZCiv": 25,
+          "GalileanConfederacy": -50,
+          "GalileanConfederacyCiv": -25
         }
       }
     ]

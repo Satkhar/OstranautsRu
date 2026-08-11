@@ -1511,6 +1511,18 @@
     "bAllowExtPower": true
   },
   {
+    "strName": "Vent03",
+    "aInputPts": [
+      "PowerSource"
+    ],
+    "fAmount": 7.6e-05,
+    "strIntPowerOn": "MSVent03OnAllow",
+    "strIntPowerOff": "MSVent03OffAllow",
+    "strUsePowerCT": "TIsReadyUsePower",
+    "strRechargeCT": null,
+    "bAllowExtPower": true
+  },
+  {
     "strName": "UbiqWISPNode01",
     "aInputPts": [],
     "fAmount": 6.25e-08,

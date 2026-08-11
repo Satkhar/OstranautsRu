@@ -11,7 +11,7 @@ using System.Text.RegularExpressions;
 
 namespace OstranautsRuTranslation
 {
-    [BepInPlugin("ru.skobochki.rutranslation", "ostranautsRu", "0.4.0")]
+    [BepInPlugin("ru.skobochki.rutranslation", "ostranautsRu", "0.4.1")]
     public class RuTranslation : BaseUnityPlugin
     {
         private float _nextHardcodedLabelScan;

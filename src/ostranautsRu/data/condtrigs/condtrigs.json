@@ -1579,6 +1579,7 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
+      "IsTempDraftedLong",
       "IsTempDrafted",
       "InSocialCombat",
       "IsRobot"
@@ -1601,6 +1602,7 @@
       "Unconscious",
       "IsDead",
       "IsTempDrafted",
+      "IsTempDraftedLong",
       "InSocialCombat"
     ],
     "aTriggers": [
@@ -1618,6 +1620,7 @@
       "Unconscious",
       "IsDead",
       "IsTempDrafted",
+      "IsTempDraftedLong",
       "InSocialCombat"
     ],
     "aTriggers": [
@@ -1647,6 +1650,7 @@
       "Unconscious",
       "IsDead",
       "IsTempDrafted",
+      "IsTempDraftedLong",
       "InSocialCombat"
     ],
     "aTriggers": [
@@ -1710,7 +1714,8 @@
     "aForbids": [
       "Unconscious",
       "IsDead",
-      "IsTempDrafted"
+      "IsTempDrafted",
+      "IsTempDraftedLong"
     ],
     "aTriggers": [],
     "bAND": true
@@ -1834,6 +1839,7 @@
       "Unconscious",
       "IsDead",
       "IsTempDrafted",
+      "IsTempDraftedLong",
       "IsSubdued"
     ],
     "aTriggers": [],
@@ -2814,6 +2820,16 @@
   {
     "strName": "TDnJOBMVPPowerItemClient",
     "strCondName": "IsJOBMVPPowerItemClient",
+    "fChance": 1.0,
+    "fCount": -1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TDnJOBMVPPowerItemTarget",
+    "strCondName": "IsJOBMVPPowerItemTarget",
     "fChance": 1.0,
     "fCount": -1.0,
     "aReqs": [],
@@ -4385,6 +4401,18 @@
       "TIsAIReportCrimeValidTarget"
     ],
     "bAND": false
+  },
+  {
+    "strName": "TIsReportingCrimeImmune",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsReportingCrimeImmune"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
   },
   {
     "strName": "TIsAIReportCrimeValidVictim",
@@ -6136,6 +6164,22 @@
     "bAND": true
   },
   {
+    "strName": "TIsAtlantisHW",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeAtlantis",
+      "IsHomePortoNuevo"
+    ],
+    "aForbids": [
+      "IsRobot",
+      "CareerPirate"
+    ],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
     "strName": "TIsAtmoScrubber",
     "strCondName": "",
     "fChance": 1.0,
@@ -6868,41 +6912,6 @@
     "bAND": false
   },
   {
-    "strName": "TIsBarterBCRSMedBuy",
-    "strCondName": "",
-    "fChance": 1.0,
-    "fCount": 1.0,
-    "aReqs": [],
-    "aForbids": [
-      "IsBodyPart",
-      "IsDirty",
-      "IsAmmo",
-      "IsCategoryWeapons",
-      "IsCategoryMedical",
-      "IsAntiHypoVMed"
-    ],
-    "aTriggersForbid": [
-      "TIsBarter"
-    ],
-    "bAND": false
-  },
-  {
-    "strName": "TIsBarterBCRSMedSell",
-    "strCondName": "",
-    "fChance": 1.0,
-    "fCount": 1.0,
-    "aReqs": [],
-    "aForbids": [
-      "IsAmmo",
-      "IsCategoryWeapons",
-      "IsCategoryFusionParts"
-    ],
-    "aTriggers": [
-      "TIsBarter"
-    ],
-    "bAND": true
-  },
-  {
     "strName": "TIsBarterChargen",
     "strCondName": "",
     "fChance": 1.0,
@@ -7279,6 +7288,20 @@
     "bAND": true
   },
   {
+    "strName": "TIsBarterFurnishingsKioskSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsBodyPart"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
     "strName": "TIsBarterOKLGProspectorBuy",
     "strCondName": "",
     "fChance": 1.0,
@@ -7362,6 +7385,214 @@
   },
   {
     "strName": "TIsBarterOKLGMedKioskSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterBCERMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterBCRSMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterEJDRMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterHQCHMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterJATLMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterJFTSMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterJPTNMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterMHNGMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterMLABMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterMSUZMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterMTRSMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterMVOLMedSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsAmmo",
+      "IsCategoryWeapons",
+      "IsCategoryFusionParts"
+    ],
+    "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterSVIRMedSell",
     "strCondName": "",
     "fChance": 1.0,
     "fCount": 1.0,
@@ -7481,6 +7712,46 @@
       "IsCategoryFusionParts"
     ],
     "aTriggers": [
+      "TIsBarter"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBarterGenericScrapKiosk",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsFloorGrate",
+      "IsWall",
+      "IsScrap",
+      "IsPowerConduit",
+      "IsPartsSmall",
+      "IsHullPatch"
+    ],
+    "aForbids": [
+      "IsDataItem",
+      "IsPermitOKLGSalvage",
+      "IsAntiHypoVMed"
+    ],
+    "aTriggersForbid": [
+      "TIsBarter"
+    ],
+    "bAND": false
+  },
+  {
+    "strName": "TIsBarterGenericScrapKioskSell",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsBodyPart",
+      "IsCategoryWeapons",
+      "IsAmmo",
+      "IsDataItem"
+    ],
+    "aTriggersForbid": [
       "TIsBarter"
     ],
     "bAND": true
@@ -8922,6 +9193,18 @@
       "TIsHuman"
     ],
     "bAND": false
+  },
+  {
+    "strName": "TIsBlockader",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsBlockadeShip"
+    ],
+    "aForbids": [],
+    "aTriggersForbid": [],
+    "bAND": true
   },
   {
     "strName": "TIsBoarding",
@@ -13740,7 +14023,8 @@
     "aReqs": [
       "IsDead",
       "Unconscious",
-      "IsSubdued"
+      "IsSubdued",
+      "IsReportingCrimeImmune"
     ],
     "aForbids": [],
     "aTriggers": [],
@@ -17041,7 +17325,9 @@
       "IsEmbassyKiosk",
       "IsBCER"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "DeadUniverse"
+    ],
     "aTriggers": [],
     "bAND": true
   },
@@ -17054,7 +17340,54 @@
       "IsEmbassyKiosk",
       "IsBCRS"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "DeadUniverse"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsEmbassyKioskMSUZ",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsEmbassyKiosk",
+      "IsMSUZ"
+    ],
+    "aForbids": [
+      "DeadUniverse"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsEmbassyKioskMTRS",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsEmbassyKiosk",
+      "IsMTRS"
+    ],
+    "aForbids": [
+      "DeadUniverse"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsEmbassyKioskMVOL",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsEmbassyKiosk",
+      "IsMVOL"
+    ],
+    "aForbids": [
+      "DeadUniverse"
+    ],
     "aTriggers": [],
     "bAND": true
   },
@@ -17067,7 +17400,24 @@
       "IsEmbassyKiosk",
       "IsOKLG"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "DeadUniverse"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsEmbassyKioskSVIR",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsEmbassyKiosk",
+      "IsSVIR"
+    ],
+    "aForbids": [
+      "DeadUniverse"
+    ],
     "aTriggers": [],
     "bAND": true
   },
@@ -17080,7 +17430,9 @@
       "IsEmbassyKiosk",
       "IsVENC"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "DeadUniverse"
+    ],
     "aTriggers": [],
     "bAND": true
   },
@@ -17093,7 +17445,9 @@
       "IsEmbassyKiosk",
       "IsVNCA"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "DeadUniverse"
+    ],
     "aTriggers": [],
     "bAND": true
   },
@@ -17116,7 +17470,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockOKLG"
+      "IsENCFirstDockOKLG",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17130,7 +17485,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockFlotilla"
+      "IsENCFirstDockFlotilla",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17144,7 +17500,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockBCER"
+      "IsENCFirstDockBCER",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17158,7 +17515,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockBCRS"
+      "IsENCFirstDockBCRS",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17172,7 +17530,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockBWVN"
+      "IsENCFirstDockBWVN",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17186,7 +17545,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockEJDR"
+      "IsENCFirstDockEJDR",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17200,7 +17560,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockERTH"
+      "IsENCFirstDockERTH",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17214,7 +17575,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockHQCH"
+      "IsENCFirstDockHQCH",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17228,7 +17590,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockJATL"
+      "IsENCFirstDockJATL",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17242,7 +17605,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockJFTS"
+      "IsENCFirstDockJFTS",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17256,7 +17620,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockJPTN"
+      "IsENCFirstDockJPTN",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17270,7 +17635,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockMHNG"
+      "IsENCFirstDockMHNG",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17284,7 +17650,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockMLAB"
+      "IsENCFirstDockMLAB",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17298,7 +17665,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockMSUZ"
+      "IsENCFirstDockMSUZ",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17312,7 +17680,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockMTRS"
+      "IsENCFirstDockMTRS",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17326,7 +17695,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockMVOL"
+      "IsENCFirstDockMVOL",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17340,7 +17710,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockSVIR"
+      "IsENCFirstDockSVIR",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17354,7 +17725,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockVCBR"
+      "IsENCFirstDockVCBR",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17368,7 +17740,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockNewCal"
+      "IsENCFirstDockNewCal",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17382,7 +17755,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockVENC"
+      "IsENCFirstDockVENC",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17396,7 +17770,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "IsENCFirstDockVORB"
+      "IsENCFirstDockVORB",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17410,7 +17785,8 @@
     "fCount": 1.0,
     "aReqs": [],
     "aForbids": [
-      "CanNavigateVLA01Dock"
+      "CanNavigateVLA01Dock",
+      "DeadUniverse"
     ],
     "aTriggers": [
       "TIsPlayerNotChargen"
@@ -17503,6 +17879,20 @@
     "fCount": 1.0,
     "aReqs": [
       "IsEVASuit"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsEVASuitCarriedSlotted",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsEVASuit",
+      "IsCarried",
+      "IsSlotted"
     ],
     "aForbids": [],
     "aTriggers": [],
@@ -18343,6 +18733,23 @@
     "bAND": true
   },
   {
+    "strName": "TIsFitContainerEVABottleNotDamaged",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsVesselO2",
+      "IsHandheld"
+    ],
+    "aForbids": [
+      "IsDamaged"
+    ],
+    "aTriggers": [
+      "TIsFitContainerSolid"
+    ],
+    "bAND": true
+  },
+  {
     "strName": "TIsFitContainerEVAFilter",
     "strCondName": "",
     "fChance": 1.0,
@@ -18937,6 +19344,60 @@
       "IsLDPH",
       "IsMilSpec",
       "IsTypeD"
+    ],
+    "aForbids": [
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsFloorLDPH04AUninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsFloorGrate",
+      "IsLDPH",
+      "IsBlue",
+      "IsTypeA"
+    ],
+    "aForbids": [
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsFloorLDPH04BUninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsFloorGrate",
+      "IsLDPH",
+      "IsBlue",
+      "IsTypeB"
+    ],
+    "aForbids": [
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsFloorLDPH04CUninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsFloorGrate",
+      "IsLDPH",
+      "IsBlue",
+      "IsTypeC"
     ],
     "aForbids": [
       "IsInstalled",
@@ -20242,6 +20703,42 @@
     "bAND": true
   },
   {
+    "strName": "TIsFloorMSSWindow03Uninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsFloorGrate",
+      "IsMSS",
+      "IsFloorWindow",
+      "IsTypeC"
+    ],
+    "aForbids": [
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsFloorMSSWindow04Uninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsFloorGrate",
+      "IsMSS",
+      "IsFloorWindow",
+      "IsTypeD"
+    ],
+    "aForbids": [
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsFloorRYOF01Uninstalled",
     "strCondName": "",
     "fChance": 1.0,
@@ -21528,6 +22025,23 @@
     ],
     "aTriggers": [],
     "bAND": true
+  },
+  {
+    "strName": "TIsGalConHW",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeCalicoCity",
+      "IsHomeFortSimpson",
+      "IsHomeGalConfed"
+    ],
+    "aForbids": [
+      "IsRobot",
+      "CareerPirate"
+    ],
+    "aTriggers": [],
+    "bAND": false
   },
   {
     "strName": "TIsGasExchangeBlocker",
@@ -23318,6 +23832,18 @@
     "bAND": true
   },
   {
+    "strName": "TIsNotJOBMVPCourierTestTarget",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsJOBMVPCourierTarget"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsNotJOBMVPCourierClient",
     "strCondName": "",
     "fChance": 1.0,
@@ -23530,6 +24056,63 @@
     ],
     "aTriggers": [],
     "bAND": true
+  },
+  {
+    "strName": "TIsBountyTargetDead",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsBountyTarget",
+      "IsDead"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBountyTargetAlive",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsBountyTarget"
+    ],
+    "aForbids": [
+      "IsDead"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsBountySafe",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "CareerLEOfficer",
+      "IsNotTrafficAI"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsUnderArrestAlive",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsSubdued",
+      "IsTempDraftedLong",
+      "IsTempDrafted",
+      "Unconscious"
+    ],
+    "aForbids": [
+      "IsDead"
+    ],
+    "aTriggers": [],
+    "bAND": false
   },
   {
     "strName": "TIsHeavy1TargetFinished",
@@ -26477,6 +27060,21 @@
     "bAND": true
   },
   {
+    "strName": "TIsPDAHeldUnlocked",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsLocked"
+    ],
+    "aTriggers": [
+      "TIsPDA",
+      "TIsCarried"
+    ],
+    "bAND": true
+  },
+  {
     "strName": "TIsPDACartContainer",
     "strCondName": "",
     "fChance": 1.0,
@@ -26680,6 +27278,20 @@
     "aForbids": [
       "IsPlayer",
       "IsPlayerCrew"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotPlayerOrPlayerCrewOrSubdued",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsPlayer",
+      "IsPlayerCrew",
+      "IsSubdued"
     ],
     "aTriggers": [],
     "bAND": true
@@ -26932,7 +27544,8 @@
     "aForbids": [
       "IsPowerStorage",
       "IsPowered",
-      "IsDamaged"
+      "IsDamaged",
+      "IsWorkLamp01"
     ],
     "aTriggers": [],
     "bAND": true
@@ -27131,6 +27744,19 @@
       "TIsTraderAwake"
     ],
     "bAND": true
+  },
+  {
+    "strName": "TIsProspectorBCRSorBCER",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsProspectorBCRS",
+      "IsProspectorBCER"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
   },
   {
     "strName": "TIsPryingTool",
@@ -29626,6 +30252,67 @@
     "bAND": true
   },
   {
+    "strName": "TIsStorageBin2x103Uninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsOrange",
+      "IsStorageBin2x1"
+    ],
+    "aForbids": [
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsStorageBin2x103UninstalledDmg",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsOrange",
+      "IsStorageBin2x1",
+      "IsDamaged"
+    ],
+    "aForbids": [
+      "IsInstalled"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsStorageBin2x103Installed",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsOrange",
+      "IsStorageBin2x1",
+      "IsInstalled"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsStorageBin2x103InstalledDmg",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsOrange",
+      "IsStorageBin2x1",
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsStorageBin3x102Uninstalled",
     "strCondName": "",
     "fChance": 1.0,
@@ -29739,6 +30426,67 @@
     "fCount": 1.0,
     "aReqs": [
       "IsBrown",
+      "IsStorageBin2x2C",
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsStorageBin2x2C03Uninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsOrange",
+      "IsStorageBin2x2C"
+    ],
+    "aForbids": [
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsStorageBin2x2C03UninstalledDmg",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsOrange",
+      "IsStorageBin2x2C",
+      "IsDamaged"
+    ],
+    "aForbids": [
+      "IsInstalled"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsStorageBin2x2C03Installed",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsOrange",
+      "IsStorageBin2x2C",
+      "IsInstalled"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsStorageBin2x2C03InstalledDmg",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsOrange",
       "IsStorageBin2x2C",
       "IsInstalled",
       "IsDamaged"
@@ -30019,67 +30767,6 @@
     "aReqs": [
       "IsMSS",
       "IsStorageBin2x1",
-      "IsInstalled",
-      "IsDamaged"
-    ],
-    "aForbids": [],
-    "aTriggers": [],
-    "bAND": true
-  },
-  {
-    "strName": "TIsStorageBin3x103Uninstalled",
-    "strCondName": "",
-    "fChance": 1.0,
-    "fCount": 1.0,
-    "aReqs": [
-      "IsMSS",
-      "IsStorageBin3x1"
-    ],
-    "aForbids": [
-      "IsInstalled",
-      "IsDamaged"
-    ],
-    "aTriggers": [],
-    "bAND": true
-  },
-  {
-    "strName": "TIsStorageBin3x103UninstalledDmg",
-    "strCondName": "",
-    "fChance": 1.0,
-    "fCount": 1.0,
-    "aReqs": [
-      "IsMSS",
-      "IsStorageBin3x1",
-      "IsDamaged"
-    ],
-    "aForbids": [
-      "IsInstalled"
-    ],
-    "aTriggers": [],
-    "bAND": true
-  },
-  {
-    "strName": "TIsStorageBin3x103Installed",
-    "strCondName": "",
-    "fChance": 1.0,
-    "fCount": 1.0,
-    "aReqs": [
-      "IsMSS",
-      "IsStorageBin3x1",
-      "IsInstalled"
-    ],
-    "aForbids": [],
-    "aTriggers": [],
-    "bAND": true
-  },
-  {
-    "strName": "TIsStorageBin3x103InstalledDmg",
-    "strCondName": "",
-    "fChance": 1.0,
-    "fCount": 1.0,
-    "aReqs": [
-      "IsMSS",
-      "IsStorageBin3x1",
       "IsInstalled",
       "IsDamaged"
     ],
@@ -37714,7 +38401,8 @@
     "aForbids": [
       "Unconscious",
       "IsDead",
-      "IsTempDrafted"
+      "IsTempDrafted",
+      "IsTempDraftedLong"
     ],
     "aTriggers": [],
     "bAND": true
@@ -37742,6 +38430,20 @@
       "IsSocialGreeted"
     ],
     "aForbids": [],
+    "aTriggers": [
+      "TIsValidSocialTarget"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsValidSocialTargetNotGreeted",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsSocialGreeted"
+    ],
     "aTriggers": [
       "TIsValidSocialTarget"
     ],
@@ -37791,7 +38493,8 @@
       "Recovering",
       "Stunned",
       "IsDead",
-      "IsTempDrafted"
+      "IsTempDrafted",
+      "IsTempDraftedLong"
     ],
     "aTriggers": [],
     "bAND": true
@@ -37812,7 +38515,8 @@
       "Recovering",
       "Stunned",
       "IsDead",
-      "IsTempDrafted"
+      "IsTempDrafted",
+      "IsTempDraftedLong"
     ],
     "aTriggers": [],
     "bAND": true
@@ -38108,6 +38812,126 @@
     "bAND": true
   },
   {
+    "strName": "TIsHomeownerJFTS",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeownerJFTS"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotHomeownerJFTS",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsHomeownerJFTS"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsHomeownerMLAB",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeownerMLAB"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotHomeownerMLAB",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsHomeownerMLAB"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsHomeownerMSUZ",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeownerMSUZ"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotHomeownerMSUZ",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsHomeownerMSUZ"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsHomeownerMTRS",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeownerMTRS"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotHomeownerMTRS",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsHomeownerMTRS"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsHomeownerMVOL",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeownerMVOL"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotHomeownerMVOL",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsHomeownerMVOL"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
     "strName": "TIsHomeownerOKLG",
     "strCondName": "",
     "fChance": 1.0,
@@ -38127,6 +38951,30 @@
     "aReqs": [],
     "aForbids": [
       "IsHomeownerOKLG"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsHomeownerSVIR",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeownerSVIR"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotHomeownerSVIR",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsHomeownerSVIR"
     ],
     "aTriggers": [],
     "bAND": true
@@ -38380,6 +39228,314 @@
     "bAND": true
   },
   {
+    "strName": "TIsEJDRStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataChineseCitizen"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsEJDRStrataCitizen",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataChineseCitizen"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsEJDRStrataPermRes",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataXinhuaPermRes"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsEJDRStrataNotPermResCit",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsStrataChineseCitizen"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotEJDRStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [
+      "TIsEJDRStrataNotPermResCit"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsMSUZStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataSuzhouCitizen",
+      "IsStrataSuzhouE2B"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMSUZStrataCitizen",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataSuzhouCitizen"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMSUZStrataPermRes",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataSuzhouE2B"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMSUZStrataNotPermResCit",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsStrataSuzhouE2B",
+      "IsStrataSuzhouCitizen"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotMSUZStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [
+      "TIsMSUZStrataNotPermResCit"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsMTRSStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataXinhuaCitizen",
+      "IsStrataXinhuaPermRes"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMTRSStrataCitizen",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataXinhuaCitizen"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMTRSStrataPermRes",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataXinhuaPermRes"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMTRSStrataNotPermResCit",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsStrataXinhuaPermRes",
+      "IsStrataXinhuaCitizen"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotMTRSStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [
+      "TIsMTRSStrataNotPermResCit"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsMVOLStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataVoltaireCitizen",
+      "IsStrataVoltairePermRes"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMVOLStrataCitizen",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataVoltaireCitizen"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMVOLStrataPermRes",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataVoltairePermRes"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsMVOLStrataNotPermResCit",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsStrataVoltairePermRes",
+      "IsStrataVoltaireCitizen"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotMVOLStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [
+      "TIsMVOLStrataNotPermResCit"
+    ],
+    "bAND": true
+  },
+  {
+    "strName": "TIsSVIRStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataUSCitizen",
+      "IsStrataUSPermRes"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsSVIRStrataCitizen",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataUSCitizen"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsSVIRStrataPermRes",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataUSPermRes"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsSVIRStrataNotPermResCit",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "IsStrataUSPermRes",
+      "IsStrataUSCitizen"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsNotSVIRStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [
+      "TIsSVIRStrataNotPermResCit"
+    ],
+    "bAND": true
+  },
+  {
     "strName": "TIsOKLGStrataLegal",
     "strCondName": "",
     "fChance": 1.0,
@@ -38425,6 +39581,18 @@
       "SkillEngCivil",
       "SkillEngConstruction",
       "SkillAdmin"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TIsVCBRStrataLegal",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsStrataCloudbreakPermRes"
     ],
     "aForbids": [],
     "aTriggers": [],
@@ -38796,6 +39964,66 @@
       "IsAirVent",
       "IsKang",
       "IsAutomated",
+      "IsOff",
+      "IsInstalled"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsVent03Installed",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsAirVent",
+      "IsSokol",
+      "IsInstalled"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsVent03Uninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsAirVent",
+      "IsSokol"
+    ],
+    "aForbids": [
+      "IsInstalled",
+      "IsDamaged"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsVent03InstalledOn",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsAirVent",
+      "IsSokol",
+      "IsInstalled",
+      "IsPowered"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsVent03OffInstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsAirVent",
+      "IsSokol",
       "IsOff",
       "IsInstalled"
     ],
@@ -40812,6 +42040,24 @@
     "bAND": true
   },
   {
+    "strName": "TIsXinhuaHW",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "IsHomeLabyrinth",
+      "IsHomeLabyrinth",
+      "IsHomeTharsis",
+      "IsHomeVoltaire"
+    ],
+    "aForbids": [
+      "IsRobot",
+      "CareerPirate"
+    ],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
     "strName": "TIsXPDRInstalled",
     "strCondName": "",
     "fChance": 1.0,
@@ -41916,6 +43162,34 @@
     "aReqs": [],
     "aForbids": [
       "IsOrganization"
+    ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TNanoFirstAid",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [
+      "NanoFirstAid",
+      "NanoFirstAidAdv",
+      "NanoFirstAid2"
+    ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": false
+  },
+  {
+    "strName": "TNotNanoFirstAid",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [
+      "NanoFirstAid",
+      "NanoFirstAidAdv",
+      "NanoFirstAid2"
     ],
     "aTriggers": [],
     "bAND": true
@@ -43178,6 +44452,13 @@
     "aReqs": [],
     "aForbids": [],
     "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpBountyClaim",
+    "strCondName": "IsBountyClaim",
+    "fChance": 1.0,
+    "fCount": 1.0,
     "bAND": true
   },
   {
@@ -44978,6 +46259,16 @@
   {
     "strName": "TUpNanoFirstAid",
     "strCondName": "NanoFirstAid",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TUpNanoFirstAidAdv",
+    "strCondName": "NanoFirstAidAdv",
     "fChance": 1.0,
     "fCount": 1.0,
     "aReqs": [],
@@ -48815,7 +50106,8 @@
       "IsShipWeaponMissileLauncher",
       "IsAmmoMissile01",
       "IsAmmoMissile02",
-      "IsAmmoMissile03"
+      "IsAmmoMissile03",
+      "IsNotForSale"
     ],
     "bAND": false
   },
@@ -48833,7 +50125,9 @@
       "IsAmmo58",
       "IsAmmoHullsafe"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "IsNotForSale"
+    ],
     "bAND": false
   },
   {
@@ -48849,7 +50143,9 @@
       "IsAmmo58",
       "IsAmmoHullsafe"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "IsNotForSale"
+    ],
     "bAND": false
   },
   {
@@ -48865,7 +50161,9 @@
       "IsAmmo58",
       "IsAmmoHullsafe"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "IsNotForSale"
+    ],
     "bAND": false
   },
   {
@@ -48881,7 +50179,9 @@
       "IsAmmo58",
       "IsAmmoHullsafe"
     ],
-    "aForbids": [],
+    "aForbids": [
+      "IsNotForSale"
+    ],
     "bAND": false
   }
 ]
