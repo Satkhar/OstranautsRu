@@ -1483,8 +1483,8 @@
   },
   {
     "strName": "OutfitTShirt05",
-    "strNameFriendly": "T-shirt: Ayotimiwa",
-    "strDesc": "An Ayotimiwa-branded, body-hugging t-shirt.\n\nT-shirts are one of the few fashion statements you can make under a space suit.",
+    "strNameFriendly": "Футболка: Ayotimiwa",
+    "strDesc": "Облегающая футболка с символикой Ayotimiwa.\n\nФутболка — один из немногих доступных под скафандром способов заявить о своём стиле.",
     "strImg": "ItmTShirt05",
     "strImgNorm": "ItmTShirt01n",
     "strPortraitImg": "paperdoll/clothing/portTShirt05",
