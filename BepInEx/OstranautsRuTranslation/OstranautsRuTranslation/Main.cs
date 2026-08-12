@@ -2396,7 +2396,7 @@ namespace OstranautsRuTranslation
             }
             if (value == "The First Intra-System Dating App!")
             {
-                return "Первое приложение для знакомств во Внутренней системе!";
+                return "Первое приложение для знакомств по всей Солнечной системе!";
             }
             if (value == "PRONOUN")
             {
