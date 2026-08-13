@@ -16113,9 +16113,9 @@
   },
   {
     "strName": "SkillEngElectronic",
-    "strNameFriendly": "Электрика",
+    "strNameFriendly": "Электротехника",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками проектирования, изготовления и обслуживания электронных устройств.",
+    "strDesc": "Навыки проектирования, сборки и обслуживания электронных устройств.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16126,9 +16126,9 @@
   },
   {
     "strName": "SkillEngExcavation",
-    "strNameFriendly": "Skilled in Excavation",
+    "strNameFriendly": "Горное дело",
     "strColor": "Neutral",
-    "strDesc": "[us] [is] skilled in mining, moving, and processing of celestial bodies.",
+    "strDesc": "Навыки добычи, перемещения и переработки внеземного сырья.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16139,9 +16139,9 @@
   },
   {
     "strName": "SkillEngMechanical",
-    "strNameFriendly": "Механик",
+    "strNameFriendly": "Механическая инженерия",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками проектирования, изготовления и обслуживания механических устройств.",
+    "strDesc": "Навыки проектирования, сборки и обслуживания механических устройств.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16167,7 +16167,7 @@
     "strName": "SkillEngSoftware",
     "strNameFriendly": "Разработка ПО",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками проектирования, создания и поддержки программного обеспечения.",
+    "strDesc": "Навыки проектирования, разработки и сопровождения программного обеспечения.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16178,9 +16178,9 @@
   },
   {
     "strName": "SkillEngSpaceship",
-    "strNameFriendly": "Космический инженер",
+    "strNameFriendly": "Кораблестроение",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками проектирования, строительства и обслуживания космических аппаратов.",
+    "strDesc": "Навыки проектирования, строительства и обслуживания космических кораблей.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16193,7 +16193,7 @@
     "strName": "SkillHacking",
     "strNameFriendly": "Взлом",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками получения доступа к электронным системам.",
+    "strDesc": "Навык получения несанкционированного доступа к электронным системам.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16204,9 +16204,9 @@
   },
   {
     "strName": "SkillMeleeArmed",
-    "strNameFriendly": "Бой оружием",
+    "strNameFriendly": "Ближний бой с оружием",
     "strColor": "Neutral",
-    "strDesc": "[us] владеет приемами рукопашного боя с оружием.",
+    "strDesc": "Навык ближнего боя с оружием.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16219,7 +16219,7 @@
     "strName": "SkillMeleeUnarmed",
     "strNameFriendly": "Рукопашный бой",
     "strColor": "Neutral",
-    "strDesc": "[us] владеет приемами рукопашного боя без оружия.",
+    "strDesc": "Навык ближнего боя без оружия.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16230,9 +16230,9 @@
   },
   {
     "strName": "SkillOpsEnvSuit",
-    "strNameFriendly": "Костюмы ЕВА",
+    "strNameFriendly": "Скафандры",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками эксплуатации и обслуживания защитного костюма для выхода в открытый космос.",
+    "strDesc": "Навык эксплуатации и обслуживания скафандров.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16243,9 +16243,9 @@
   },
   {
     "strName": "SkillOpsSpaceship",
-    "strNameFriendly": "Skilled in Spaceship Piloting",
+    "strNameFriendly": "Пилотирование кораблей",
     "strColor": "Neutral",
-    "strDesc": "[us] [is] skilled in piloting spacecraft.",
+    "strDesc": "Навык пилотирования космических кораблей.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
