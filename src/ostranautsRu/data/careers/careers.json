@@ -223,7 +223,7 @@
   },
   {
     "strName": "Prisoner",
-    "strNameFriendly": "Заключённый",
+    "strNameFriendly": "Тюремное заключение",
     "strCTPrereqs": "TIsImprisoned",
     "strLootConds": "CGCareerPrisoner",
     "strLootCondsNext": "CGCareerPrisonerNext",
