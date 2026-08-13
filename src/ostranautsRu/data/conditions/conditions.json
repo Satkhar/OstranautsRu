@@ -4894,7 +4894,7 @@
   },
   {
     "strName": "ChronicScarActivism2",
-    "strNameFriendly": "Боль в шраме: полицейское насилие",
+    "strNameFriendly": "Боль в шраме: насилие правоохранителей",
     "strColor": "Badish",
     "strDesc": "В области старого шрама, полученного в борьбе с несправедливостью, ощущаются боль, зуд и онемение.",
     "bRemoveAll": true,
@@ -16076,7 +16076,7 @@
     "strName": "SkillEngCivil",
     "strNameFriendly": "Гражданское строительство",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками проектирования, строительства и обслуживания инфраструктуры.",
+    "strDesc": "Навыки проектирования, строительства и обслуживания природной и искусственной инфраструктуры.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16087,9 +16087,9 @@
   },
   {
     "strName": "SkillEngCombat",
-    "strNameFriendly": "Боевая Инженерия",
+    "strNameFriendly": "Военно-инженерное дело",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками строительства, сноса и обслуживания оружия в боевых условиях.",
+    "strDesc": "Навыки строительства, проведения подрывных работ и обслуживания оружия в боевых условиях.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
@@ -16102,7 +16102,7 @@
     "strName": "SkillEngConstruction",
     "strNameFriendly": "Строительство",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками в основных видах строительства и сноса.",
+    "strDesc": "Базовые навыки строительства и сноса сооружений.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
