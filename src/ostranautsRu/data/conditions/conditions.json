@@ -16152,9 +16152,9 @@
   },
   {
     "strName": "SkillEngRobotics",
-    "strNameFriendly": "Роботехник",
+    "strNameFriendly": "Робототехника",
     "strColor": "Neutral",
-    "strDesc": "[us] обладает навыками проектирования, создания и обслуживания роботизированных устройств.",
+    "strDesc": "Навыки проектирования, сборки и обслуживания роботизированных устройств.",
     "nDisplaySelf": 2,
     "nDisplayOther": 1,
     "aPer": [
