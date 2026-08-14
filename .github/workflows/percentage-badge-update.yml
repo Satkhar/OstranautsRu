@@ -1,15 +1,10 @@
-name: Обновить Прогресс
+name: Проверить счётчик прогресса
 
 on:
-  push:
-    branches: [ master ]
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 jobs:
-  update-badge:
+  validate-tracker:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,23 +15,8 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Run badge update script
-        run: python PercantageTracker.py --update-readme
+      - name: Validate repository-only report
+        run: python PercantageTracker.py
 
-      - name: Check if README.MD changed
-        id: check_diff
-        run: |
-          if git diff --quiet README.MD; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-          else
-            echo "changed=true" >> $GITHUB_OUTPUT
-          fi
-
-      - name: Commit and push if changed
-        if: steps.check_diff.outputs.changed == 'true'
-        run: |
-          git config --local user.name 'github-actions[bot]'
-          git config --local user.email 'github-actions[bot]@users.noreply.github.com'
-          git add README.MD
-          git commit -m "Update progress badge [skip ci]"
-          git push
+      - name: Run translation-tool tests
+        run: python -m unittest discover -s tests -v
