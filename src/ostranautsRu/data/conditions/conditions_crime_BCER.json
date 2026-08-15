@@ -1,0 +1,67 @@
+[
+  {
+    "strName": "StatCrimeGalConArrestWarning",
+    "strNameFriendly": "Счётчик предупреждений об аресте (GalCon)",
+    "strColor": "Bad",
+    "strDesc": "Количество вынесенных предупреждений об аресте.",
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0,
+    "fDuration": 0.0,
+    "bRemoveAll": true
+  },
+  {
+    "strName": "CrimeGalConArrest",
+    "strNameFriendly": "Ордер на арест (GalCon)",
+    "strColor": "Bad",
+    "strDesc": "[us] находится в розыске в Галилейской Конфедерации.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "bRemoveAll": true,
+    "bInvert": true
+  },
+  {
+    "strName": "CrimeGalConThreat",
+    "strNameFriendly": "Враг общества (GalCon)",
+    "strColor": "Bad",
+    "strDesc": "Правоохранительные органы Галилейской Конфедерации объявили розыск: допускается как задержание, так и ликвидация. Статус — враг общества.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "bRemoveAll": true,
+    "bInvert": true
+  },
+  {
+    "strName": "CrimeGalConTrespass",
+    "strNameFriendly": "Ордер за незаконное проникновение (GalCon)",
+    "strColor": "Bad",
+    "strDesc": "[us] находится в розыске в Галилейской Конфедерации за незаконное проникновение.",
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0,
+    "fDuration": 0.00001,
+    "bRemoveAll": true,
+    "aNext": [
+      "TUpCrimeGalConTrespassNext"
+    ]
+  },
+  {
+    "strName": "CrimeGalConStolenShip",
+    "strNameFriendly": "Ордер за угон корабля (GalCon)",
+    "strColor": "Bad",
+    "strDesc": "[us] находится в розыске в Галилейской Конфедерации за кражу корабля.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "bRemoveAll": true
+  },
+  {
+    "strName": "CrimeGalConNoUndock",
+    "strNameFriendly": "Ордер за отказ отстыковаться (GalCon)",
+    "strColor": "Bad",
+    "strDesc": "[us] находится в розыске в Галилейской Конфедерации за невыполнение требования отстыковаться во время проверки.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "bRemoveAll": true
+  }
+]

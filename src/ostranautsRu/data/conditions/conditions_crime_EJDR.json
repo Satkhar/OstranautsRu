@@ -1,0 +1,67 @@
+[
+  {
+    "strName": "StatCrimeEJDRArrestWarning",
+    "strNameFriendly": "Счётчик предупреждений об аресте (EJDR)",
+    "strColor": "Bad",
+    "strDesc": "Количество вынесенных предупреждений об аресте.",
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0,
+    "fDuration": 0.0,
+    "bRemoveAll": true
+  },
+  {
+    "strName": "CrimeEJDRArrest",
+    "strNameFriendly": "Ордер на арест (EJDR)",
+    "strColor": "Bad",
+    "strDesc": "[us] находится в розыске в колонии Jade Rabbit.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "bRemoveAll": true,
+    "bInvert": true
+  },
+  {
+    "strName": "CrimeEJDRThreat",
+    "strNameFriendly": "Враг общества (EJDR)",
+    "strColor": "Bad",
+    "strDesc": "Правоохранительные органы Jade Rabbit объявили розыск: допускается как задержание, так и ликвидация. Статус — враг общества.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "bRemoveAll": true,
+    "bInvert": true
+  },
+  {
+    "strName": "CrimeEJDRTrespass",
+    "strNameFriendly": "Ордер за незаконное проникновение (EJDR)",
+    "strColor": "Bad",
+    "strDesc": "[us] находится в розыске в колонии Jade Rabbit за незаконное проникновение.",
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0,
+    "fDuration": 0.00001,
+    "bRemoveAll": true,
+    "aNext": [
+      "TUpCrimeEJDRTrespassNext"
+    ]
+  },
+  {
+    "strName": "CrimeEJDRStolenShip",
+    "strNameFriendly": "Ордер за угон корабля (EJDR)",
+    "strColor": "Bad",
+    "strDesc": "[us] находится в розыске в колонии Jade Rabbit за кражу корабля.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "bRemoveAll": true
+  },
+  {
+    "strName": "CrimeEJDRNoUndock",
+    "strNameFriendly": "Ордер за отказ отстыковаться (EJDR)",
+    "strColor": "Bad",
+    "strDesc": "[us] находится в розыске в колонии Jade Rabbit за невыполнение требования отстыковаться во время проверки.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "bRemoveAll": true
+  }
+]
