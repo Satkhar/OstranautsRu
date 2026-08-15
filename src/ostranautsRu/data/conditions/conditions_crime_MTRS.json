@@ -1,0 +1,8 @@
+[
+{ "strName" : "StatCrimeMTRSArrestWarning", "strNameFriendly" : "Счётчик предупреждений об аресте (MTRS)", "strColor" : "Bad", "strDesc" : "Количество вынесенных предупреждений об аресте.", "nDisplaySelf" : 0, "nDisplayOther" : 0, "fDuration" : 0.0, "bRemoveAll" : true },
+{ "strName" : "CrimeMTRSArrest", "strNameFriendly" : "Ордер на арест (MTRS)", "strColor" : "Bad", "strDesc" : "[us] находится в розыске в Тарсисе.", "nDisplaySelf" : 2, "nDisplayOther" : 2, "fDuration" : 0.0, "bRemoveAll" : true, "bInvert" : true },
+{ "strName" : "CrimeMTRSThreat", "strNameFriendly" : "Враг общества (MTRS)", "strColor" : "Bad", "strDesc" : "Правоохранительные органы Тарсиса объявили розыск: допускается как задержание, так и ликвидация. Статус — враг общества.", "nDisplaySelf" : 2, "nDisplayOther" : 2, "fDuration" : 0.0, "bRemoveAll" : true, "bInvert" : true },
+{ "strName" : "CrimeMTRSTrespass", "strNameFriendly" : "Ордер за незаконное проникновение (MTRS)", "strColor" : "Bad", "strDesc" : "[us] находится в розыске в Тарсисе за незаконное проникновение.", "nDisplaySelf" : 0, "nDisplayOther" : 0, "fDuration" : 0.00001, "bRemoveAll" : true, "aNext" : ["TUpCrimeMTRSTrespassNext"] },
+{ "strName" : "CrimeMTRSStolenShip", "strNameFriendly" : "Ордер за угон корабля (MTRS)", "strColor" : "Bad", "strDesc" : "[us] находится в розыске в Тарсисе за кражу корабля.", "nDisplaySelf" : 2, "nDisplayOther" : 2, "fDuration" : 0.0, "bRemoveAll" : true },
+{ "strName" : "CrimeMTRSNoUndock", "strNameFriendly" : "Ордер за отказ отстыковаться (MTRS)", "strColor" : "Bad", "strDesc" : "[us] находится в розыске в Тарсисе за невыполнение требования отстыковаться во время проверки.", "nDisplaySelf" : 2, "nDisplayOther" : 2, "fDuration" : 0.0, "bRemoveAll" : true }
+]
